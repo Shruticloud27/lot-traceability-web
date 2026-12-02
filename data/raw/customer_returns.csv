@@ -1,0 +1,58 @@
+return_id,serial_no,batch_id,customer,return_date,reason,disposition,failure_confirmed
+RMA-0001,SN-800032,,Ganga Pumps Ltd,2008-12-13,Leak at housing,Replaced,Y
+RMA-0002,SN-800082,,Ganga Pumps Ltd,11/10/2008,No fault found,Replaced,N
+RMA-0003,SN-800137,,Shakti Irrigation,28/09/2008,Cosmetic damage,replaced,N
+RMA-0004,SN 800225,,GreenField Water,2008-12-27,Leak at housing,Replaced,N
+RMA-0005,SN-800227,,AquaFlow Systems,2008-12-30,Leak at housing,Credit issued,Y
+RMA-0006,SN-800250,,Kirloskar Agro Pumps,2008-10-11,LEAK AT HOUSING,Repaired,Y
+RMA-0007,SN-800252,,GreenField Water,2008-09-20,No fault found,Repaired,N
+RMA-0008,SN-800267,,Kirloskar Agro Pumps,2008-11-05,Cosmetic damage,Credit issued,Y
+RMA-0009,SN-800270,,Shakti Irrigation,2008-11-01,Leak at seal,replaced,Y
+RMA-0010,SN-800273,,Kirloskar Agro Pumps,2008-12-27,Leak at housing,Repaired,Y
+RMA-0011,SN-800275,,GreenField Water,29/09/2008,LEAK AT HOUSING,replaced,Y
+RMA-0012,SN-800276,,AquaFlow Systems,2008-11-30,Cosmetic damage,Repaired,N
+RMA-0013,SN-800282,,AquaFlow Systems,2008-11-21,Leak at housing,replaced,Y
+RMA-0014,SN 800304,,Ganga Pumps Ltd,2008-12-20,NO POWER / PCB FAULT,replaced,Y
+RMA-0015,SN-800306,,Kirloskar Agro Pumps,2008-09-11,Leak at housing,Repaired,Y
+RMA-0016,SN 800320,,Shakti Irrigation,28-Dec-2008,Leak at seal,Replaced,Y
+RMA-0017,SN-800333,,Shakti Irrigation,2008-09-10,Leak at housing,Replaced,Y
+RMA-0018,sn800339,,GreenField Water,2008-09-15,Leak at housing,Replaced,Y
+RMA-0019,SN-800355,,Ganga Pumps Ltd,2008-11-20,Cosmetic damage,Replaced,Y
+RMA-0020,SN-800388,,AquaFlow Systems,2008-10-05,Leak at seal,Repaired,Y
+RMA-0021,SN-800420,,AquaFlow Systems,2009-01-06,LEAK AT SEAL,Replaced,Y
+RMA-0022,SN-800435,,AquaFlow Systems,2008-10-31,LEAK AT SEAL,Repaired,Y
+RMA-0023,sn800491,,Shakti Irrigation,03-Oct-2008,Leak at seal,replaced,Y
+RMA-0024,SN 800520,,AquaFlow Systems,2008-11-23,Leak at seal,Credit issued,Y
+RMA-0025,SN-800540,,AquaFlow Systems,15/01/2009,LEAK AT SEAL,replaced,Y
+RMA-0026,SN 800566,,GreenField Water,03-Jan-2009,Leak at seal,Credit issued,Y
+RMA-0027,SN-800591,,GreenField Water,28-Oct-2008,No fault found,Credit issued,N
+RMA-0028,SN-800625,,Ganga Pumps Ltd,2008-09-25,No power / PCB fault,Repaired,Y
+RMA-0029,SN-800640,,AquaFlow Systems,2008-10-31,Leak at seal,Replaced,N
+RMA-0030,sn800663,,Shakti Irrigation,2008-11-05,No fault found,Repaired,N
+RMA-0031,SN-800679,,Ganga Pumps Ltd,2008-12-11,Leak at seal,replaced,Y
+RMA-0032,SN-800680,,Ganga Pumps Ltd,19/10/2008,No power / PCB fault,replaced,Y
+RMA-0033,SN-800683,,Ganga Pumps Ltd,22-Sep-2008,Leak at seal,Repaired,Y
+RMA-0034,SN 800728,,GreenField Water,2008-11-26,Leak at seal,replaced,Y
+RMA-0035,SN-800743,,Shakti Irrigation,2008-10-02,Cosmetic damage,Repaired,Y
+RMA-0036,SN 800752,,AquaFlow Systems,2008-11-07,LEAK AT SEAL,Repaired,Y
+RMA-0037,SN-800765,,Shakti Irrigation,2008-10-23,Cosmetic damage,replaced,Y
+RMA-0038,SN-800834,,Kirloskar Agro Pumps,2008-12-21,Leak at housing,Repaired,Y
+RMA-0039,sn800838,,Shakti Irrigation,2009-01-25,LEAK AT HOUSING,replaced,Y
+RMA-0040,SN-800839,,Shakti Irrigation,24-Jan-2009,No power / PCB fault,Credit issued,N
+RMA-0041,SN-800841,,Ganga Pumps Ltd,24-Dec-2008,No power / PCB fault,Credit issued,Y
+RMA-0042,SN-800846,,AquaFlow Systems,2008-12-11,Leak at housing,Replaced,N
+RMA-0043,SN-800905,,Shakti Irrigation,2009-01-11,Leak at housing,Credit issued,Y
+RMA-0044,SN-800909,,AquaFlow Systems,2008-11-02,Leak at housing,Repaired,Y
+RMA-0045,SN 800959,,GreenField Water,2009-01-02,Leak at housing,Replaced,N
+RMA-0046,SN-801120,,Ganga Pumps Ltd,2008-12-31,NO POWER / PCB FAULT,Credit issued,N
+RMA-0047,SN-801144,,Shakti Irrigation,2009-02-08,COSMETIC DAMAGE,Credit issued,Y
+RMA-0048,SN-801191,,GreenField Water,2008-10-30,Leak at housing,Replaced,Y
+RMA-0049,SN-801199,,Shakti Irrigation,2008-11-08,Leak at housing,Replaced,Y
+RMA-0050,sn801385,,Shakti Irrigation,2009-01-12,NO POWER / PCB FAULT,Credit issued,Y
+RMA-0051,SN-801388,,Shakti Irrigation,17/12/2008,NO FAULT FOUND,replaced,N
+RMA-0052,SN-801461,,Kirloskar Agro Pumps,2009-01-04,No power / PCB fault,Replaced,Y
+RMA-0053,SN-899999,,Kirloskar Agro Pumps,24/12/2008,Noise / vibration,Replaced,Y
+RMA-0054,SN-900455,,GreenField Water,25/12/2008,Leak at housing,Replaced,Y
+RMA-0055,,FB-1012,AquaFlow Systems,2008-12-26,Leak at housing,Replaced,Y
+RMA-0056,,FB-1031,GreenField Water,2008-12-27,Leak at housing,Replaced,Y
+RMA-0003,SN-800137,,Shakti Irrigation,28/09/2008,Cosmetic damage,replaced,N

@@ -1,0 +1,15 @@
+# Render Blueprint: one free web service that runs the API AND serves the website.
+services:
+  - type: web
+    name: lottrace
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn api.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: DB_MODE
+        value: supabase
+      - key: DATABASE_URL
+        sync: false   # Render asks you to paste it

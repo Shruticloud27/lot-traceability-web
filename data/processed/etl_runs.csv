@@ -1,0 +1,2 @@
+run_id,run_at,rows_read,rows_loaded,dq_issues,lineage_gaps
+1,2026-12-02 10:25:56,4012,8070,1497,21

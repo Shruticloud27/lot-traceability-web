@@ -1,0 +1,8 @@
+supplier_id,supplier_name,country,material,uom,approved_since
+SUP-01,Apex Metals,India,Steel shaft bar,kg,2019-04-01
+SUP-02,Bharat Castings,India,Aluminium housing,pcs,2021-07-15
+SUP-03,Nordic Seals,Sweden,Rubber seal kit,pcs,2018-01-10
+SUP-04,Shenzhen Circuits,China,Control PCB,pcs,2022-09-01
+SUP-05,Precision Bearings,Germany,Ball bearing,pcs,2017-06-20
+SUP-06,Kaveri Polymers,India,Resin compound,kg,2020-11-05
+SUP-02,BHARAT CASTINGS ,India,Aluminium housing,pcs,2021-07-15

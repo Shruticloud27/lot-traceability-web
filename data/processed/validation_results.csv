@@ -1,0 +1,34 @@
+check_id,check_name,entity_type,entity_id,node_id,severity,detail
+1,Input lot cannot be identified,BATCH,SA-2002,BATCH:SA-2002,HIGH,Consumption line 8 (ref 'blank') has no traceable lot
+2,Input lot cannot be identified,BATCH,SA-2003,BATCH:SA-2003,HIGH,Consumption line 11 (ref 'blank') has no traceable lot
+3,Input lot cannot be identified,BATCH,SA-2003,BATCH:SA-2003,HIGH,Consumption line 12 (ref 'blank') has no traceable lot
+4,Re-used lot ID (inferred link),BATCH,SA-2013,BATCH:SA-2013,MEDIUM,'LOT-0015' matches more than one receipt; linked to LOT-0015-R2 by date
+5,Re-used lot ID (inferred link),BATCH,SA-2014,BATCH:SA-2014,MEDIUM,'L15' matches more than one receipt; linked to LOT-0015-R2 by date
+6,Re-used lot ID (inferred link),BATCH,SA-2017,BATCH:SA-2017,MEDIUM,'LOT-0077' matches more than one receipt; linked to LOT-0077-R2 by date
+7,Re-used lot ID (inferred link),BATCH,SA-2019,BATCH:SA-2019,MEDIUM,'LOT-0077' matches more than one receipt; linked to LOT-0077-R2 by date
+8,Re-used lot ID (inferred link),BATCH,FB-1004,BATCH:FB-1004,MEDIUM,'lot0042' matches more than one receipt; linked to LOT-0042 by date
+9,Re-used lot ID (inferred link),BATCH,FB-1012,BATCH:FB-1012,MEDIUM,'LOT-0042' matches more than one receipt; linked to LOT-0042 by date
+10,Re-used lot ID (inferred link),BATCH,FB-1054,BATCH:FB-1054,MEDIUM,'LOT-0042' matches more than one receipt; linked to LOT-0042-R2 by date
+11,Rejected lot consumed,LOT,LOT-0008,LOT:LOT-0008,HIGH,LOT-0008 failed receiving inspection but was used in FB-1006
+12,Rejected lot consumed,LOT,LOT-0026,LOT:LOT-0026,HIGH,LOT-0026 failed receiving inspection but was used in FB-1007
+13,Lot used before receipt,BATCH,FB-1004,LOT:LOT-0061,HIGH,LOT-0061 received 2008-07-28 but batch FB-1004 started 2008-07-22
+14,Input lot cannot be identified,BATCH,FB-1013,BATCH:FB-1013,HIGH,Consumption line 454 (ref 'LOT-0999') has no traceable lot
+15,Re-used lot ID (inferred link),BATCH,FB-1034,BATCH:FB-1034,MEDIUM,'lot0042' matches more than one receipt; linked to LOT-0042-R2 by date
+16,Re-used lot ID (inferred link),BATCH,SA-2018,BATCH:SA-2018,MEDIUM,'L77' matches more than one receipt; linked to LOT-0077-R2 by date
+17,Re-used lot ID (inferred link),BATCH,SA-2009,BATCH:SA-2009,MEDIUM,'L15' matches more than one receipt; linked to LOT-0015-R2 by date
+18,Batch has no input records,BATCH,FB-1025,BATCH:FB-1025,HIGH,FB-1025 has no material consumption recorded
+19,Product not linked to a batch,PRODUCT,SN-800038,PRODUCT:SN-800038,HIGH,batch reference 'blank' is missing or unknown
+20,Product not linked to a batch,PRODUCT,SN-800100,PRODUCT:SN-800100,HIGH,batch reference 'FB-1099' is missing or unknown
+21,Product not linked to a batch,PRODUCT,SN-800121,PRODUCT:SN-800121,HIGH,batch reference 'blank' is missing or unknown
+22,Product not linked to a batch,PRODUCT,SN-800212,PRODUCT:SN-800212,HIGH,batch reference 'blank' is missing or unknown
+23,Product not linked to a batch,PRODUCT,SN-800301,PRODUCT:SN-800301,HIGH,batch reference 'FB-1099' is missing or unknown
+24,Product not linked to a batch,PRODUCT,SN-800389,PRODUCT:SN-800389,HIGH,batch reference 'blank' is missing or unknown
+25,Product not linked to a batch,PRODUCT,SN-800456,PRODUCT:SN-800456,HIGH,batch reference 'blank' is missing or unknown
+26,Product not linked to a batch,PRODUCT,SN-800471,PRODUCT:SN-800471,HIGH,batch reference 'FB-1099' is missing or unknown
+27,Product not linked to a batch,PRODUCT,SN-800502,PRODUCT:SN-800502,HIGH,batch reference 'blank' is missing or unknown
+28,Product not linked to a batch,PRODUCT,SN-800561,PRODUCT:SN-800561,HIGH,batch reference 'blank' is missing or unknown
+29,Product not linked to a batch,PRODUCT,SN-800591,PRODUCT:SN-800591,HIGH,batch reference 'blank' is missing or unknown
+30,Return not linked to a product,RETURN,RMA-0053,RETURN:RMA-0053,HIGH,serial 'SN-899999' - unresolved
+31,Return not linked to a product,RETURN,RMA-0054,RETURN:RMA-0054,HIGH,serial 'SN-900455' - unresolved
+32,Return not linked to a product,RETURN,RMA-0055,RETURN:RMA-0055,MEDIUM,serial 'blank' - batch only
+33,Return not linked to a product,RETURN,RMA-0056,RETURN:RMA-0056,MEDIUM,serial 'blank' - batch only

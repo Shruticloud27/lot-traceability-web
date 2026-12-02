@@ -1,0 +1,1568 @@
+serial_no,batch_id,batch_ref_raw,test_unit_id,product_family,build_date,ship_status,customer
+SN-800001,FB-1001,FB-1001,U-0001,Pump controller PC-200,2008-07-19,Shipped,Ganga Pumps Ltd
+SN-800002,FB-1001,FB-1001,U-0002,Pump controller PC-200,2008-07-19,Shipped,Ganga Pumps Ltd
+SN-800003,FB-1001,FB-1001,U-0003,Pump controller PC-200,2008-07-19,Scrapped,
+SN-800004,FB-1001,FB-1001,U-0004,Pump controller PC-200,2008-07-19,Shipped,AquaFlow Systems
+SN-800005,FB-1001,FB-1001,U-0005,Pump controller PC-200,2008-07-19,Shipped,AquaFlow Systems
+SN-800006,FB-1001,FB-1001,U-0006,Pump controller PC-200,2008-07-19,Shipped,Shakti Irrigation
+SN-800007,FB-1001,FB-1001,U-0007,Pump controller PC-200,2008-07-19,Shipped,GreenField Water
+SN-800008,FB-1001,FB-1001,U-0008,Pump controller PC-200,2008-07-19,Shipped,Shakti Irrigation
+SN-800009,FB-1001,FB-1001,U-0009,Pump controller PC-200,2008-07-19,Shipped,Shakti Irrigation
+SN-800010,FB-1001,FB-1001,U-0010,Pump controller PC-200,2008-07-19,Shipped,Kirloskar Agro Pumps
+SN-800011,FB-1001,FB-1001,U-0011,Pump controller PC-200,2008-07-19,Scrapped,
+SN-800012,FB-1001,FB-1001,U-0012,Pump controller PC-200,2008-07-19,Scrapped,
+SN-800013,FB-1002,FB-1002,U-0013,Pump controller PC-100,2008-07-20,Shipped,Ganga Pumps Ltd
+SN-800014,FB-1003,FB-1003,U-0014,Pump controller PC-100,2008-07-21,Shipped,AquaFlow Systems
+SN-800015,FB-1003,FB-1003,U-0015,Pump controller PC-100,2008-07-21,Scrapped,
+SN-800016,FB-1004,FB-1004,U-0016,Pump controller PC-200,2008-07-22,Shipped,AquaFlow Systems
+SN-800017,FB-1004,FB-1004,U-0017,Pump controller PC-200,2008-07-22,Shipped,Shakti Irrigation
+SN-800018,FB-1004,FB-1004,U-0018,Pump controller PC-200,2008-07-22,Shipped,Kirloskar Agro Pumps
+SN-800019,FB-1004,FB-1004,U-0019,Pump controller PC-200,2008-07-22,Shipped,Ganga Pumps Ltd
+SN-800020,FB-1004,FB-1004,U-0020,Pump controller PC-200,2008-07-22,Shipped,AquaFlow Systems
+SN-800021,FB-1004,FB-1004,U-0021,Pump controller PC-200,2008-07-22,Shipped,Kirloskar Agro Pumps
+SN-800022,FB-1005,FB-1005,U-0022,Pump controller PC-100,2008-07-23,Shipped,Kirloskar Agro Pumps
+SN-800023,FB-1005,FB-1005,U-0023,Pump controller PC-100,2008-07-23,Shipped,AquaFlow Systems
+SN-800024,FB-1006,FB-1006,U-0024,Pump controller PC-100,2008-07-25,Scrapped,
+SN-800025,FB-1007,FB-1007,U-0025,Pump controller PC-200,2008-07-27,Shipped,AquaFlow Systems
+SN-800026,FB-1007,FB-1007,U-0026,Pump controller PC-200,2008-07-27,Shipped,Kirloskar Agro Pumps
+SN-800027,FB-1007,FB-1007,U-0027,Pump controller PC-200,2008-07-27,Shipped,Ganga Pumps Ltd
+SN-800028,FB-1007,FB-1007,U-0028,Pump controller PC-200,2008-07-27,Shipped,Shakti Irrigation
+SN-800029,FB-1007,FB-1007,U-0029,Pump controller PC-200,2008-07-27,Shipped,AquaFlow Systems
+SN-800030,FB-1007,FB-1007,U-0030,Pump controller PC-200,2008-07-27,Shipped,Ganga Pumps Ltd
+SN-800031,FB-1007,FB-1007,U-0031,Pump controller PC-200,2008-07-27,Shipped,Kirloskar Agro Pumps
+SN-800032,FB-1007,FB-1007,U-0032,Pump controller PC-200,2008-07-27,Shipped,Ganga Pumps Ltd
+SN-800033,FB-1007,FB-1007,U-0033,Pump controller PC-200,2008-07-27,Shipped,AquaFlow Systems
+SN-800034,FB-1007,FB-1007,U-0034,Pump controller PC-200,2008-07-27,Shipped,AquaFlow Systems
+SN-800035,FB-1008,FB-1008,U-0035,Pump controller PC-100,2008-07-28,Shipped,Ganga Pumps Ltd
+SN-800036,FB-1008,FB-1008,U-0036,Pump controller PC-100,2008-07-28,Shipped,Ganga Pumps Ltd
+SN-800037,FB-1008,FB-1008,U-0037,Pump controller PC-100,2008-07-28,Shipped,Shakti Irrigation
+SN-800038,,,U-0038,Pump controller PC-100,2008-07-28,Shipped,Shakti Irrigation
+SN-800039,FB-1008,FB-1008,U-0039,Pump controller PC-100,2008-07-28,Scrapped,
+SN-800040,FB-1008,FB-1008,U-0040,Pump controller PC-100,2008-07-28,Shipped,Shakti Irrigation
+SN-800041,FB-1008,FB-1008,U-0041,Pump controller PC-100,2008-07-28,Scrapped,
+SN-800042,FB-1008,FB-1008,U-0042,Pump controller PC-100,2008-07-28,Shipped,GreenField Water
+SN-800043,FB-1009,FB-1009,U-0043,Pump controller PC-100,2008-07-29,Shipped,Kirloskar Agro Pumps
+SN-800044,FB-1009,FB-1009,U-0044,Pump controller PC-100,2008-07-29,Shipped,Kirloskar Agro Pumps
+SN-800045,FB-1009,FB-1009,U-0045,Pump controller PC-100,2008-07-29,Shipped,Ganga Pumps Ltd
+SN-800046,FB-1009,FB-1009,U-0046,Pump controller PC-100,2008-07-29,Scrapped,
+SN-800047,FB-1009,FB-1009,U-0047,Pump controller PC-100,2008-07-29,Shipped,GreenField Water
+SN-800048,FB-1009,FB-1009,U-0048,Pump controller PC-100,2008-07-29,Shipped,Kirloskar Agro Pumps
+SN-800049,FB-1009,FB-1009,U-0049,Pump controller PC-100,2008-07-29,Scrapped,
+SN-800050,FB-1009,FB-1009,U-0050,Pump controller PC-100,2008-07-29,Scrapped,
+SN-800051,FB-1009,FB-1009,U-0051,Pump controller PC-100,2008-07-29,Scrapped,
+SN-800052,FB-1009,FB-1009,U-0052,Pump controller PC-100,2008-07-29,Shipped,AquaFlow Systems
+SN-800053,FB-1009,FB-1009,U-0053,Pump controller PC-100,2008-07-29,Shipped,Kirloskar Agro Pumps
+SN-800054,FB-1009,FB-1009,U-0054,Pump controller PC-100,2008-07-29,Shipped,GreenField Water
+SN-800055,FB-1010,FB-1010,U-0055,Pump controller PC-200,2008-07-30,Shipped,Shakti Irrigation
+SN-800056,FB-1010,FB-1010,U-0056,Pump controller PC-200,2008-07-30,Shipped,Ganga Pumps Ltd
+SN-800057,FB-1010,FB-1010,U-0057,Pump controller PC-200,2008-07-30,Shipped,AquaFlow Systems
+SN-800058,FB-1010,FB-1010,U-0058,Pump controller PC-200,2008-07-30,Scrapped,
+SN-800059,FB-1010,FB-1010,U-0059,Pump controller PC-200,2008-07-30,Scrapped,
+SN-800060,FB-1011,FB-1011,U-0060,Pump controller PC-100,2008-07-31,Shipped,Ganga Pumps Ltd
+SN-800061,FB-1011,FB-1011,U-0061,Pump controller PC-100,2008-07-31,Shipped,Kirloskar Agro Pumps
+SN-800062,FB-1011,FB-1011,U-0062,Pump controller PC-100,2008-07-31,Shipped,Shakti Irrigation
+SN-800063,FB-1011,FB-1011,U-0063,Pump controller PC-100,2008-07-31,Scrapped,
+SN-800064,FB-1012,FB-1012,U-0064,Pump controller PC-100,2008-08-01,Shipped,Ganga Pumps Ltd
+SN-800065,FB-1012,FB-1012,U-0065,Pump controller PC-100,2008-08-01,Scrapped,
+SN-800066,FB-1012,FB-1012,U-0066,Pump controller PC-100,2008-08-01,Shipped,Kirloskar Agro Pumps
+SN-800067,FB-1012,FB-1012,U-0067,Pump controller PC-100,2008-08-01,Shipped,Ganga Pumps Ltd
+SN-800068,FB-1012,FB-1012,U-0068,Pump controller PC-100,2008-08-01,Shipped,AquaFlow Systems
+SN-800069,FB-1012,FB-1012,U-0069,Pump controller PC-100,2008-08-01,Shipped,GreenField Water
+SN-800070,FB-1012,FB-1012,U-0070,Pump controller PC-100,2008-08-01,Shipped,Shakti Irrigation
+SN-800071,FB-1012,FB-1012,U-0071,Pump controller PC-100,2008-08-01,Shipped,Shakti Irrigation
+SN-800072,FB-1013,FB-1013,U-0072,Pump controller PC-200,2008-08-02,Shipped,Ganga Pumps Ltd
+SN-800073,FB-1014,FB-1014,U-0073,Pump controller PC-100,2008-08-03,Shipped,Shakti Irrigation
+SN-800074,FB-1014,FB-1014,U-0074,Pump controller PC-100,2008-08-03,Shipped,GreenField Water
+SN-800075,FB-1014,FB-1014,U-0075,Pump controller PC-100,2008-08-03,Shipped,Shakti Irrigation
+SN-800076,FB-1014,FB-1014,U-0076,Pump controller PC-100,2008-08-03,Shipped,AquaFlow Systems
+SN-800077,FB-1014,FB-1014,U-0077,Pump controller PC-100,2008-08-03,Shipped,GreenField Water
+SN-800078,FB-1014,FB-1014,U-0078,Pump controller PC-100,2008-08-03,Shipped,GreenField Water
+SN-800079,FB-1014,FB-1014,U-0079,Pump controller PC-100,2008-08-03,Shipped,Kirloskar Agro Pumps
+SN-800080,FB-1014,FB-1014,U-0080,Pump controller PC-100,2008-08-03,Shipped,Shakti Irrigation
+SN-800081,FB-1014,FB-1014,U-0081,Pump controller PC-100,2008-08-03,Shipped,Kirloskar Agro Pumps
+SN-800082,FB-1014,FB-1014,U-0082,Pump controller PC-100,2008-08-03,Shipped,Ganga Pumps Ltd
+SN-800083,FB-1015,FB-1015,U-0083,Pump controller PC-100,2008-08-04,Scrapped,
+SN-800084,FB-1015,FB-1015,U-0084,Pump controller PC-100,2008-08-04,Shipped,Ganga Pumps Ltd
+SN-800085,FB-1015,FB-1015,U-0085,Pump controller PC-100,2008-08-04,Shipped,GreenField Water
+SN-800086,FB-1015,FB-1015,U-0086,Pump controller PC-100,2008-08-04,Shipped,Shakti Irrigation
+SN-800087,FB-1015,FB-1015,U-0087,Pump controller PC-100,2008-08-04,Shipped,GreenField Water
+SN-800088,FB-1015,FB-1015,U-0088,Pump controller PC-100,2008-08-04,Shipped,Ganga Pumps Ltd
+SN-800089,FB-1015,FB-1015,U-0089,Pump controller PC-100,2008-08-04,Shipped,GreenField Water
+SN-800090,FB-1015,FB-1015,U-0090,Pump controller PC-100,2008-08-04,Shipped,Shakti Irrigation
+SN-800091,FB-1015,FB-1015,U-0091,Pump controller PC-100,2008-08-04,Shipped,Kirloskar Agro Pumps
+SN-800092,FB-1015,FB-1015,U-0092,Pump controller PC-100,2008-08-04,Shipped,Kirloskar Agro Pumps
+SN-800093,FB-1015,FB-1015,U-0093,Pump controller PC-100,2008-08-04,Shipped,Shakti Irrigation
+SN-800094,FB-1015,FB-1015,U-0094,Pump controller PC-100,2008-08-04,Shipped,GreenField Water
+SN-800095,FB-1015,FB-1015,U-0095,Pump controller PC-100,2008-08-04,Shipped,AquaFlow Systems
+SN-800096,FB-1015,FB-1015,U-0096,Pump controller PC-100,2008-08-04,Shipped,AquaFlow Systems
+SN-800097,FB-1015,FB-1015,U-0097,Pump controller PC-100,2008-08-04,Scrapped,
+SN-800098,FB-1015,FB-1015,U-0098,Pump controller PC-100,2008-08-04,Shipped,Ganga Pumps Ltd
+SN-800099,FB-1015,FB-1015,U-0099,Pump controller PC-100,2008-08-04,Shipped,AquaFlow Systems
+SN-800100,,FB-1099,U-0100,Pump controller PC-100,2008-08-04,Shipped,GreenField Water
+SN-800101,FB-1016,FB-1016,U-0101,Pump controller PC-200,2008-08-05,Shipped,GreenField Water
+SN-800102,FB-1016,FB-1016,U-0102,Pump controller PC-200,2008-08-05,Shipped,Shakti Irrigation
+SN-800103,FB-1016,FB-1016,U-0103,Pump controller PC-200,2008-08-05,Shipped,Ganga Pumps Ltd
+SN-800104,FB-1016,FB-1016,U-0104,Pump controller PC-200,2008-08-05,Shipped,Shakti Irrigation
+SN-800105,FB-1016,FB-1016,U-0105,Pump controller PC-200,2008-08-05,Shipped,Shakti Irrigation
+SN-800106,FB-1016,FB-1016,U-0106,Pump controller PC-200,2008-08-05,Shipped,GreenField Water
+SN-800107,FB-1016,FB-1016,U-0107,Pump controller PC-200,2008-08-05,Shipped,Ganga Pumps Ltd
+SN-800108,FB-1016,FB-1016,U-0108,Pump controller PC-200,2008-08-05,Shipped,Shakti Irrigation
+SN-800109,FB-1016,FB-1016,U-0109,Pump controller PC-200,2008-08-05,Shipped,Shakti Irrigation
+SN-800110,FB-1016,FB-1016,U-0110,Pump controller PC-200,2008-08-05,Shipped,Ganga Pumps Ltd
+SN-800111,FB-1016,FB-1016,U-0111,Pump controller PC-200,2008-08-05,Shipped,Shakti Irrigation
+SN-800112,FB-1016,FB-1016,U-0112,Pump controller PC-200,2008-08-05,Shipped,Ganga Pumps Ltd
+SN-800113,FB-1016,FB-1016,U-0113,Pump controller PC-200,2008-08-05,Shipped,Kirloskar Agro Pumps
+SN-800114,FB-1016,FB-1016,U-0114,Pump controller PC-200,2008-08-05,Shipped,GreenField Water
+SN-800115,FB-1016,FB-1016,U-0115,Pump controller PC-200,2008-08-05,Shipped,Shakti Irrigation
+SN-800116,FB-1016,FB-1016,U-0116,Pump controller PC-200,2008-08-05,Scrapped,
+SN-800117,FB-1016,FB-1016,U-0117,Pump controller PC-200,2008-08-05,Shipped,AquaFlow Systems
+SN-800118,FB-1016,FB-1016,U-0118,Pump controller PC-200,2008-08-05,Shipped,Kirloskar Agro Pumps
+SN-800119,FB-1016,FB-1016,U-0119,Pump controller PC-200,2008-08-05,Shipped,Kirloskar Agro Pumps
+SN-800120,FB-1016,FB-1016,U-0120,Pump controller PC-200,2008-08-05,Shipped,GreenField Water
+SN-800121,,,U-0121,Pump controller PC-200,2008-08-05,Shipped,Shakti Irrigation
+SN-800122,FB-1016,FB-1016,U-0122,Pump controller PC-200,2008-08-05,Shipped,Kirloskar Agro Pumps
+SN-800123,FB-1016,FB-1016,U-0123,Pump controller PC-200,2008-08-05,Shipped,Kirloskar Agro Pumps
+SN-800124,FB-1016,FB-1016,U-0124,Pump controller PC-200,2008-08-05,Shipped,Ganga Pumps Ltd
+SN-800125,FB-1016,FB-1016,U-0125,Pump controller PC-200,2008-08-05,Shipped,Ganga Pumps Ltd
+SN-800126,FB-1016,FB-1016,U-0126,Pump controller PC-200,2008-08-05,Shipped,GreenField Water
+SN-800127,FB-1016,FB-1016,U-0127,Pump controller PC-200,2008-08-05,Shipped,AquaFlow Systems
+SN-800128,FB-1016,FB-1016,U-0128,Pump controller PC-200,2008-08-05,Shipped,Kirloskar Agro Pumps
+SN-800129,FB-1017,FB-1017,U-0129,Pump controller PC-100,2008-08-06,Shipped,Shakti Irrigation
+SN-800130,FB-1017,FB-1017,U-0130,Pump controller PC-100,2008-08-06,Shipped,Ganga Pumps Ltd
+SN-800131,FB-1017,FB-1017,U-0131,Pump controller PC-100,2008-08-06,Shipped,Shakti Irrigation
+SN-800132,FB-1017,FB-1017,U-0132,Pump controller PC-100,2008-08-06,Scrapped,
+SN-800133,FB-1017,FB-1017,U-0133,Pump controller PC-100,2008-08-06,Shipped,Kirloskar Agro Pumps
+SN-800134,FB-1017,FB-1017,U-0134,Pump controller PC-100,2008-08-06,Shipped,GreenField Water
+SN-800135,FB-1017,FB-1017,U-0135,Pump controller PC-100,2008-08-06,Shipped,Ganga Pumps Ltd
+SN-800136,FB-1017,FB-1017,U-0136,Pump controller PC-100,2008-08-06,Shipped,Ganga Pumps Ltd
+SN-800137,FB-1017,FB-1017,U-0137,Pump controller PC-100,2008-08-06,Shipped,Shakti Irrigation
+SN-800138,FB-1017,FB-1017,U-0138,Pump controller PC-100,2008-08-06,Shipped,Shakti Irrigation
+SN-800139,FB-1017,FB-1017,U-0139,Pump controller PC-100,2008-08-06,Shipped,AquaFlow Systems
+SN-800140,FB-1017,FB-1017,U-0140,Pump controller PC-100,2008-08-06,Shipped,GreenField Water
+SN-800141,FB-1017,FB-1017,U-0141,Pump controller PC-100,2008-08-06,Shipped,Shakti Irrigation
+SN-800142,FB-1017,FB-1017,U-0142,Pump controller PC-100,2008-08-06,Shipped,Kirloskar Agro Pumps
+SN-800143,FB-1017,FB-1017,U-0143,Pump controller PC-100,2008-08-06,Shipped,Ganga Pumps Ltd
+SN-800144,FB-1017,FB-1017,U-0144,Pump controller PC-100,2008-08-06,Shipped,Shakti Irrigation
+SN-800145,FB-1017,FB-1017,U-0145,Pump controller PC-100,2008-08-06,Shipped,Kirloskar Agro Pumps
+SN-800146,FB-1017,FB-1017,U-0146,Pump controller PC-100,2008-08-06,Shipped,GreenField Water
+SN-800147,FB-1017,FB-1017,U-0147,Pump controller PC-100,2008-08-06,Shipped,AquaFlow Systems
+SN-800148,FB-1018,FB-1018,U-0148,Pump controller PC-100,2008-08-07,Shipped,GreenField Water
+SN-800149,FB-1018,FB-1018,U-0149,Pump controller PC-100,2008-08-07,Shipped,Ganga Pumps Ltd
+SN-800150,FB-1018,FB-1018,U-0150,Pump controller PC-100,2008-08-07,Shipped,GreenField Water
+SN-800151,FB-1018,FB-1018,U-0151,Pump controller PC-100,2008-08-07,Shipped,AquaFlow Systems
+SN-800152,FB-1018,FB-1018,U-0152,Pump controller PC-100,2008-08-07,Shipped,Ganga Pumps Ltd
+SN-800153,FB-1018,FB-1018,U-0153,Pump controller PC-100,2008-08-07,Shipped,Kirloskar Agro Pumps
+SN-800154,FB-1018,FB-1018,U-0154,Pump controller PC-100,2008-08-07,Shipped,Shakti Irrigation
+SN-800155,FB-1018,FB-1018,U-0155,Pump controller PC-100,2008-08-07,Scrapped,
+SN-800156,FB-1019,FB-1019,U-0156,Pump controller PC-200,2008-08-08,Shipped,Ganga Pumps Ltd
+SN-800157,FB-1019,FB-1019,U-0157,Pump controller PC-200,2008-08-08,Shipped,Kirloskar Agro Pumps
+SN-800158,FB-1019,FB-1019,U-0158,Pump controller PC-200,2008-08-08,Scrapped,
+SN-800159,FB-1019,FB-1019,U-0159,Pump controller PC-200,2008-08-08,Scrapped,
+SN-800160,FB-1019,FB-1019,U-0160,Pump controller PC-200,2008-08-08,Shipped,GreenField Water
+SN-800161,FB-1019,FB-1019,U-0161,Pump controller PC-200,2008-08-08,Shipped,AquaFlow Systems
+SN-800162,FB-1019,FB-1019,U-0162,Pump controller PC-200,2008-08-08,Shipped,Ganga Pumps Ltd
+SN-800163,FB-1019,FB-1019,U-0163,Pump controller PC-200,2008-08-08,Shipped,Kirloskar Agro Pumps
+SN-800164,FB-1019,FB-1019,U-0164,Pump controller PC-200,2008-08-08,Shipped,Ganga Pumps Ltd
+SN-800165,FB-1020,FB-1020,U-0165,Pump controller PC-100,2008-08-09,Shipped,Ganga Pumps Ltd
+SN-800166,FB-1020,FB-1020,U-0166,Pump controller PC-100,2008-08-09,Shipped,GreenField Water
+SN-800167,FB-1020,FB-1020,U-0167,Pump controller PC-100,2008-08-09,Shipped,GreenField Water
+SN-800168,FB-1020,FB-1020,U-0168,Pump controller PC-100,2008-08-09,Scrapped,
+SN-800169,FB-1020,FB-1020,U-0169,Pump controller PC-100,2008-08-09,Shipped,AquaFlow Systems
+SN-800170,FB-1020,FB-1020,U-0170,Pump controller PC-100,2008-08-09,Scrapped,
+SN-800171,FB-1020,FB-1020,U-0171,Pump controller PC-100,2008-08-09,Shipped,Shakti Irrigation
+SN-800172,FB-1020,FB-1020,U-0172,Pump controller PC-100,2008-08-09,Shipped,Kirloskar Agro Pumps
+SN-800173,FB-1020,FB-1020,U-0173,Pump controller PC-100,2008-08-09,Shipped,AquaFlow Systems
+SN-800174,FB-1020,FB-1020,U-0174,Pump controller PC-100,2008-08-09,Shipped,Shakti Irrigation
+SN-800175,FB-1020,FB-1020,U-0175,Pump controller PC-100,2008-08-09,Shipped,GreenField Water
+SN-800176,FB-1020,FB-1020,U-0176,Pump controller PC-100,2008-08-09,Shipped,AquaFlow Systems
+SN-800177,FB-1020,FB-1020,U-0177,Pump controller PC-100,2008-08-09,Shipped,Ganga Pumps Ltd
+SN-800178,FB-1020,FB-1020,U-0178,Pump controller PC-100,2008-08-09,Shipped,Kirloskar Agro Pumps
+SN-800179,FB-1021,FB-1021,U-0179,Pump controller PC-100,2008-08-10,Shipped,Ganga Pumps Ltd
+SN-800180,FB-1021,FB-1021,U-0180,Pump controller PC-100,2008-08-10,Shipped,GreenField Water
+SN-800181,FB-1021,FB-1021,U-0181,Pump controller PC-100,2008-08-10,Scrapped,
+SN-800182,FB-1021,FB-1021,U-0182,Pump controller PC-100,2008-08-10,Shipped,Shakti Irrigation
+SN-800183,FB-1021,FB-1021,U-0183,Pump controller PC-100,2008-08-10,Scrapped,
+SN-800184,FB-1021,FB-1021,U-0184,Pump controller PC-100,2008-08-10,Shipped,Shakti Irrigation
+SN-800185,FB-1021,FB-1021,U-0185,Pump controller PC-100,2008-08-10,Shipped,Ganga Pumps Ltd
+SN-800186,FB-1021,FB-1021,U-0186,Pump controller PC-100,2008-08-10,Shipped,Shakti Irrigation
+SN-800187,FB-1021,FB-1021,U-0187,Pump controller PC-100,2008-08-10,Scrapped,
+SN-800188,FB-1021,FB-1021,U-0188,Pump controller PC-100,2008-08-10,Shipped,Kirloskar Agro Pumps
+SN-800189,FB-1021,FB-1021,U-0189,Pump controller PC-100,2008-08-10,Scrapped,
+SN-800190,FB-1021,FB-1021,U-0190,Pump controller PC-100,2008-08-10,Scrapped,
+SN-800191,FB-1022,FB-1022,U-0191,Pump controller PC-200,2008-08-11,Shipped,Shakti Irrigation
+SN-800192,FB-1022,FB-1022,U-0192,Pump controller PC-200,2008-08-11,Shipped,AquaFlow Systems
+SN-800193,FB-1022,FB-1022,U-0193,Pump controller PC-200,2008-08-11,Shipped,GreenField Water
+SN-800194,FB-1022,FB-1022,U-0194,Pump controller PC-200,2008-08-11,Shipped,GreenField Water
+SN-800195,FB-1022,FB-1022,U-0195,Pump controller PC-200,2008-08-11,Shipped,Shakti Irrigation
+SN-800196,FB-1023,FB-1023,U-0196,Pump controller PC-100,2008-08-12,Shipped,Kirloskar Agro Pumps
+SN-800197,FB-1023,FB-1023,U-0197,Pump controller PC-100,2008-08-12,Shipped,GreenField Water
+SN-800198,FB-1023,FB-1023,U-0198,Pump controller PC-100,2008-08-12,Shipped,Shakti Irrigation
+SN-800199,FB-1023,FB-1023,U-0199,Pump controller PC-100,2008-08-12,Shipped,GreenField Water
+SN-800200,FB-1023,FB-1023,U-0200,Pump controller PC-100,2008-08-12,Shipped,Ganga Pumps Ltd
+SN-800201,FB-1024,FB-1024,U-0201,Pump controller PC-100,2008-08-13,Shipped,AquaFlow Systems
+SN-800202,FB-1025,FB-1025,U-0202,Pump controller PC-200,2008-08-15,Shipped,GreenField Water
+SN-800203,FB-1025,FB-1025,U-0203,Pump controller PC-200,2008-08-15,Shipped,Shakti Irrigation
+SN-800204,FB-1025,FB-1025,U-0204,Pump controller PC-200,2008-08-15,Shipped,GreenField Water
+SN-800205,FB-1025,FB-1025,U-0205,Pump controller PC-200,2008-08-15,Shipped,AquaFlow Systems
+SN-800206,FB-1025,FB-1025,U-0206,Pump controller PC-200,2008-08-15,Shipped,Kirloskar Agro Pumps
+SN-800207,FB-1025,FB-1025,U-0207,Pump controller PC-200,2008-08-15,Shipped,Shakti Irrigation
+SN-800208,FB-1025,FB-1025,U-0208,Pump controller PC-200,2008-08-15,Shipped,Shakti Irrigation
+SN-800209,FB-1025,FB-1025,U-0209,Pump controller PC-200,2008-08-15,Shipped,AquaFlow Systems
+SN-800210,FB-1025,FB-1025,U-0210,Pump controller PC-200,2008-08-15,Shipped,Kirloskar Agro Pumps
+SN-800211,FB-1025,FB-1025,U-0211,Pump controller PC-200,2008-08-15,Shipped,Shakti Irrigation
+SN-800212,,,U-0212,Pump controller PC-200,2008-08-15,Shipped,GreenField Water
+SN-800213,FB-1026,FB-1026,U-0213,Pump controller PC-100,2008-08-16,Shipped,Kirloskar Agro Pumps
+SN-800214,FB-1026,FB-1026,U-0214,Pump controller PC-100,2008-08-16,Shipped,AquaFlow Systems
+SN-800215,FB-1026,FB-1026,U-0215,Pump controller PC-100,2008-08-16,Shipped,Ganga Pumps Ltd
+SN-800216,FB-1026,FB-1026,U-0216,Pump controller PC-100,2008-08-16,Shipped,AquaFlow Systems
+SN-800217,FB-1026,FB-1026,U-0217,Pump controller PC-100,2008-08-16,Shipped,GreenField Water
+SN-800218,FB-1026,FB-1026,U-0218,Pump controller PC-100,2008-08-16,Shipped,Shakti Irrigation
+SN-800219,FB-1026,FB-1026,U-0219,Pump controller PC-100,2008-08-16,Scrapped,
+SN-800220,FB-1026,FB-1026,U-0220,Pump controller PC-100,2008-08-16,Shipped,Kirloskar Agro Pumps
+SN-800221,FB-1026,FB-1026,U-0221,Pump controller PC-100,2008-08-16,Shipped,Kirloskar Agro Pumps
+SN-800222,FB-1026,FB-1026,U-0222,Pump controller PC-100,2008-08-16,Shipped,Kirloskar Agro Pumps
+SN-800223,FB-1026,FB-1026,U-0223,Pump controller PC-100,2008-08-16,Scrapped,
+SN-800224,FB-1026,FB-1026,U-0224,Pump controller PC-100,2008-08-16,Shipped,AquaFlow Systems
+SN-800225,FB-1027,FB-1027,U-0225,Pump controller PC-100,2008-08-17,Shipped,GreenField Water
+SN-800226,FB-1027,FB-1027,U-0226,Pump controller PC-100,2008-08-17,Shipped,Shakti Irrigation
+SN-800227,FB-1027,FB-1027,U-0227,Pump controller PC-100,2008-08-17,Shipped,AquaFlow Systems
+SN-800228,FB-1027,FB-1027,U-0228,Pump controller PC-100,2008-08-17,Shipped,AquaFlow Systems
+SN-800229,FB-1027,FB-1027,U-0229,Pump controller PC-100,2008-08-17,Shipped,Shakti Irrigation
+SN-800230,FB-1027,FB-1027,U-0230,Pump controller PC-100,2008-08-17,Shipped,GreenField Water
+SN-800231,FB-1027,FB-1027,U-0231,Pump controller PC-100,2008-08-17,Shipped,AquaFlow Systems
+SN-800232,FB-1027,FB-1027,U-0232,Pump controller PC-100,2008-08-17,Scrapped,
+SN-800233,FB-1027,FB-1027,U-0233,Pump controller PC-100,2008-08-17,Shipped,AquaFlow Systems
+SN-800234,FB-1027,FB-1027,U-0234,Pump controller PC-100,2008-08-17,Shipped,AquaFlow Systems
+SN-800235,FB-1027,FB-1027,U-0235,Pump controller PC-100,2008-08-17,Shipped,AquaFlow Systems
+SN-800236,FB-1027,FB-1027,U-0236,Pump controller PC-100,2008-08-17,Scrapped,
+SN-800237,FB-1027,FB-1027,U-0237,Pump controller PC-100,2008-08-17,Scrapped,
+SN-800238,FB-1027,FB-1027,U-0238,Pump controller PC-100,2008-08-17,Shipped,AquaFlow Systems
+SN-800239,FB-1027,FB-1027,U-0239,Pump controller PC-100,2008-08-17,Scrapped,
+SN-800240,FB-1027,FB-1027,U-0240,Pump controller PC-100,2008-08-17,Shipped,GreenField Water
+SN-800241,FB-1027,FB-1027,U-0241,Pump controller PC-100,2008-08-17,Scrapped,
+SN-800242,FB-1028,FB-1028,U-0242,Pump controller PC-200,2008-08-18,Scrapped,
+SN-800243,FB-1028,FB-1028,U-0243,Pump controller PC-200,2008-08-18,Shipped,Ganga Pumps Ltd
+SN-800244,FB-1028,FB-1028,U-0244,Pump controller PC-200,2008-08-18,Scrapped,
+SN-800245,FB-1028,FB-1028,U-0245,Pump controller PC-200,2008-08-18,Scrapped,
+SN-800246,FB-1028,FB-1028,U-0246,Pump controller PC-200,2008-08-18,Shipped,Shakti Irrigation
+SN-800247,FB-1028,FB-1028,U-0247,Pump controller PC-200,2008-08-18,Shipped,Ganga Pumps Ltd
+SN-800248,FB-1028,FB-1028,U-0248,Pump controller PC-200,2008-08-18,Shipped,GreenField Water
+SN-800249,FB-1028,FB-1028,U-0249,Pump controller PC-200,2008-08-18,Shipped,Kirloskar Agro Pumps
+SN-800250,FB-1028,FB-1028,U-0250,Pump controller PC-200,2008-08-18,Shipped,Kirloskar Agro Pumps
+SN-800251,FB-1028,FB-1028,U-0251,Pump controller PC-200,2008-08-18,Shipped,Kirloskar Agro Pumps
+SN-800252,FB-1028,FB-1028,U-0252,Pump controller PC-200,2008-08-18,Shipped,GreenField Water
+SN-800253,FB-1028,FB-1028,U-0253,Pump controller PC-200,2008-08-18,Shipped,GreenField Water
+SN-800254,FB-1028,FB-1028,U-0254,Pump controller PC-200,2008-08-18,Shipped,AquaFlow Systems
+SN-800255,FB-1028,FB-1028,U-0255,Pump controller PC-200,2008-08-18,Shipped,AquaFlow Systems
+SN-800256,FB-1028,FB-1028,U-0256,Pump controller PC-200,2008-08-18,Shipped,GreenField Water
+SN-800257,FB-1028,FB-1028,U-0257,Pump controller PC-200,2008-08-18,Shipped,Kirloskar Agro Pumps
+SN-800258,FB-1028,FB-1028,U-0258,Pump controller PC-200,2008-08-18,Shipped,GreenField Water
+SN-800259,FB-1028,FB-1028,U-0259,Pump controller PC-200,2008-08-18,Shipped,Kirloskar Agro Pumps
+SN-800260,FB-1028,FB-1028,U-0260,Pump controller PC-200,2008-08-18,Shipped,Ganga Pumps Ltd
+SN-800261,FB-1028,FB-1028,U-0261,Pump controller PC-200,2008-08-18,Shipped,GreenField Water
+SN-800262,FB-1028,FB-1028,U-0262,Pump controller PC-200,2008-08-18,Shipped,Shakti Irrigation
+SN-800263,FB-1028,FB-1028,U-0263,Pump controller PC-200,2008-08-18,Shipped,Ganga Pumps Ltd
+SN-800264,FB-1028,FB-1028,U-0264,Pump controller PC-200,2008-08-18,Shipped,Shakti Irrigation
+SN-800265,FB-1028,FB-1028,U-0265,Pump controller PC-200,2008-08-18,Shipped,Kirloskar Agro Pumps
+SN-800266,FB-1028,FB-1028,U-0266,Pump controller PC-200,2008-08-18,Shipped,Kirloskar Agro Pumps
+SN-800267,FB-1028,FB-1028,U-0267,Pump controller PC-200,2008-08-18,Shipped,Kirloskar Agro Pumps
+SN-800268,FB-1028,FB-1028,U-0268,Pump controller PC-200,2008-08-18,Shipped,Kirloskar Agro Pumps
+SN-800269,FB-1028,FB-1028,U-0269,Pump controller PC-200,2008-08-18,Shipped,Ganga Pumps Ltd
+SN-800270,FB-1028,FB-1028,U-0270,Pump controller PC-200,2008-08-18,Shipped,Shakti Irrigation
+SN-800271,FB-1028,FB-1028,U-0271,Pump controller PC-200,2008-08-18,Shipped,AquaFlow Systems
+SN-800272,FB-1028,FB-1028,U-0272,Pump controller PC-200,2008-08-18,Shipped,Kirloskar Agro Pumps
+SN-800273,FB-1028,FB-1028,U-0273,Pump controller PC-200,2008-08-18,Shipped,Kirloskar Agro Pumps
+SN-800274,FB-1028,FB-1028,U-0274,Pump controller PC-200,2008-08-18,Scrapped,
+SN-800275,FB-1028,FB-1028,U-0275,Pump controller PC-200,2008-08-18,Shipped,GreenField Water
+SN-800276,FB-1028,FB-1028,U-0276,Pump controller PC-200,2008-08-18,Shipped,AquaFlow Systems
+SN-800277,FB-1028,FB-1028,U-0277,Pump controller PC-200,2008-08-18,Shipped,GreenField Water
+SN-800278,FB-1028,FB-1028,U-0278,Pump controller PC-200,2008-08-18,Scrapped,
+SN-800279,FB-1028,FB-1028,U-0279,Pump controller PC-200,2008-08-18,Shipped,Ganga Pumps Ltd
+SN-800280,FB-1028,FB-1028,U-0280,Pump controller PC-200,2008-08-18,Shipped,GreenField Water
+SN-800281,FB-1028,FB-1028,U-0281,Pump controller PC-200,2008-08-18,Shipped,Shakti Irrigation
+SN-800282,FB-1029,FB-1029,U-0282,Pump controller PC-100,2008-08-19,Shipped,AquaFlow Systems
+SN-800283,FB-1029,FB-1029,U-0283,Pump controller PC-100,2008-08-19,Scrapped,
+SN-800284,FB-1029,FB-1029,U-0284,Pump controller PC-100,2008-08-19,Shipped,Ganga Pumps Ltd
+SN-800285,FB-1029,FB-1029,U-0285,Pump controller PC-100,2008-08-19,Shipped,Ganga Pumps Ltd
+SN-800286,FB-1029,FB-1029,U-0286,Pump controller PC-100,2008-08-19,Shipped,AquaFlow Systems
+SN-800287,FB-1029,FB-1029,U-0287,Pump controller PC-100,2008-08-19,Shipped,GreenField Water
+SN-800288,FB-1029,FB-1029,U-0288,Pump controller PC-100,2008-08-19,Shipped,Ganga Pumps Ltd
+SN-800289,FB-1029,FB-1029,U-0289,Pump controller PC-100,2008-08-19,Shipped,GreenField Water
+SN-800290,FB-1029,FB-1029,U-0290,Pump controller PC-100,2008-08-19,Shipped,Ganga Pumps Ltd
+SN-800291,FB-1029,FB-1029,U-0291,Pump controller PC-100,2008-08-19,Shipped,Shakti Irrigation
+SN-800292,FB-1029,FB-1029,U-0292,Pump controller PC-100,2008-08-19,Scrapped,
+SN-800293,FB-1029,FB-1029,U-0293,Pump controller PC-100,2008-08-19,Shipped,Ganga Pumps Ltd
+SN-800294,FB-1029,FB-1029,U-0294,Pump controller PC-100,2008-08-19,Shipped,Ganga Pumps Ltd
+SN-800295,FB-1029,FB-1029,U-0295,Pump controller PC-100,2008-08-19,Scrapped,
+SN-800296,FB-1029,FB-1029,U-0296,Pump controller PC-100,2008-08-19,Shipped,Kirloskar Agro Pumps
+SN-800297,FB-1029,FB-1029,U-0297,Pump controller PC-100,2008-08-19,Shipped,Kirloskar Agro Pumps
+SN-800298,FB-1029,FB-1029,U-0298,Pump controller PC-100,2008-08-19,Shipped,AquaFlow Systems
+SN-800299,FB-1029,FB-1029,U-0299,Pump controller PC-100,2008-08-19,Shipped,Kirloskar Agro Pumps
+SN-800300,FB-1029,FB-1029,U-0300,Pump controller PC-100,2008-08-19,Shipped,Kirloskar Agro Pumps
+SN-800301,,FB-1099,U-0301,Pump controller PC-100,2008-08-19,Shipped,Shakti Irrigation
+SN-800302,FB-1029,FB-1029,U-0302,Pump controller PC-100,2008-08-19,Shipped,Shakti Irrigation
+SN-800303,FB-1029,FB-1029,U-0303,Pump controller PC-100,2008-08-19,Shipped,Ganga Pumps Ltd
+SN-800304,FB-1029,FB-1029,U-0304,Pump controller PC-100,2008-08-19,Shipped,Ganga Pumps Ltd
+SN-800305,FB-1029,FB-1029,U-0305,Pump controller PC-100,2008-08-19,Shipped,Ganga Pumps Ltd
+SN-800306,FB-1029,FB-1029,U-0306,Pump controller PC-100,2008-08-19,Shipped,Kirloskar Agro Pumps
+SN-800307,FB-1029,FB-1029,U-0307,Pump controller PC-100,2008-08-19,Shipped,GreenField Water
+SN-800308,FB-1029,FB-1029,U-0308,Pump controller PC-100,2008-08-19,Shipped,Ganga Pumps Ltd
+SN-800309,FB-1029,FB-1029,U-0309,Pump controller PC-100,2008-08-19,Shipped,AquaFlow Systems
+SN-800310,FB-1029,FB-1029,U-0310,Pump controller PC-100,2008-08-19,Shipped,GreenField Water
+SN-800311,FB-1029,FB-1029,U-0311,Pump controller PC-100,2008-08-19,Shipped,Ganga Pumps Ltd
+SN-800312,FB-1029,FB-1029,U-0312,Pump controller PC-100,2008-08-19,Shipped,GreenField Water
+SN-800313,FB-1029,FB-1029,U-0313,Pump controller PC-100,2008-08-19,Shipped,AquaFlow Systems
+SN-800314,FB-1029,FB-1029,U-0314,Pump controller PC-100,2008-08-19,Shipped,Kirloskar Agro Pumps
+SN-800315,FB-1029,FB-1029,U-0315,Pump controller PC-100,2008-08-19,Shipped,Kirloskar Agro Pumps
+SN-800316,FB-1029,FB-1029,U-0316,Pump controller PC-100,2008-08-19,Shipped,AquaFlow Systems
+SN-800317,FB-1029,FB-1029,U-0317,Pump controller PC-100,2008-08-19,Shipped,Kirloskar Agro Pumps
+SN-800318,FB-1030,FB-1030,U-0318,Pump controller PC-100,2008-08-20,Shipped,Ganga Pumps Ltd
+SN-800319,FB-1030,FB-1030,U-0319,Pump controller PC-100,2008-08-20,Shipped,Shakti Irrigation
+SN-800320,FB-1030,FB-1030,U-0320,Pump controller PC-100,2008-08-20,Shipped,Shakti Irrigation
+SN-800321,FB-1030,FB-1030,U-0321,Pump controller PC-100,2008-08-20,Shipped,Shakti Irrigation
+SN-800322,FB-1030,FB-1030,U-0322,Pump controller PC-100,2008-08-20,Scrapped,
+SN-800323,FB-1030,FB-1030,U-0323,Pump controller PC-100,2008-08-20,Shipped,Kirloskar Agro Pumps
+SN-800324,FB-1030,FB-1030,U-0324,Pump controller PC-100,2008-08-20,Scrapped,
+SN-800325,FB-1030,FB-1030,U-0325,Pump controller PC-100,2008-08-20,Shipped,Ganga Pumps Ltd
+SN-800326,FB-1030,FB-1030,U-0326,Pump controller PC-100,2008-08-20,Shipped,AquaFlow Systems
+SN-800327,FB-1030,FB-1030,U-0327,Pump controller PC-100,2008-08-20,Scrapped,
+SN-800328,FB-1030,FB-1030,U-0328,Pump controller PC-100,2008-08-20,Scrapped,
+SN-800329,FB-1030,FB-1030,U-0329,Pump controller PC-100,2008-08-20,Shipped,GreenField Water
+SN-800330,FB-1030,FB-1030,U-0330,Pump controller PC-100,2008-08-20,Shipped,Ganga Pumps Ltd
+SN-800331,FB-1030,FB-1030,U-0331,Pump controller PC-100,2008-08-20,Shipped,Kirloskar Agro Pumps
+SN-800332,FB-1030,FB-1030,U-0332,Pump controller PC-100,2008-08-20,Shipped,Ganga Pumps Ltd
+SN-800333,FB-1030,FB-1030,U-0333,Pump controller PC-100,2008-08-20,Shipped,Shakti Irrigation
+SN-800334,FB-1030,FB-1030,U-0334,Pump controller PC-100,2008-08-20,Shipped,GreenField Water
+SN-800335,FB-1030,FB-1030,U-0335,Pump controller PC-100,2008-08-20,Shipped,Kirloskar Agro Pumps
+SN-800336,FB-1030,FB-1030,U-0336,Pump controller PC-100,2008-08-20,Shipped,Shakti Irrigation
+SN-800337,FB-1030,FB-1030,U-0337,Pump controller PC-100,2008-08-20,Scrapped,
+SN-800338,FB-1030,FB-1030,U-0338,Pump controller PC-100,2008-08-20,Shipped,GreenField Water
+SN-800339,FB-1030,FB-1030,U-0339,Pump controller PC-100,2008-08-20,Shipped,GreenField Water
+SN-800340,FB-1030,FB-1030,U-0340,Pump controller PC-100,2008-08-20,Shipped,GreenField Water
+SN-800341,FB-1030,FB-1030,U-0341,Pump controller PC-100,2008-08-20,Shipped,Ganga Pumps Ltd
+SN-800342,FB-1030,FB-1030,U-0342,Pump controller PC-100,2008-08-20,Shipped,Shakti Irrigation
+SN-800343,FB-1030,FB-1030,U-0343,Pump controller PC-100,2008-08-20,Shipped,AquaFlow Systems
+SN-800344,FB-1030,FB-1030,U-0344,Pump controller PC-100,2008-08-20,Shipped,Kirloskar Agro Pumps
+SN-800345,FB-1030,FB-1030,U-0345,Pump controller PC-100,2008-08-20,Scrapped,
+SN-800346,FB-1031,FB-1031,U-0346,Pump controller PC-200,2008-08-21,Shipped,Ganga Pumps Ltd
+SN-800347,FB-1031,FB-1031,U-0347,Pump controller PC-200,2008-08-21,Shipped,AquaFlow Systems
+SN-800348,FB-1031,FB-1031,U-0348,Pump controller PC-200,2008-08-21,Shipped,Shakti Irrigation
+SN-800349,FB-1031,FB-1031,U-0349,Pump controller PC-200,2008-08-21,Shipped,AquaFlow Systems
+SN-800350,FB-1031,FB-1031,U-0350,Pump controller PC-200,2008-08-21,Shipped,Kirloskar Agro Pumps
+SN-800351,FB-1031,FB-1031,U-0351,Pump controller PC-200,2008-08-21,Shipped,Shakti Irrigation
+SN-800352,FB-1031,FB-1031,U-0352,Pump controller PC-200,2008-08-21,Scrapped,
+SN-800353,FB-1031,FB-1031,U-0353,Pump controller PC-200,2008-08-21,Shipped,AquaFlow Systems
+SN-800354,FB-1031,FB-1031,U-0354,Pump controller PC-200,2008-08-21,Shipped,Shakti Irrigation
+SN-800355,FB-1031,FB-1031,U-0355,Pump controller PC-200,2008-08-21,Shipped,Ganga Pumps Ltd
+SN-800356,FB-1031,FB-1031,U-0356,Pump controller PC-200,2008-08-21,Shipped,GreenField Water
+SN-800357,FB-1031,FB-1031,U-0357,Pump controller PC-200,2008-08-21,Shipped,GreenField Water
+SN-800358,FB-1031,FB-1031,U-0358,Pump controller PC-200,2008-08-21,Shipped,Kirloskar Agro Pumps
+SN-800359,FB-1031,FB-1031,U-0359,Pump controller PC-200,2008-08-21,Shipped,Shakti Irrigation
+SN-800360,FB-1031,FB-1031,U-0360,Pump controller PC-200,2008-08-21,Shipped,Kirloskar Agro Pumps
+SN-800361,FB-1031,FB-1031,U-0361,Pump controller PC-200,2008-08-21,Shipped,GreenField Water
+SN-800362,FB-1031,FB-1031,U-0362,Pump controller PC-200,2008-08-21,Shipped,Kirloskar Agro Pumps
+SN-800363,FB-1031,FB-1031,U-0363,Pump controller PC-200,2008-08-21,Shipped,Shakti Irrigation
+SN-800364,FB-1031,FB-1031,U-0364,Pump controller PC-200,2008-08-21,Shipped,AquaFlow Systems
+SN-800365,FB-1031,FB-1031,U-0365,Pump controller PC-200,2008-08-21,Shipped,Kirloskar Agro Pumps
+SN-800366,FB-1031,FB-1031,U-0366,Pump controller PC-200,2008-08-21,Shipped,Ganga Pumps Ltd
+SN-800367,FB-1031,FB-1031,U-0367,Pump controller PC-200,2008-08-21,Shipped,Shakti Irrigation
+SN-800368,FB-1031,FB-1031,U-0368,Pump controller PC-200,2008-08-21,Shipped,GreenField Water
+SN-800369,FB-1031,FB-1031,U-0369,Pump controller PC-200,2008-08-21,Scrapped,
+SN-800370,FB-1031,FB-1031,U-0370,Pump controller PC-200,2008-08-21,Shipped,AquaFlow Systems
+SN-800371,FB-1031,FB-1031,U-0371,Pump controller PC-200,2008-08-21,Shipped,Kirloskar Agro Pumps
+SN-800372,FB-1031,FB-1031,U-0372,Pump controller PC-200,2008-08-21,Shipped,Ganga Pumps Ltd
+SN-800373,FB-1031,FB-1031,U-0373,Pump controller PC-200,2008-08-21,Shipped,AquaFlow Systems
+SN-800374,FB-1031,FB-1031,U-0374,Pump controller PC-200,2008-08-21,Scrapped,
+SN-800375,FB-1031,FB-1031,U-0375,Pump controller PC-200,2008-08-21,Shipped,Ganga Pumps Ltd
+SN-800376,FB-1031,FB-1031,U-0376,Pump controller PC-200,2008-08-21,Shipped,GreenField Water
+SN-800377,FB-1031,FB-1031,U-0377,Pump controller PC-200,2008-08-21,Shipped,AquaFlow Systems
+SN-800378,FB-1031,FB-1031,U-0378,Pump controller PC-200,2008-08-21,Shipped,Ganga Pumps Ltd
+SN-800379,FB-1031,FB-1031,U-0379,Pump controller PC-200,2008-08-21,Shipped,Ganga Pumps Ltd
+SN-800380,FB-1031,FB-1031,U-0380,Pump controller PC-200,2008-08-21,Shipped,AquaFlow Systems
+SN-800381,FB-1031,FB-1031,U-0381,Pump controller PC-200,2008-08-21,Shipped,GreenField Water
+SN-800382,FB-1031,FB-1031,U-0382,Pump controller PC-200,2008-08-21,Shipped,Shakti Irrigation
+SN-800383,FB-1031,FB-1031,U-0383,Pump controller PC-200,2008-08-21,Shipped,Kirloskar Agro Pumps
+SN-800384,FB-1031,FB-1031,U-0384,Pump controller PC-200,2008-08-21,Shipped,AquaFlow Systems
+SN-800385,FB-1031,FB-1031,U-0385,Pump controller PC-200,2008-08-21,Shipped,AquaFlow Systems
+SN-800386,FB-1031,FB-1031,U-0386,Pump controller PC-200,2008-08-21,Shipped,Shakti Irrigation
+SN-800387,FB-1031,FB-1031,U-0387,Pump controller PC-200,2008-08-21,Shipped,Shakti Irrigation
+SN-800388,FB-1031,FB-1031,U-0388,Pump controller PC-200,2008-08-21,Shipped,AquaFlow Systems
+SN-800389,,,U-0389,Pump controller PC-200,2008-08-21,Shipped,Ganga Pumps Ltd
+SN-800390,FB-1032,FB-1032,U-0390,Pump controller PC-100,2008-08-22,Shipped,AquaFlow Systems
+SN-800391,FB-1032,FB-1032,U-0391,Pump controller PC-100,2008-08-22,Shipped,Ganga Pumps Ltd
+SN-800392,FB-1032,FB-1032,U-0392,Pump controller PC-100,2008-08-22,Shipped,Shakti Irrigation
+SN-800393,FB-1032,FB-1032,U-0393,Pump controller PC-100,2008-08-22,Scrapped,
+SN-800394,FB-1032,FB-1032,U-0394,Pump controller PC-100,2008-08-22,Shipped,Kirloskar Agro Pumps
+SN-800395,FB-1032,FB-1032,U-0395,Pump controller PC-100,2008-08-22,Shipped,GreenField Water
+SN-800396,FB-1032,FB-1032,U-0396,Pump controller PC-100,2008-08-22,Shipped,Shakti Irrigation
+SN-800397,FB-1032,FB-1032,U-0397,Pump controller PC-100,2008-08-22,Shipped,GreenField Water
+SN-800398,FB-1032,FB-1032,U-0398,Pump controller PC-100,2008-08-22,Shipped,GreenField Water
+SN-800399,FB-1032,FB-1032,U-0399,Pump controller PC-100,2008-08-22,Shipped,GreenField Water
+SN-800400,FB-1032,FB-1032,U-0400,Pump controller PC-100,2008-08-22,Shipped,Ganga Pumps Ltd
+SN-800401,FB-1032,FB-1032,U-0401,Pump controller PC-100,2008-08-22,Shipped,Ganga Pumps Ltd
+SN-800402,FB-1032,FB-1032,U-0402,Pump controller PC-100,2008-08-22,Shipped,Shakti Irrigation
+SN-800403,FB-1032,FB-1032,U-0403,Pump controller PC-100,2008-08-22,Shipped,Ganga Pumps Ltd
+SN-800404,FB-1032,FB-1032,U-0404,Pump controller PC-100,2008-08-22,Shipped,Shakti Irrigation
+SN-800405,FB-1032,FB-1032,U-0405,Pump controller PC-100,2008-08-22,Shipped,AquaFlow Systems
+SN-800406,FB-1032,FB-1032,U-0406,Pump controller PC-100,2008-08-22,Shipped,Ganga Pumps Ltd
+SN-800407,FB-1032,FB-1032,U-0407,Pump controller PC-100,2008-08-22,Scrapped,
+SN-800408,FB-1032,FB-1032,U-0408,Pump controller PC-100,2008-08-22,Shipped,GreenField Water
+SN-800409,FB-1032,FB-1032,U-0409,Pump controller PC-100,2008-08-22,Shipped,Shakti Irrigation
+SN-800410,FB-1032,FB-1032,U-0410,Pump controller PC-100,2008-08-22,Shipped,Shakti Irrigation
+SN-800411,FB-1032,FB-1032,U-0411,Pump controller PC-100,2008-08-22,Shipped,Kirloskar Agro Pumps
+SN-800412,FB-1032,FB-1032,U-0412,Pump controller PC-100,2008-08-22,Shipped,GreenField Water
+SN-800413,FB-1032,FB-1032,U-0413,Pump controller PC-100,2008-08-22,Shipped,Kirloskar Agro Pumps
+SN-800414,FB-1032,FB-1032,U-0414,Pump controller PC-100,2008-08-22,Shipped,AquaFlow Systems
+SN-800415,FB-1032,FB-1032,U-0415,Pump controller PC-100,2008-08-22,Shipped,Ganga Pumps Ltd
+SN-800416,FB-1032,FB-1032,U-0416,Pump controller PC-100,2008-08-22,Shipped,Ganga Pumps Ltd
+SN-800417,FB-1032,FB-1032,U-0417,Pump controller PC-100,2008-08-22,Shipped,Ganga Pumps Ltd
+SN-800418,FB-1032,FB-1032,U-0418,Pump controller PC-100,2008-08-22,Shipped,Shakti Irrigation
+SN-800419,FB-1032,FB-1032,U-0419,Pump controller PC-100,2008-08-22,Shipped,GreenField Water
+SN-800420,FB-1032,FB-1032,U-0420,Pump controller PC-100,2008-08-22,Shipped,AquaFlow Systems
+SN-800421,FB-1032,FB-1032,U-0421,Pump controller PC-100,2008-08-22,Shipped,Shakti Irrigation
+SN-800422,FB-1032,FB-1032,U-0422,Pump controller PC-100,2008-08-22,Shipped,GreenField Water
+SN-800423,FB-1032,FB-1032,U-0423,Pump controller PC-100,2008-08-22,Shipped,Kirloskar Agro Pumps
+SN-800424,FB-1032,FB-1032,U-0424,Pump controller PC-100,2008-08-22,Shipped,Shakti Irrigation
+SN-800425,FB-1032,FB-1032,U-0425,Pump controller PC-100,2008-08-22,Scrapped,
+SN-800426,FB-1032,FB-1032,U-0426,Pump controller PC-100,2008-08-22,Shipped,Ganga Pumps Ltd
+SN-800427,FB-1032,FB-1032,U-0427,Pump controller PC-100,2008-08-22,Shipped,Ganga Pumps Ltd
+SN-800428,FB-1032,FB-1032,U-0428,Pump controller PC-100,2008-08-22,Shipped,Shakti Irrigation
+SN-800429,FB-1032,FB-1032,U-0429,Pump controller PC-100,2008-08-22,Shipped,Kirloskar Agro Pumps
+SN-800430,FB-1033,FB-1033,U-0430,Pump controller PC-100,2008-08-23,Shipped,Ganga Pumps Ltd
+SN-800431,FB-1033,FB-1033,U-0431,Pump controller PC-100,2008-08-23,Shipped,Kirloskar Agro Pumps
+SN-800432,FB-1033,FB-1033,U-0432,Pump controller PC-100,2008-08-23,Shipped,AquaFlow Systems
+SN-800433,FB-1033,FB-1033,U-0433,Pump controller PC-100,2008-08-23,Shipped,Ganga Pumps Ltd
+SN-800434,FB-1033,FB-1033,U-0434,Pump controller PC-100,2008-08-23,Shipped,Ganga Pumps Ltd
+SN-800435,FB-1033,FB-1033,U-0435,Pump controller PC-100,2008-08-23,Shipped,AquaFlow Systems
+SN-800436,FB-1033,FB-1033,U-0436,Pump controller PC-100,2008-08-23,Shipped,GreenField Water
+SN-800437,FB-1033,FB-1033,U-0437,Pump controller PC-100,2008-08-23,Shipped,GreenField Water
+SN-800438,FB-1033,FB-1033,U-0438,Pump controller PC-100,2008-08-23,Shipped,AquaFlow Systems
+SN-800439,FB-1033,FB-1033,U-0439,Pump controller PC-100,2008-08-23,Shipped,Shakti Irrigation
+SN-800440,FB-1033,FB-1033,U-0440,Pump controller PC-100,2008-08-23,Shipped,Ganga Pumps Ltd
+SN-800441,FB-1033,FB-1033,U-0441,Pump controller PC-100,2008-08-23,Shipped,AquaFlow Systems
+SN-800442,FB-1033,FB-1033,U-0442,Pump controller PC-100,2008-08-23,Scrapped,
+SN-800443,FB-1034,FB-1034,U-0443,Pump controller PC-200,2008-08-24,Shipped,AquaFlow Systems
+SN-800444,FB-1034,FB-1034,U-0444,Pump controller PC-200,2008-08-24,Shipped,GreenField Water
+SN-800445,FB-1034,FB-1034,U-0445,Pump controller PC-200,2008-08-24,Shipped,GreenField Water
+SN-800446,FB-1034,FB-1034,U-0446,Pump controller PC-200,2008-08-24,Shipped,AquaFlow Systems
+SN-800447,FB-1034,FB-1034,U-0447,Pump controller PC-200,2008-08-24,Shipped,Kirloskar Agro Pumps
+SN-800448,FB-1034,FB-1034,U-0448,Pump controller PC-200,2008-08-24,Shipped,Ganga Pumps Ltd
+SN-800449,FB-1034,FB-1034,U-0449,Pump controller PC-200,2008-08-24,Scrapped,
+SN-800450,FB-1035,FB-1035,U-0450,Pump controller PC-100,2008-08-25,Shipped,Shakti Irrigation
+SN-800451,FB-1036,FB-1036,U-0451,Pump controller PC-100,2008-08-27,Shipped,AquaFlow Systems
+SN-800452,FB-1036,FB-1036,U-0452,Pump controller PC-100,2008-08-27,Shipped,Ganga Pumps Ltd
+SN-800453,FB-1036,FB-1036,U-0453,Pump controller PC-100,2008-08-27,Shipped,AquaFlow Systems
+SN-800454,FB-1036,FB-1036,U-0454,Pump controller PC-100,2008-08-27,Shipped,Ganga Pumps Ltd
+SN-800455,FB-1036,FB-1036,U-0455,Pump controller PC-100,2008-08-27,Shipped,AquaFlow Systems
+SN-800456,,,U-0456,Pump controller PC-100,2008-08-27,Shipped,GreenField Water
+SN-800457,FB-1036,FB-1036,U-0457,Pump controller PC-100,2008-08-27,Shipped,GreenField Water
+SN-800458,FB-1036,FB-1036,U-0458,Pump controller PC-100,2008-08-27,Shipped,AquaFlow Systems
+SN-800459,FB-1037,FB-1037,U-0459,Pump controller PC-200,2008-08-28,Shipped,Ganga Pumps Ltd
+SN-800460,FB-1037,FB-1037,U-0460,Pump controller PC-200,2008-08-28,Shipped,Ganga Pumps Ltd
+SN-800461,FB-1037,FB-1037,U-0461,Pump controller PC-200,2008-08-28,Shipped,AquaFlow Systems
+SN-800462,FB-1037,FB-1037,U-0462,Pump controller PC-200,2008-08-28,Shipped,Shakti Irrigation
+SN-800463,FB-1037,FB-1037,U-0463,Pump controller PC-200,2008-08-28,Shipped,GreenField Water
+SN-800464,FB-1037,FB-1037,U-0464,Pump controller PC-200,2008-08-28,Shipped,Ganga Pumps Ltd
+SN-800465,FB-1037,FB-1037,U-0465,Pump controller PC-200,2008-08-28,Shipped,AquaFlow Systems
+SN-800466,FB-1037,FB-1037,U-0466,Pump controller PC-200,2008-08-28,Shipped,AquaFlow Systems
+SN-800467,FB-1037,FB-1037,U-0467,Pump controller PC-200,2008-08-28,Shipped,AquaFlow Systems
+SN-800468,FB-1037,FB-1037,U-0468,Pump controller PC-200,2008-08-28,Shipped,Ganga Pumps Ltd
+SN-800469,FB-1037,FB-1037,U-0469,Pump controller PC-200,2008-08-28,Shipped,Kirloskar Agro Pumps
+SN-800470,FB-1037,FB-1037,U-0470,Pump controller PC-200,2008-08-28,Shipped,Ganga Pumps Ltd
+SN-800471,,FB-1099,U-0471,Pump controller PC-200,2008-08-28,Shipped,Shakti Irrigation
+SN-800472,FB-1037,FB-1037,U-0472,Pump controller PC-200,2008-08-28,Shipped,AquaFlow Systems
+SN-800473,FB-1037,FB-1037,U-0473,Pump controller PC-200,2008-08-28,Shipped,Ganga Pumps Ltd
+SN-800474,FB-1037,FB-1037,U-0474,Pump controller PC-200,2008-08-28,Shipped,Kirloskar Agro Pumps
+SN-800475,FB-1037,FB-1037,U-0475,Pump controller PC-200,2008-08-28,Shipped,Kirloskar Agro Pumps
+SN-800476,FB-1037,FB-1037,U-0476,Pump controller PC-200,2008-08-28,Shipped,Kirloskar Agro Pumps
+SN-800477,FB-1037,FB-1037,U-0477,Pump controller PC-200,2008-08-28,Shipped,Ganga Pumps Ltd
+SN-800478,FB-1037,FB-1037,U-0478,Pump controller PC-200,2008-08-28,Shipped,Kirloskar Agro Pumps
+SN-800479,FB-1037,FB-1037,U-0479,Pump controller PC-200,2008-08-28,Shipped,AquaFlow Systems
+SN-800480,FB-1037,FB-1037,U-0480,Pump controller PC-200,2008-08-28,Shipped,Ganga Pumps Ltd
+SN-800481,FB-1037,FB-1037,U-0481,Pump controller PC-200,2008-08-28,Shipped,AquaFlow Systems
+SN-800482,FB-1037,FB-1037,U-0482,Pump controller PC-200,2008-08-28,Shipped,Kirloskar Agro Pumps
+SN-800483,FB-1037,FB-1037,U-0483,Pump controller PC-200,2008-08-28,Shipped,Kirloskar Agro Pumps
+SN-800484,FB-1037,FB-1037,U-0484,Pump controller PC-200,2008-08-28,Shipped,AquaFlow Systems
+SN-800485,FB-1037,FB-1037,U-0485,Pump controller PC-200,2008-08-28,Shipped,Ganga Pumps Ltd
+SN-800486,FB-1037,FB-1037,U-0486,Pump controller PC-200,2008-08-28,Shipped,Ganga Pumps Ltd
+SN-800487,FB-1037,FB-1037,U-0487,Pump controller PC-200,2008-08-28,Shipped,Kirloskar Agro Pumps
+SN-800488,FB-1037,FB-1037,U-0488,Pump controller PC-200,2008-08-28,Shipped,Kirloskar Agro Pumps
+SN-800489,FB-1037,FB-1037,U-0489,Pump controller PC-200,2008-08-28,Shipped,GreenField Water
+SN-800490,FB-1037,FB-1037,U-0490,Pump controller PC-200,2008-08-28,Shipped,GreenField Water
+SN-800491,FB-1037,FB-1037,U-0491,Pump controller PC-200,2008-08-28,Shipped,Shakti Irrigation
+SN-800492,FB-1037,FB-1037,U-0492,Pump controller PC-200,2008-08-28,Shipped,Kirloskar Agro Pumps
+SN-800493,FB-1037,FB-1037,U-0493,Pump controller PC-200,2008-08-28,Shipped,Shakti Irrigation
+SN-800494,FB-1037,FB-1037,U-0494,Pump controller PC-200,2008-08-28,Shipped,Kirloskar Agro Pumps
+SN-800495,FB-1037,FB-1037,U-0495,Pump controller PC-200,2008-08-28,Shipped,GreenField Water
+SN-800496,FB-1037,FB-1037,U-0496,Pump controller PC-200,2008-08-28,Scrapped,
+SN-800497,FB-1037,FB-1037,U-0497,Pump controller PC-200,2008-08-28,Shipped,GreenField Water
+SN-800498,FB-1037,FB-1037,U-0498,Pump controller PC-200,2008-08-28,Shipped,AquaFlow Systems
+SN-800499,FB-1037,FB-1037,U-0499,Pump controller PC-200,2008-08-28,Shipped,GreenField Water
+SN-800500,FB-1037,FB-1037,U-0500,Pump controller PC-200,2008-08-28,Shipped,Shakti Irrigation
+SN-800501,FB-1037,FB-1037,U-0501,Pump controller PC-200,2008-08-28,Shipped,Ganga Pumps Ltd
+SN-800502,,,U-0502,Pump controller PC-100,2008-08-29,Shipped,Kirloskar Agro Pumps
+SN-800503,FB-1038,FB-1038,U-0503,Pump controller PC-100,2008-08-29,Shipped,AquaFlow Systems
+SN-800504,FB-1038,FB-1038,U-0504,Pump controller PC-100,2008-08-29,Shipped,GreenField Water
+SN-800505,FB-1038,FB-1038,U-0505,Pump controller PC-100,2008-08-29,Shipped,Shakti Irrigation
+SN-800506,FB-1038,FB-1038,U-0506,Pump controller PC-100,2008-08-29,Shipped,AquaFlow Systems
+SN-800507,FB-1038,FB-1038,U-0507,Pump controller PC-100,2008-08-29,Shipped,GreenField Water
+SN-800508,FB-1038,FB-1038,U-0508,Pump controller PC-100,2008-08-29,Shipped,AquaFlow Systems
+SN-800509,FB-1038,FB-1038,U-0509,Pump controller PC-100,2008-08-29,Scrapped,
+SN-800510,FB-1038,FB-1038,U-0510,Pump controller PC-100,2008-08-29,Shipped,Ganga Pumps Ltd
+SN-800511,FB-1038,FB-1038,U-0511,Pump controller PC-100,2008-08-29,Shipped,Ganga Pumps Ltd
+SN-800512,FB-1038,FB-1038,U-0512,Pump controller PC-100,2008-08-29,Shipped,GreenField Water
+SN-800513,FB-1038,FB-1038,U-0513,Pump controller PC-100,2008-08-29,Shipped,Ganga Pumps Ltd
+SN-800514,FB-1038,FB-1038,U-0514,Pump controller PC-100,2008-08-29,Shipped,AquaFlow Systems
+SN-800515,FB-1038,FB-1038,U-0515,Pump controller PC-100,2008-08-29,Shipped,Kirloskar Agro Pumps
+SN-800516,FB-1038,FB-1038,U-0516,Pump controller PC-100,2008-08-29,Shipped,Kirloskar Agro Pumps
+SN-800517,FB-1038,FB-1038,U-0517,Pump controller PC-100,2008-08-29,Shipped,GreenField Water
+SN-800518,FB-1038,FB-1038,U-0518,Pump controller PC-100,2008-08-29,Shipped,Ganga Pumps Ltd
+SN-800519,FB-1038,FB-1038,U-0519,Pump controller PC-100,2008-08-29,Scrapped,
+SN-800520,FB-1038,FB-1038,U-0520,Pump controller PC-100,2008-08-29,Shipped,AquaFlow Systems
+SN-800521,FB-1038,FB-1038,U-0521,Pump controller PC-100,2008-08-29,Shipped,Kirloskar Agro Pumps
+SN-800522,FB-1038,FB-1038,U-0522,Pump controller PC-100,2008-08-29,Shipped,GreenField Water
+SN-800523,FB-1038,FB-1038,U-0523,Pump controller PC-100,2008-08-29,Shipped,AquaFlow Systems
+SN-800524,FB-1038,FB-1038,U-0524,Pump controller PC-100,2008-08-29,Shipped,Ganga Pumps Ltd
+SN-800525,FB-1038,FB-1038,U-0525,Pump controller PC-100,2008-08-29,Shipped,AquaFlow Systems
+SN-800526,FB-1038,FB-1038,U-0526,Pump controller PC-100,2008-08-29,Shipped,Ganga Pumps Ltd
+SN-800527,FB-1038,FB-1038,U-0527,Pump controller PC-100,2008-08-29,Shipped,GreenField Water
+SN-800528,FB-1038,FB-1038,U-0528,Pump controller PC-100,2008-08-29,Shipped,Shakti Irrigation
+SN-800529,FB-1038,FB-1038,U-0529,Pump controller PC-100,2008-08-29,Shipped,GreenField Water
+SN-800530,FB-1038,FB-1038,U-0530,Pump controller PC-100,2008-08-29,Shipped,Shakti Irrigation
+SN-800531,FB-1038,FB-1038,U-0531,Pump controller PC-100,2008-08-29,Shipped,Shakti Irrigation
+SN-800532,FB-1038,FB-1038,U-0532,Pump controller PC-100,2008-08-29,Shipped,Shakti Irrigation
+SN-800533,FB-1038,FB-1038,U-0533,Pump controller PC-100,2008-08-29,Shipped,Shakti Irrigation
+SN-800534,FB-1038,FB-1038,U-0534,Pump controller PC-100,2008-08-29,Shipped,GreenField Water
+SN-800535,FB-1038,FB-1038,U-0535,Pump controller PC-100,2008-08-29,Shipped,GreenField Water
+SN-800536,FB-1038,FB-1038,U-0536,Pump controller PC-100,2008-08-29,Shipped,GreenField Water
+SN-800537,FB-1038,FB-1038,U-0537,Pump controller PC-100,2008-08-29,Shipped,AquaFlow Systems
+SN-800538,FB-1038,FB-1038,U-0538,Pump controller PC-100,2008-08-29,Shipped,Kirloskar Agro Pumps
+SN-800539,FB-1038,FB-1038,U-0539,Pump controller PC-100,2008-08-29,Shipped,Ganga Pumps Ltd
+SN-800540,FB-1038,FB-1038,U-0540,Pump controller PC-100,2008-08-29,Shipped,AquaFlow Systems
+SN-800541,FB-1038,FB-1038,U-0541,Pump controller PC-100,2008-08-29,Shipped,GreenField Water
+SN-800542,FB-1038,FB-1038,U-0542,Pump controller PC-100,2008-08-29,Shipped,GreenField Water
+SN-800543,FB-1038,FB-1038,U-0543,Pump controller PC-100,2008-08-29,Shipped,Ganga Pumps Ltd
+SN-800544,FB-1038,FB-1038,U-0544,Pump controller PC-100,2008-08-29,Shipped,Ganga Pumps Ltd
+SN-800545,FB-1038,FB-1038,U-0545,Pump controller PC-100,2008-08-29,Shipped,Shakti Irrigation
+SN-800546,FB-1038,FB-1038,U-0546,Pump controller PC-100,2008-08-29,Shipped,Ganga Pumps Ltd
+SN-800547,FB-1038,FB-1038,U-0547,Pump controller PC-100,2008-08-29,Shipped,Kirloskar Agro Pumps
+SN-800548,FB-1038,FB-1038,U-0548,Pump controller PC-100,2008-08-29,Shipped,GreenField Water
+SN-800549,FB-1038,FB-1038,U-0549,Pump controller PC-100,2008-08-29,Shipped,AquaFlow Systems
+SN-800550,FB-1038,FB-1038,U-0550,Pump controller PC-100,2008-08-29,Shipped,Shakti Irrigation
+SN-800551,FB-1038,FB-1038,U-0551,Pump controller PC-100,2008-08-29,Shipped,Ganga Pumps Ltd
+SN-800552,FB-1039,FB-1039,U-0552,Pump controller PC-100,2008-08-30,Shipped,Ganga Pumps Ltd
+SN-800553,FB-1039,FB-1039,U-0553,Pump controller PC-100,2008-08-30,Shipped,Ganga Pumps Ltd
+SN-800554,FB-1039,FB-1039,U-0554,Pump controller PC-100,2008-08-30,Shipped,Shakti Irrigation
+SN-800555,FB-1039,FB-1039,U-0555,Pump controller PC-100,2008-08-30,Shipped,Shakti Irrigation
+SN-800556,FB-1039,FB-1039,U-0556,Pump controller PC-100,2008-08-30,Shipped,Kirloskar Agro Pumps
+SN-800557,FB-1039,FB-1039,U-0557,Pump controller PC-100,2008-08-30,Shipped,Ganga Pumps Ltd
+SN-800558,FB-1039,FB-1039,U-0558,Pump controller PC-100,2008-08-30,Shipped,AquaFlow Systems
+SN-800559,FB-1039,FB-1039,U-0559,Pump controller PC-100,2008-08-30,Shipped,GreenField Water
+SN-800560,FB-1039,FB-1039,U-0560,Pump controller PC-100,2008-08-30,Shipped,AquaFlow Systems
+SN-800561,,,U-0561,Pump controller PC-100,2008-08-30,Shipped,Shakti Irrigation
+SN-800562,FB-1039,FB-1039,U-0562,Pump controller PC-100,2008-08-30,Shipped,Shakti Irrigation
+SN-800563,FB-1039,FB-1039,U-0563,Pump controller PC-100,2008-08-30,Shipped,Shakti Irrigation
+SN-800564,FB-1039,FB-1039,U-0564,Pump controller PC-100,2008-08-30,Shipped,AquaFlow Systems
+SN-800565,FB-1039,FB-1039,U-0565,Pump controller PC-100,2008-08-30,Shipped,Shakti Irrigation
+SN-800566,FB-1039,FB-1039,U-0566,Pump controller PC-100,2008-08-30,Shipped,GreenField Water
+SN-800567,FB-1039,FB-1039,U-0567,Pump controller PC-100,2008-08-30,Shipped,GreenField Water
+SN-800568,FB-1039,FB-1039,U-0568,Pump controller PC-100,2008-08-30,Shipped,AquaFlow Systems
+SN-800569,FB-1039,FB-1039,U-0569,Pump controller PC-100,2008-08-30,Shipped,AquaFlow Systems
+SN-800570,FB-1039,FB-1039,U-0570,Pump controller PC-100,2008-08-30,Shipped,AquaFlow Systems
+SN-800571,FB-1039,FB-1039,U-0571,Pump controller PC-100,2008-08-30,Shipped,Kirloskar Agro Pumps
+SN-800572,FB-1039,FB-1039,U-0572,Pump controller PC-100,2008-08-30,Shipped,GreenField Water
+SN-800573,FB-1039,FB-1039,U-0573,Pump controller PC-100,2008-08-30,Shipped,AquaFlow Systems
+SN-800574,FB-1039,FB-1039,U-0574,Pump controller PC-100,2008-08-30,Shipped,Ganga Pumps Ltd
+SN-800575,FB-1039,FB-1039,U-0575,Pump controller PC-100,2008-08-30,Shipped,Ganga Pumps Ltd
+SN-800576,FB-1039,FB-1039,U-0576,Pump controller PC-100,2008-08-30,Shipped,Shakti Irrigation
+SN-800577,FB-1039,FB-1039,U-0577,Pump controller PC-100,2008-08-30,Scrapped,
+SN-800578,FB-1039,FB-1039,U-0578,Pump controller PC-100,2008-08-30,Shipped,Ganga Pumps Ltd
+SN-800579,FB-1039,FB-1039,U-0579,Pump controller PC-100,2008-08-30,Shipped,Shakti Irrigation
+SN-800580,FB-1039,FB-1039,U-0580,Pump controller PC-100,2008-08-30,Shipped,Kirloskar Agro Pumps
+SN-800581,FB-1039,FB-1039,U-0581,Pump controller PC-100,2008-08-30,Shipped,Ganga Pumps Ltd
+SN-800582,FB-1039,FB-1039,U-0582,Pump controller PC-100,2008-08-30,Shipped,Kirloskar Agro Pumps
+SN-800583,FB-1039,FB-1039,U-0583,Pump controller PC-100,2008-08-30,Shipped,Ganga Pumps Ltd
+SN-800584,FB-1039,FB-1039,U-0584,Pump controller PC-100,2008-08-30,Scrapped,
+SN-800585,FB-1039,FB-1039,U-0585,Pump controller PC-100,2008-08-30,Shipped,Shakti Irrigation
+SN-800586,FB-1039,FB-1039,U-0586,Pump controller PC-100,2008-08-30,Shipped,GreenField Water
+SN-800587,FB-1039,FB-1039,U-0587,Pump controller PC-100,2008-08-30,Shipped,AquaFlow Systems
+SN-800588,FB-1039,FB-1039,U-0588,Pump controller PC-100,2008-08-30,Shipped,Kirloskar Agro Pumps
+SN-800589,FB-1039,FB-1039,U-0589,Pump controller PC-100,2008-08-30,Shipped,AquaFlow Systems
+SN-800590,FB-1039,FB-1039,U-0590,Pump controller PC-100,2008-08-30,Shipped,GreenField Water
+SN-800591,,,U-0591,Pump controller PC-100,2008-08-30,Shipped,GreenField Water
+SN-800592,FB-1039,FB-1039,U-0592,Pump controller PC-100,2008-08-30,Shipped,Shakti Irrigation
+SN-800593,FB-1039,FB-1039,U-0593,Pump controller PC-100,2008-08-30,Shipped,Ganga Pumps Ltd
+SN-800594,FB-1039,FB-1039,U-0594,Pump controller PC-100,2008-08-30,Shipped,Kirloskar Agro Pumps
+SN-800595,FB-1039,FB-1039,U-0595,Pump controller PC-100,2008-08-30,Shipped,AquaFlow Systems
+SN-800596,FB-1039,FB-1039,U-0596,Pump controller PC-100,2008-08-30,Shipped,Shakti Irrigation
+SN-800597,FB-1039,FB-1039,U-0597,Pump controller PC-100,2008-08-30,Shipped,GreenField Water
+SN-800598,FB-1039,FB-1039,U-0598,Pump controller PC-100,2008-08-30,Shipped,GreenField Water
+SN-800599,FB-1039,FB-1039,U-0599,Pump controller PC-100,2008-08-30,Shipped,GreenField Water
+SN-800600,FB-1039,FB-1039,U-0600,Pump controller PC-100,2008-08-30,Shipped,Ganga Pumps Ltd
+SN-800601,FB-1040,FB-1040,U-0601,Pump controller PC-200,2008-08-31,Shipped,Kirloskar Agro Pumps
+SN-800602,FB-1040,FB-1040,U-0602,Pump controller PC-200,2008-08-31,Scrapped,
+SN-800603,FB-1040,FB-1040,U-0603,Pump controller PC-200,2008-08-31,Shipped,Kirloskar Agro Pumps
+SN-800604,FB-1040,FB-1040,U-0604,Pump controller PC-200,2008-08-31,Shipped,GreenField Water
+SN-800605,FB-1040,FB-1040,U-0605,Pump controller PC-200,2008-08-31,Shipped,Shakti Irrigation
+SN-800606,FB-1040,FB-1040,U-0606,Pump controller PC-200,2008-08-31,Scrapped,
+SN-800607,FB-1040,FB-1040,U-0607,Pump controller PC-200,2008-08-31,Shipped,AquaFlow Systems
+SN-800608,FB-1040,FB-1040,U-0608,Pump controller PC-200,2008-08-31,Shipped,Shakti Irrigation
+SN-800609,FB-1040,FB-1040,U-0609,Pump controller PC-200,2008-08-31,Shipped,Ganga Pumps Ltd
+SN-800610,FB-1040,FB-1040,U-0610,Pump controller PC-200,2008-08-31,Shipped,Ganga Pumps Ltd
+SN-800611,FB-1040,FB-1040,U-0611,Pump controller PC-200,2008-08-31,Shipped,GreenField Water
+SN-800612,FB-1040,FB-1040,U-0612,Pump controller PC-200,2008-08-31,Shipped,AquaFlow Systems
+SN-800613,FB-1040,FB-1040,U-0613,Pump controller PC-200,2008-08-31,Shipped,GreenField Water
+SN-800614,FB-1040,FB-1040,U-0614,Pump controller PC-200,2008-08-31,Shipped,GreenField Water
+SN-800615,FB-1040,FB-1040,U-0615,Pump controller PC-200,2008-08-31,Shipped,Ganga Pumps Ltd
+SN-800616,FB-1040,FB-1040,U-0616,Pump controller PC-200,2008-08-31,Shipped,Shakti Irrigation
+SN-800617,FB-1040,FB-1040,U-0617,Pump controller PC-200,2008-08-31,Shipped,Ganga Pumps Ltd
+SN-800618,FB-1040,FB-1040,U-0618,Pump controller PC-200,2008-08-31,Shipped,Kirloskar Agro Pumps
+SN-800619,FB-1041,FB-1041,U-0619,Pump controller PC-100,2008-09-01,Shipped,Kirloskar Agro Pumps
+SN-800620,FB-1041,FB-1041,U-0620,Pump controller PC-100,2008-09-01,Shipped,Kirloskar Agro Pumps
+SN-800621,FB-1041,FB-1041,U-0621,Pump controller PC-100,2008-09-01,Shipped,GreenField Water
+SN-800622,FB-1041,FB-1041,U-0622,Pump controller PC-100,2008-09-01,Shipped,Kirloskar Agro Pumps
+SN-800623,FB-1041,FB-1041,U-0623,Pump controller PC-100,2008-09-01,Shipped,GreenField Water
+SN-800624,FB-1041,FB-1041,U-0624,Pump controller PC-100,2008-09-01,Shipped,Ganga Pumps Ltd
+SN-800625,FB-1041,FB-1041,U-0625,Pump controller PC-100,2008-09-01,Shipped,Ganga Pumps Ltd
+SN-800626,FB-1041,FB-1041,U-0626,Pump controller PC-100,2008-09-01,Shipped,AquaFlow Systems
+SN-800627,FB-1041,FB-1041,U-0627,Pump controller PC-100,2008-09-01,Shipped,AquaFlow Systems
+SN-800628,FB-1041,FB-1041,U-0628,Pump controller PC-100,2008-09-01,Shipped,Ganga Pumps Ltd
+SN-800629,FB-1041,FB-1041,U-0629,Pump controller PC-100,2008-09-01,Shipped,GreenField Water
+SN-800630,FB-1041,FB-1041,U-0630,Pump controller PC-100,2008-09-01,Shipped,Kirloskar Agro Pumps
+SN-800631,FB-1041,FB-1041,U-0631,Pump controller PC-100,2008-09-01,Shipped,Ganga Pumps Ltd
+SN-800632,FB-1041,FB-1041,U-0632,Pump controller PC-100,2008-09-01,Shipped,Shakti Irrigation
+SN-800633,FB-1041,FB-1041,U-0633,Pump controller PC-100,2008-09-01,Shipped,Ganga Pumps Ltd
+SN-800634,FB-1041,FB-1041,U-0634,Pump controller PC-100,2008-09-01,Shipped,Ganga Pumps Ltd
+SN-800635,FB-1041,FB-1041,U-0635,Pump controller PC-100,2008-09-01,Scrapped,
+SN-800636,FB-1041,FB-1041,U-0636,Pump controller PC-100,2008-09-01,Shipped,AquaFlow Systems
+SN-800637,FB-1041,FB-1041,U-0637,Pump controller PC-100,2008-09-01,Shipped,Shakti Irrigation
+SN-800638,FB-1041,FB-1041,U-0638,Pump controller PC-100,2008-09-01,Shipped,Ganga Pumps Ltd
+SN-800639,FB-1041,FB-1041,U-0639,Pump controller PC-100,2008-09-01,Shipped,Shakti Irrigation
+SN-800640,FB-1041,FB-1041,U-0640,Pump controller PC-100,2008-09-01,Shipped,AquaFlow Systems
+SN-800641,FB-1041,FB-1041,U-0641,Pump controller PC-100,2008-09-01,Shipped,GreenField Water
+SN-800642,FB-1041,FB-1041,U-0642,Pump controller PC-100,2008-09-01,Shipped,Kirloskar Agro Pumps
+SN-800643,FB-1041,FB-1041,U-0643,Pump controller PC-100,2008-09-01,Shipped,GreenField Water
+SN-800644,FB-1041,FB-1041,U-0644,Pump controller PC-100,2008-09-01,Shipped,Kirloskar Agro Pumps
+SN-800645,FB-1042,FB-1042,U-0645,Pump controller PC-100,2008-09-02,Shipped,Shakti Irrigation
+SN-800646,FB-1042,FB-1042,U-0646,Pump controller PC-100,2008-09-02,Shipped,Ganga Pumps Ltd
+SN-800647,FB-1042,FB-1042,U-0647,Pump controller PC-100,2008-09-02,Shipped,Ganga Pumps Ltd
+SN-800648,FB-1042,FB-1042,U-0648,Pump controller PC-100,2008-09-02,Shipped,AquaFlow Systems
+SN-800649,FB-1042,FB-1042,U-0649,Pump controller PC-100,2008-09-02,Shipped,Shakti Irrigation
+SN-800650,FB-1042,FB-1042,U-0650,Pump controller PC-100,2008-09-02,Shipped,Shakti Irrigation
+SN-800651,FB-1042,FB-1042,U-0651,Pump controller PC-100,2008-09-02,Shipped,GreenField Water
+SN-800652,FB-1042,FB-1042,U-0652,Pump controller PC-100,2008-09-02,Shipped,Shakti Irrigation
+SN-800653,FB-1042,FB-1042,U-0653,Pump controller PC-100,2008-09-02,Shipped,Shakti Irrigation
+SN-800654,FB-1042,FB-1042,U-0654,Pump controller PC-100,2008-09-02,Shipped,Shakti Irrigation
+SN-800655,FB-1042,FB-1042,U-0655,Pump controller PC-100,2008-09-02,Shipped,AquaFlow Systems
+SN-800656,FB-1042,FB-1042,U-0656,Pump controller PC-100,2008-09-02,Shipped,Kirloskar Agro Pumps
+SN-800657,FB-1042,FB-1042,U-0657,Pump controller PC-100,2008-09-02,Shipped,GreenField Water
+SN-800658,FB-1042,FB-1042,U-0658,Pump controller PC-100,2008-09-02,Shipped,AquaFlow Systems
+SN-800659,FB-1042,FB-1042,U-0659,Pump controller PC-100,2008-09-02,Shipped,Shakti Irrigation
+SN-800660,FB-1042,FB-1042,U-0660,Pump controller PC-100,2008-09-02,Shipped,Kirloskar Agro Pumps
+SN-800661,FB-1042,FB-1042,U-0661,Pump controller PC-100,2008-09-02,Shipped,Shakti Irrigation
+SN-800662,FB-1042,FB-1042,U-0662,Pump controller PC-100,2008-09-02,Shipped,Kirloskar Agro Pumps
+SN-800663,FB-1042,FB-1042,U-0663,Pump controller PC-100,2008-09-02,Shipped,Shakti Irrigation
+SN-800664,FB-1042,FB-1042,U-0664,Pump controller PC-100,2008-09-02,Shipped,Ganga Pumps Ltd
+SN-800665,FB-1042,FB-1042,U-0665,Pump controller PC-100,2008-09-02,Shipped,GreenField Water
+SN-800666,FB-1042,FB-1042,U-0666,Pump controller PC-100,2008-09-02,Shipped,Ganga Pumps Ltd
+SN-800667,FB-1042,FB-1042,U-0667,Pump controller PC-100,2008-09-02,Shipped,GreenField Water
+SN-800668,FB-1042,FB-1042,U-0668,Pump controller PC-100,2008-09-02,Shipped,GreenField Water
+SN-800669,FB-1042,FB-1042,U-0669,Pump controller PC-100,2008-09-02,Shipped,Kirloskar Agro Pumps
+SN-800670,FB-1042,FB-1042,U-0670,Pump controller PC-100,2008-09-02,Shipped,Shakti Irrigation
+SN-800671,FB-1042,FB-1042,U-0671,Pump controller PC-100,2008-09-02,Shipped,Kirloskar Agro Pumps
+SN-800672,FB-1042,FB-1042,U-0672,Pump controller PC-100,2008-09-02,Shipped,GreenField Water
+SN-800673,FB-1042,FB-1042,U-0673,Pump controller PC-100,2008-09-02,Shipped,Kirloskar Agro Pumps
+SN-800674,FB-1042,FB-1042,U-0674,Pump controller PC-100,2008-09-02,Shipped,GreenField Water
+SN-800675,FB-1042,FB-1042,U-0675,Pump controller PC-100,2008-09-02,Shipped,Kirloskar Agro Pumps
+SN-800676,FB-1042,FB-1042,U-0676,Pump controller PC-100,2008-09-02,Shipped,AquaFlow Systems
+SN-800677,FB-1042,FB-1042,U-0677,Pump controller PC-100,2008-09-02,Shipped,AquaFlow Systems
+SN-800678,FB-1042,FB-1042,U-0678,Pump controller PC-100,2008-09-02,Shipped,Ganga Pumps Ltd
+SN-800679,FB-1042,FB-1042,U-0679,Pump controller PC-100,2008-09-02,Shipped,Ganga Pumps Ltd
+SN-800680,FB-1042,FB-1042,U-0680,Pump controller PC-100,2008-09-02,Shipped,Ganga Pumps Ltd
+SN-800681,FB-1042,FB-1042,U-0681,Pump controller PC-100,2008-09-02,Shipped,Kirloskar Agro Pumps
+SN-800682,FB-1042,FB-1042,U-0682,Pump controller PC-100,2008-09-02,Shipped,Ganga Pumps Ltd
+SN-800683,FB-1042,FB-1042,U-0683,Pump controller PC-100,2008-09-02,Shipped,Ganga Pumps Ltd
+SN-800684,FB-1042,FB-1042,U-0684,Pump controller PC-100,2008-09-02,Shipped,Shakti Irrigation
+SN-800685,FB-1042,FB-1042,U-0685,Pump controller PC-100,2008-09-02,Shipped,Kirloskar Agro Pumps
+SN-800686,FB-1042,FB-1042,U-0686,Pump controller PC-100,2008-09-02,Shipped,Shakti Irrigation
+SN-800687,FB-1042,FB-1042,U-0687,Pump controller PC-100,2008-09-02,Shipped,AquaFlow Systems
+SN-800688,FB-1042,FB-1042,U-0688,Pump controller PC-100,2008-09-02,Shipped,AquaFlow Systems
+SN-800689,FB-1042,FB-1042,U-0689,Pump controller PC-100,2008-09-02,Shipped,GreenField Water
+SN-800690,FB-1042,FB-1042,U-0690,Pump controller PC-100,2008-09-02,Shipped,GreenField Water
+SN-800691,FB-1042,FB-1042,U-0691,Pump controller PC-100,2008-09-02,Shipped,AquaFlow Systems
+SN-800692,FB-1042,FB-1042,U-0692,Pump controller PC-100,2008-09-02,Shipped,Shakti Irrigation
+SN-800693,FB-1042,FB-1042,U-0693,Pump controller PC-100,2008-09-02,Shipped,Kirloskar Agro Pumps
+SN-800694,FB-1042,FB-1042,U-0694,Pump controller PC-100,2008-09-02,Shipped,Kirloskar Agro Pumps
+SN-800695,FB-1042,FB-1042,U-0695,Pump controller PC-100,2008-09-02,Shipped,Shakti Irrigation
+SN-800696,FB-1042,FB-1042,U-0696,Pump controller PC-100,2008-09-02,Shipped,Kirloskar Agro Pumps
+SN-800697,FB-1042,FB-1042,U-0697,Pump controller PC-100,2008-09-02,Shipped,Shakti Irrigation
+SN-800698,FB-1042,FB-1042,U-0698,Pump controller PC-100,2008-09-02,Shipped,Kirloskar Agro Pumps
+SN-800699,FB-1042,FB-1042,U-0699,Pump controller PC-100,2008-09-02,Shipped,Shakti Irrigation
+SN-800700,FB-1042,FB-1042,U-0700,Pump controller PC-100,2008-09-02,Shipped,GreenField Water
+SN-800701,FB-1042,FB-1042,U-0701,Pump controller PC-100,2008-09-02,Shipped,GreenField Water
+SN-800702,FB-1042,FB-1042,U-0702,Pump controller PC-100,2008-09-02,Shipped,Ganga Pumps Ltd
+SN-800703,FB-1042,FB-1042,U-0703,Pump controller PC-100,2008-09-02,Shipped,Shakti Irrigation
+SN-800704,FB-1042,FB-1042,U-0704,Pump controller PC-100,2008-09-02,Shipped,AquaFlow Systems
+SN-800705,FB-1042,FB-1042,U-0705,Pump controller PC-100,2008-09-02,Shipped,Kirloskar Agro Pumps
+SN-800706,FB-1042,FB-1042,U-0706,Pump controller PC-100,2008-09-02,Shipped,Shakti Irrigation
+SN-800707,FB-1043,FB-1043,U-0707,Pump controller PC-200,2008-09-03,Shipped,AquaFlow Systems
+SN-800708,FB-1043,FB-1043,U-0708,Pump controller PC-200,2008-09-03,Shipped,Shakti Irrigation
+SN-800709,FB-1043,FB-1043,U-0709,Pump controller PC-200,2008-09-03,Shipped,Ganga Pumps Ltd
+SN-800710,FB-1043,FB-1043,U-0710,Pump controller PC-200,2008-09-03,Scrapped,
+SN-800711,FB-1043,FB-1043,U-0711,Pump controller PC-200,2008-09-03,Shipped,Kirloskar Agro Pumps
+SN-800712,FB-1043,FB-1043,U-0712,Pump controller PC-200,2008-09-03,Shipped,AquaFlow Systems
+SN-800713,FB-1043,FB-1043,U-0713,Pump controller PC-200,2008-09-03,Shipped,AquaFlow Systems
+SN-800714,FB-1043,FB-1043,U-0714,Pump controller PC-200,2008-09-03,Shipped,GreenField Water
+SN-800715,FB-1043,FB-1043,U-0715,Pump controller PC-200,2008-09-03,Shipped,Shakti Irrigation
+SN-800716,FB-1043,FB-1043,U-0716,Pump controller PC-200,2008-09-03,Shipped,Ganga Pumps Ltd
+SN-800717,FB-1043,FB-1043,U-0717,Pump controller PC-200,2008-09-03,Shipped,GreenField Water
+SN-800718,FB-1043,FB-1043,U-0718,Pump controller PC-200,2008-09-03,Shipped,Ganga Pumps Ltd
+SN-800719,FB-1043,FB-1043,U-0719,Pump controller PC-200,2008-09-03,Shipped,Kirloskar Agro Pumps
+SN-800720,FB-1043,FB-1043,U-0720,Pump controller PC-200,2008-09-03,Shipped,Ganga Pumps Ltd
+SN-800721,FB-1043,FB-1043,U-0721,Pump controller PC-200,2008-09-03,Shipped,Ganga Pumps Ltd
+SN-800722,FB-1044,FB-1044,U-0722,Pump controller PC-100,2008-09-04,Shipped,Kirloskar Agro Pumps
+SN-800723,FB-1044,FB-1044,U-0723,Pump controller PC-100,2008-09-04,Shipped,Ganga Pumps Ltd
+SN-800724,FB-1044,FB-1044,U-0724,Pump controller PC-100,2008-09-04,Shipped,Kirloskar Agro Pumps
+SN-800725,FB-1044,FB-1044,U-0725,Pump controller PC-100,2008-09-04,Shipped,Ganga Pumps Ltd
+SN-800726,FB-1044,FB-1044,U-0726,Pump controller PC-100,2008-09-04,Shipped,Ganga Pumps Ltd
+SN-800727,FB-1044,FB-1044,U-0727,Pump controller PC-100,2008-09-04,Shipped,GreenField Water
+SN-800728,FB-1044,FB-1044,U-0728,Pump controller PC-100,2008-09-04,Shipped,GreenField Water
+SN-800729,FB-1044,FB-1044,U-0729,Pump controller PC-100,2008-09-04,Shipped,AquaFlow Systems
+SN-800730,FB-1044,FB-1044,U-0730,Pump controller PC-100,2008-09-04,Shipped,Kirloskar Agro Pumps
+SN-800731,FB-1044,FB-1044,U-0731,Pump controller PC-100,2008-09-04,Shipped,GreenField Water
+SN-800732,FB-1044,FB-1044,U-0732,Pump controller PC-100,2008-09-04,Shipped,GreenField Water
+SN-800733,FB-1044,FB-1044,U-0733,Pump controller PC-100,2008-09-04,Shipped,Kirloskar Agro Pumps
+SN-800734,FB-1044,FB-1044,U-0734,Pump controller PC-100,2008-09-04,Shipped,Ganga Pumps Ltd
+SN-800735,FB-1045,FB-1045,U-0735,Pump controller PC-100,2008-09-05,Shipped,GreenField Water
+SN-800736,FB-1045,FB-1045,U-0736,Pump controller PC-100,2008-09-05,Shipped,GreenField Water
+SN-800737,FB-1046,FB-1046,U-0737,Pump controller PC-200,2008-09-07,Shipped,Shakti Irrigation
+SN-800738,FB-1046,FB-1046,U-0738,Pump controller PC-200,2008-09-07,Shipped,Ganga Pumps Ltd
+SN-800739,FB-1046,FB-1046,U-0739,Pump controller PC-200,2008-09-07,Shipped,AquaFlow Systems
+SN-800740,FB-1046,FB-1046,U-0740,Pump controller PC-200,2008-09-07,Shipped,Shakti Irrigation
+SN-800741,FB-1046,FB-1046,U-0741,Pump controller PC-200,2008-09-07,Shipped,AquaFlow Systems
+SN-800742,FB-1046,FB-1046,U-0742,Pump controller PC-200,2008-09-07,Shipped,Kirloskar Agro Pumps
+SN-800743,FB-1046,FB-1046,U-0743,Pump controller PC-200,2008-09-07,Shipped,Shakti Irrigation
+SN-800744,FB-1046,FB-1046,U-0744,Pump controller PC-200,2008-09-07,Shipped,Kirloskar Agro Pumps
+SN-800745,FB-1046,FB-1046,U-0745,Pump controller PC-200,2008-09-07,Shipped,Kirloskar Agro Pumps
+SN-800746,FB-1046,FB-1046,U-0746,Pump controller PC-200,2008-09-07,Shipped,GreenField Water
+SN-800747,FB-1046,FB-1046,U-0747,Pump controller PC-200,2008-09-07,Shipped,Kirloskar Agro Pumps
+SN-800748,FB-1046,FB-1046,U-0748,Pump controller PC-200,2008-09-07,Shipped,Kirloskar Agro Pumps
+SN-800749,FB-1046,FB-1046,U-0749,Pump controller PC-200,2008-09-07,Shipped,Kirloskar Agro Pumps
+SN-800750,FB-1046,FB-1046,U-0750,Pump controller PC-200,2008-09-07,Shipped,AquaFlow Systems
+SN-800751,FB-1046,FB-1046,U-0751,Pump controller PC-200,2008-09-07,Shipped,GreenField Water
+SN-800752,FB-1047,FB-1047,U-0752,Pump controller PC-100,2008-09-08,Shipped,AquaFlow Systems
+SN-800753,FB-1047,FB-1047,U-0753,Pump controller PC-100,2008-09-08,Shipped,Ganga Pumps Ltd
+SN-800754,FB-1047,FB-1047,U-0754,Pump controller PC-100,2008-09-08,Shipped,Kirloskar Agro Pumps
+SN-800755,FB-1047,FB-1047,U-0755,Pump controller PC-100,2008-09-08,Shipped,AquaFlow Systems
+SN-800756,FB-1047,FB-1047,U-0756,Pump controller PC-100,2008-09-08,Shipped,AquaFlow Systems
+SN-800757,FB-1047,FB-1047,U-0757,Pump controller PC-100,2008-09-08,Shipped,Kirloskar Agro Pumps
+SN-800758,FB-1047,FB-1047,U-0758,Pump controller PC-100,2008-09-08,Shipped,Kirloskar Agro Pumps
+SN-800759,FB-1047,FB-1047,U-0759,Pump controller PC-100,2008-09-08,Shipped,GreenField Water
+SN-800760,FB-1047,FB-1047,U-0760,Pump controller PC-100,2008-09-08,Shipped,Shakti Irrigation
+SN-800761,FB-1047,FB-1047,U-0761,Pump controller PC-100,2008-09-08,Shipped,Ganga Pumps Ltd
+SN-800762,FB-1047,FB-1047,U-0762,Pump controller PC-100,2008-09-08,Shipped,Ganga Pumps Ltd
+SN-800763,FB-1047,FB-1047,U-0763,Pump controller PC-100,2008-09-08,Shipped,GreenField Water
+SN-800764,FB-1047,FB-1047,U-0764,Pump controller PC-100,2008-09-08,Shipped,Kirloskar Agro Pumps
+SN-800765,FB-1047,FB-1047,U-0765,Pump controller PC-100,2008-09-08,Shipped,Shakti Irrigation
+SN-800766,FB-1047,FB-1047,U-0766,Pump controller PC-100,2008-09-08,Shipped,AquaFlow Systems
+SN-800767,FB-1047,FB-1047,U-0767,Pump controller PC-100,2008-09-08,Shipped,Kirloskar Agro Pumps
+SN-800768,FB-1047,FB-1047,U-0768,Pump controller PC-100,2008-09-08,Shipped,Shakti Irrigation
+SN-800769,FB-1047,FB-1047,U-0769,Pump controller PC-100,2008-09-08,Shipped,Kirloskar Agro Pumps
+SN-800770,FB-1048,FB-1048,U-0770,Pump controller PC-100,2008-09-09,Shipped,Kirloskar Agro Pumps
+SN-800771,FB-1048,FB-1048,U-0771,Pump controller PC-100,2008-09-09,Shipped,Shakti Irrigation
+SN-800772,FB-1048,FB-1048,U-0772,Pump controller PC-100,2008-09-09,Shipped,Ganga Pumps Ltd
+SN-800773,FB-1049,FB-1049,U-0773,Pump controller PC-200,2008-09-10,Shipped,Kirloskar Agro Pumps
+SN-800774,FB-1049,FB-1049,U-0774,Pump controller PC-200,2008-09-10,Shipped,Kirloskar Agro Pumps
+SN-800775,FB-1049,FB-1049,U-0775,Pump controller PC-200,2008-09-10,Shipped,Ganga Pumps Ltd
+SN-800776,FB-1049,FB-1049,U-0776,Pump controller PC-200,2008-09-10,Shipped,Kirloskar Agro Pumps
+SN-800777,FB-1049,FB-1049,U-0777,Pump controller PC-200,2008-09-10,Shipped,Ganga Pumps Ltd
+SN-800778,FB-1049,FB-1049,U-0778,Pump controller PC-200,2008-09-10,Shipped,Ganga Pumps Ltd
+SN-800779,FB-1049,FB-1049,U-0779,Pump controller PC-200,2008-09-10,Shipped,Kirloskar Agro Pumps
+SN-800780,FB-1050,FB-1050,U-0780,Pump controller PC-100,2008-09-11,Shipped,Shakti Irrigation
+SN-800781,FB-1050,FB-1050,U-0781,Pump controller PC-100,2008-09-11,Shipped,Ganga Pumps Ltd
+SN-800782,FB-1050,FB-1050,U-0782,Pump controller PC-100,2008-09-11,Shipped,Shakti Irrigation
+SN-800783,FB-1050,FB-1050,U-0783,Pump controller PC-100,2008-09-11,Shipped,AquaFlow Systems
+SN-800784,FB-1050,FB-1050,U-0784,Pump controller PC-100,2008-09-11,Shipped,Kirloskar Agro Pumps
+SN-800785,FB-1050,FB-1050,U-0785,Pump controller PC-100,2008-09-11,Shipped,GreenField Water
+SN-800786,FB-1050,FB-1050,U-0786,Pump controller PC-100,2008-09-11,Shipped,Kirloskar Agro Pumps
+SN-800787,FB-1050,FB-1050,U-0787,Pump controller PC-100,2008-09-11,Shipped,GreenField Water
+SN-800788,FB-1050,FB-1050,U-0788,Pump controller PC-100,2008-09-11,Shipped,AquaFlow Systems
+SN-800789,FB-1050,FB-1050,U-0789,Pump controller PC-100,2008-09-11,Shipped,Kirloskar Agro Pumps
+SN-800790,FB-1050,FB-1050,U-0790,Pump controller PC-100,2008-09-11,Shipped,AquaFlow Systems
+SN-800791,FB-1050,FB-1050,U-0791,Pump controller PC-100,2008-09-11,Shipped,GreenField Water
+SN-800792,FB-1050,FB-1050,U-0792,Pump controller PC-100,2008-09-11,Shipped,GreenField Water
+SN-800793,FB-1050,FB-1050,U-0793,Pump controller PC-100,2008-09-11,Shipped,AquaFlow Systems
+SN-800794,FB-1050,FB-1050,U-0794,Pump controller PC-100,2008-09-11,Shipped,Kirloskar Agro Pumps
+SN-800795,FB-1050,FB-1050,U-0795,Pump controller PC-100,2008-09-11,Shipped,Kirloskar Agro Pumps
+SN-800796,FB-1050,FB-1050,U-0796,Pump controller PC-100,2008-09-11,Scrapped,
+SN-800797,FB-1050,FB-1050,U-0797,Pump controller PC-100,2008-09-11,Shipped,Kirloskar Agro Pumps
+SN-800798,FB-1050,FB-1050,U-0798,Pump controller PC-100,2008-09-11,Scrapped,
+SN-800799,FB-1051,FB-1051,U-0799,Pump controller PC-100,2008-09-12,Shipped,Kirloskar Agro Pumps
+SN-800800,FB-1051,FB-1051,U-0800,Pump controller PC-100,2008-09-12,Shipped,AquaFlow Systems
+SN-800801,FB-1051,FB-1051,U-0801,Pump controller PC-100,2008-09-12,Shipped,AquaFlow Systems
+SN-800802,FB-1051,FB-1051,U-0802,Pump controller PC-100,2008-09-12,Shipped,AquaFlow Systems
+SN-800803,FB-1051,FB-1051,U-0803,Pump controller PC-100,2008-09-12,Shipped,GreenField Water
+SN-800804,FB-1051,FB-1051,U-0804,Pump controller PC-100,2008-09-12,Shipped,Kirloskar Agro Pumps
+SN-800805,FB-1051,FB-1051,U-0805,Pump controller PC-100,2008-09-12,Shipped,Shakti Irrigation
+SN-800806,FB-1051,FB-1051,U-0806,Pump controller PC-100,2008-09-12,Shipped,Kirloskar Agro Pumps
+SN-800807,FB-1051,FB-1051,U-0807,Pump controller PC-100,2008-09-12,Shipped,Kirloskar Agro Pumps
+SN-800808,FB-1051,FB-1051,U-0808,Pump controller PC-100,2008-09-12,Shipped,AquaFlow Systems
+SN-800809,FB-1051,FB-1051,U-0809,Pump controller PC-100,2008-09-12,Shipped,Kirloskar Agro Pumps
+SN-800810,FB-1051,FB-1051,U-0810,Pump controller PC-100,2008-09-12,Shipped,GreenField Water
+SN-800811,FB-1051,FB-1051,U-0811,Pump controller PC-100,2008-09-12,Shipped,GreenField Water
+SN-800812,FB-1051,FB-1051,U-0812,Pump controller PC-100,2008-09-12,Shipped,AquaFlow Systems
+SN-800813,FB-1051,FB-1051,U-0813,Pump controller PC-100,2008-09-12,Shipped,Kirloskar Agro Pumps
+SN-800814,FB-1051,FB-1051,U-0814,Pump controller PC-100,2008-09-12,Shipped,Kirloskar Agro Pumps
+SN-800815,FB-1051,FB-1051,U-0815,Pump controller PC-100,2008-09-12,Shipped,GreenField Water
+SN-800816,FB-1051,FB-1051,U-0816,Pump controller PC-100,2008-09-12,Shipped,Ganga Pumps Ltd
+SN-800817,FB-1051,FB-1051,U-0817,Pump controller PC-100,2008-09-12,Shipped,GreenField Water
+SN-800818,FB-1051,FB-1051,U-0818,Pump controller PC-100,2008-09-12,Shipped,GreenField Water
+SN-800819,FB-1051,FB-1051,U-0819,Pump controller PC-100,2008-09-12,Shipped,Ganga Pumps Ltd
+SN-800820,FB-1051,FB-1051,U-0820,Pump controller PC-100,2008-09-12,Shipped,GreenField Water
+SN-800821,FB-1052,FB-1052,U-0821,Pump controller PC-200,2008-09-13,Shipped,Kirloskar Agro Pumps
+SN-800822,FB-1052,FB-1052,U-0822,Pump controller PC-200,2008-09-13,Shipped,GreenField Water
+SN-800823,FB-1052,FB-1052,U-0823,Pump controller PC-200,2008-09-13,Shipped,AquaFlow Systems
+SN-800824,FB-1052,FB-1052,U-0824,Pump controller PC-200,2008-09-13,Shipped,Shakti Irrigation
+SN-800825,FB-1052,FB-1052,U-0825,Pump controller PC-200,2008-09-13,Shipped,Kirloskar Agro Pumps
+SN-800826,FB-1052,FB-1052,U-0826,Pump controller PC-200,2008-09-13,Shipped,GreenField Water
+SN-800827,FB-1052,FB-1052,U-0827,Pump controller PC-200,2008-09-13,Scrapped,
+SN-800828,FB-1052,FB-1052,U-0828,Pump controller PC-200,2008-09-13,Shipped,Shakti Irrigation
+SN-800829,FB-1052,FB-1052,U-0829,Pump controller PC-200,2008-09-13,Shipped,Ganga Pumps Ltd
+SN-800830,FB-1052,FB-1052,U-0830,Pump controller PC-200,2008-09-13,Shipped,AquaFlow Systems
+SN-800831,FB-1052,FB-1052,U-0831,Pump controller PC-200,2008-09-13,Shipped,Ganga Pumps Ltd
+SN-800832,FB-1052,FB-1052,U-0832,Pump controller PC-200,2008-09-13,Scrapped,
+SN-800833,FB-1053,FB-1053,U-0833,Pump controller PC-100,2008-09-14,Shipped,AquaFlow Systems
+SN-800834,FB-1053,FB-1053,U-0834,Pump controller PC-100,2008-09-14,Shipped,Kirloskar Agro Pumps
+SN-800835,FB-1053,FB-1053,U-0835,Pump controller PC-100,2008-09-14,Shipped,GreenField Water
+SN-800836,FB-1053,FB-1053,U-0836,Pump controller PC-100,2008-09-14,Shipped,Kirloskar Agro Pumps
+SN-800837,FB-1053,FB-1053,U-0837,Pump controller PC-100,2008-09-14,Shipped,GreenField Water
+SN-800838,FB-1053,FB-1053,U-0838,Pump controller PC-100,2008-09-14,Shipped,Shakti Irrigation
+SN-800839,FB-1053,FB-1053,U-0839,Pump controller PC-100,2008-09-14,Shipped,Shakti Irrigation
+SN-800840,FB-1053,FB-1053,U-0840,Pump controller PC-100,2008-09-14,Shipped,Shakti Irrigation
+SN-800841,FB-1053,FB-1053,U-0841,Pump controller PC-100,2008-09-14,Shipped,Ganga Pumps Ltd
+SN-800842,FB-1053,FB-1053,U-0842,Pump controller PC-100,2008-09-14,Shipped,Kirloskar Agro Pumps
+SN-800843,FB-1053,FB-1053,U-0843,Pump controller PC-100,2008-09-14,Shipped,Ganga Pumps Ltd
+SN-800844,FB-1053,FB-1053,U-0844,Pump controller PC-100,2008-09-14,Shipped,Ganga Pumps Ltd
+SN-800845,FB-1053,FB-1053,U-0845,Pump controller PC-100,2008-09-14,Shipped,Kirloskar Agro Pumps
+SN-800846,FB-1053,FB-1053,U-0846,Pump controller PC-100,2008-09-14,Shipped,AquaFlow Systems
+SN-800847,FB-1054,FB-1054,U-0847,Pump controller PC-100,2008-09-15,Shipped,Shakti Irrigation
+SN-800848,FB-1054,FB-1054,U-0848,Pump controller PC-100,2008-09-15,Shipped,Ganga Pumps Ltd
+SN-800849,FB-1054,FB-1054,U-0849,Pump controller PC-100,2008-09-15,Shipped,Kirloskar Agro Pumps
+SN-800850,FB-1054,FB-1054,U-0850,Pump controller PC-100,2008-09-15,Shipped,Ganga Pumps Ltd
+SN-800851,FB-1054,FB-1054,U-0851,Pump controller PC-100,2008-09-15,Shipped,AquaFlow Systems
+SN-800852,FB-1054,FB-1054,U-0852,Pump controller PC-100,2008-09-15,Shipped,GreenField Water
+SN-800853,FB-1054,FB-1054,U-0853,Pump controller PC-100,2008-09-15,Shipped,Ganga Pumps Ltd
+SN-800854,FB-1054,FB-1054,U-0854,Pump controller PC-100,2008-09-15,Shipped,Shakti Irrigation
+SN-800855,FB-1054,FB-1054,U-0855,Pump controller PC-100,2008-09-15,Shipped,GreenField Water
+SN-800856,FB-1054,FB-1054,U-0856,Pump controller PC-100,2008-09-15,Shipped,GreenField Water
+SN-800857,FB-1054,FB-1054,U-0857,Pump controller PC-100,2008-09-15,Shipped,AquaFlow Systems
+SN-800858,FB-1054,FB-1054,U-0858,Pump controller PC-100,2008-09-15,Shipped,Shakti Irrigation
+SN-800859,FB-1055,FB-1055,U-0859,Pump controller PC-200,2008-09-16,Shipped,Shakti Irrigation
+SN-800860,FB-1055,FB-1055,U-0860,Pump controller PC-200,2008-09-16,Shipped,GreenField Water
+SN-800861,FB-1055,FB-1055,U-0861,Pump controller PC-200,2008-09-16,Shipped,Kirloskar Agro Pumps
+SN-800862,FB-1055,FB-1055,U-0862,Pump controller PC-200,2008-09-16,Shipped,Kirloskar Agro Pumps
+SN-800863,FB-1055,FB-1055,U-0863,Pump controller PC-200,2008-09-16,Shipped,Shakti Irrigation
+SN-800864,FB-1055,FB-1055,U-0864,Pump controller PC-200,2008-09-16,Shipped,Kirloskar Agro Pumps
+SN-800865,FB-1055,FB-1055,U-0865,Pump controller PC-200,2008-09-16,Shipped,Ganga Pumps Ltd
+SN-800866,FB-1055,FB-1055,U-0866,Pump controller PC-200,2008-09-16,Shipped,AquaFlow Systems
+SN-800867,FB-1055,FB-1055,U-0867,Pump controller PC-200,2008-09-16,Shipped,Shakti Irrigation
+SN-800868,FB-1055,FB-1055,U-0868,Pump controller PC-200,2008-09-16,Shipped,Kirloskar Agro Pumps
+SN-800869,FB-1055,FB-1055,U-0869,Pump controller PC-200,2008-09-16,Shipped,AquaFlow Systems
+SN-800870,FB-1055,FB-1055,U-0870,Pump controller PC-200,2008-09-16,Shipped,Ganga Pumps Ltd
+SN-800871,FB-1056,FB-1056,U-0871,Pump controller PC-100,2008-09-17,Shipped,Ganga Pumps Ltd
+SN-800872,FB-1056,FB-1056,U-0872,Pump controller PC-100,2008-09-17,Scrapped,
+SN-800873,FB-1056,FB-1056,U-0873,Pump controller PC-100,2008-09-17,Shipped,Shakti Irrigation
+SN-800874,FB-1056,FB-1056,U-0874,Pump controller PC-100,2008-09-17,Shipped,GreenField Water
+SN-800875,FB-1056,FB-1056,U-0875,Pump controller PC-100,2008-09-17,Shipped,GreenField Water
+SN-800876,FB-1057,FB-1057,U-0876,Pump controller PC-100,2008-09-18,Shipped,AquaFlow Systems
+SN-800877,FB-1057,FB-1057,U-0877,Pump controller PC-100,2008-09-18,Shipped,AquaFlow Systems
+SN-800878,FB-1057,FB-1057,U-0878,Pump controller PC-100,2008-09-18,Shipped,GreenField Water
+SN-800879,FB-1057,FB-1057,U-0879,Pump controller PC-100,2008-09-18,Shipped,Ganga Pumps Ltd
+SN-800880,FB-1057,FB-1057,U-0880,Pump controller PC-100,2008-09-18,Shipped,Shakti Irrigation
+SN-800881,FB-1057,FB-1057,U-0881,Pump controller PC-100,2008-09-18,Shipped,AquaFlow Systems
+SN-800882,FB-1057,FB-1057,U-0882,Pump controller PC-100,2008-09-18,Shipped,Ganga Pumps Ltd
+SN-800883,FB-1057,FB-1057,U-0883,Pump controller PC-100,2008-09-18,Shipped,Kirloskar Agro Pumps
+SN-800884,FB-1057,FB-1057,U-0884,Pump controller PC-100,2008-09-18,Shipped,AquaFlow Systems
+SN-800885,FB-1057,FB-1057,U-0885,Pump controller PC-100,2008-09-18,Shipped,Shakti Irrigation
+SN-800886,FB-1057,FB-1057,U-0886,Pump controller PC-100,2008-09-18,Shipped,AquaFlow Systems
+SN-800887,FB-1057,FB-1057,U-0887,Pump controller PC-100,2008-09-18,Shipped,Kirloskar Agro Pumps
+SN-800888,FB-1057,FB-1057,U-0888,Pump controller PC-100,2008-09-18,Shipped,GreenField Water
+SN-800889,FB-1057,FB-1057,U-0889,Pump controller PC-100,2008-09-18,Shipped,Kirloskar Agro Pumps
+SN-800890,FB-1057,FB-1057,U-0890,Pump controller PC-100,2008-09-18,Shipped,Ganga Pumps Ltd
+SN-800891,FB-1057,FB-1057,U-0891,Pump controller PC-100,2008-09-18,Shipped,Ganga Pumps Ltd
+SN-800892,FB-1057,FB-1057,U-0892,Pump controller PC-100,2008-09-18,Shipped,Kirloskar Agro Pumps
+SN-800893,FB-1057,FB-1057,U-0893,Pump controller PC-100,2008-09-18,Shipped,Shakti Irrigation
+SN-800894,FB-1057,FB-1057,U-0894,Pump controller PC-100,2008-09-18,Shipped,AquaFlow Systems
+SN-800895,FB-1058,FB-1058,U-0895,Pump controller PC-200,2008-09-19,Shipped,Shakti Irrigation
+SN-800896,FB-1058,FB-1058,U-0896,Pump controller PC-200,2008-09-19,Shipped,Ganga Pumps Ltd
+SN-800897,FB-1058,FB-1058,U-0897,Pump controller PC-200,2008-09-19,Shipped,GreenField Water
+SN-800898,FB-1058,FB-1058,U-0898,Pump controller PC-200,2008-09-19,Shipped,Shakti Irrigation
+SN-800899,FB-1058,FB-1058,U-0899,Pump controller PC-200,2008-09-19,Shipped,Shakti Irrigation
+SN-800900,FB-1058,FB-1058,U-0900,Pump controller PC-200,2008-09-19,Shipped,GreenField Water
+SN-800901,FB-1058,FB-1058,U-0901,Pump controller PC-200,2008-09-19,Shipped,Kirloskar Agro Pumps
+SN-800902,FB-1058,FB-1058,U-0902,Pump controller PC-200,2008-09-19,Shipped,Shakti Irrigation
+SN-800903,FB-1058,FB-1058,U-0903,Pump controller PC-200,2008-09-19,Shipped,AquaFlow Systems
+SN-800904,FB-1058,FB-1058,U-0904,Pump controller PC-200,2008-09-19,Shipped,GreenField Water
+SN-800905,FB-1058,FB-1058,U-0905,Pump controller PC-200,2008-09-19,Shipped,Shakti Irrigation
+SN-800906,FB-1058,FB-1058,U-0906,Pump controller PC-200,2008-09-19,Shipped,Ganga Pumps Ltd
+SN-800907,FB-1058,FB-1058,U-0907,Pump controller PC-200,2008-09-19,Shipped,GreenField Water
+SN-800908,FB-1058,FB-1058,U-0908,Pump controller PC-200,2008-09-19,Shipped,Kirloskar Agro Pumps
+SN-800909,FB-1058,FB-1058,U-0909,Pump controller PC-200,2008-09-19,Shipped,AquaFlow Systems
+SN-800910,FB-1058,FB-1058,U-0910,Pump controller PC-200,2008-09-19,Shipped,Shakti Irrigation
+SN-800911,FB-1058,FB-1058,U-0911,Pump controller PC-200,2008-09-19,Shipped,Shakti Irrigation
+SN-800912,FB-1058,FB-1058,U-0912,Pump controller PC-200,2008-09-19,Shipped,GreenField Water
+SN-800913,FB-1058,FB-1058,U-0913,Pump controller PC-200,2008-09-19,Shipped,AquaFlow Systems
+SN-800914,FB-1058,FB-1058,U-0914,Pump controller PC-200,2008-09-19,Shipped,GreenField Water
+SN-800915,FB-1058,FB-1058,U-0915,Pump controller PC-200,2008-09-19,Scrapped,
+SN-800916,FB-1058,FB-1058,U-0916,Pump controller PC-200,2008-09-19,Shipped,Shakti Irrigation
+SN-800917,FB-1058,FB-1058,U-0917,Pump controller PC-200,2008-09-19,Shipped,Shakti Irrigation
+SN-800918,FB-1058,FB-1058,U-0918,Pump controller PC-200,2008-09-19,Shipped,Ganga Pumps Ltd
+SN-800919,FB-1058,FB-1058,U-0919,Pump controller PC-200,2008-09-19,Shipped,Kirloskar Agro Pumps
+SN-800920,FB-1058,FB-1058,U-0920,Pump controller PC-200,2008-09-19,Shipped,AquaFlow Systems
+SN-800921,FB-1058,FB-1058,U-0921,Pump controller PC-200,2008-09-19,Shipped,Kirloskar Agro Pumps
+SN-800922,FB-1058,FB-1058,U-0922,Pump controller PC-200,2008-09-19,Shipped,GreenField Water
+SN-800923,FB-1058,FB-1058,U-0923,Pump controller PC-200,2008-09-19,Shipped,Shakti Irrigation
+SN-800924,FB-1058,FB-1058,U-0924,Pump controller PC-200,2008-09-19,Shipped,Ganga Pumps Ltd
+SN-800925,FB-1058,FB-1058,U-0925,Pump controller PC-200,2008-09-19,Scrapped,
+SN-800926,FB-1058,FB-1058,U-0926,Pump controller PC-200,2008-09-19,Shipped,Shakti Irrigation
+SN-800927,FB-1058,FB-1058,U-0927,Pump controller PC-200,2008-09-19,Scrapped,
+SN-800928,FB-1058,FB-1058,U-0928,Pump controller PC-200,2008-09-19,Shipped,AquaFlow Systems
+SN-800929,FB-1058,FB-1058,U-0929,Pump controller PC-200,2008-09-19,Shipped,AquaFlow Systems
+SN-800930,FB-1058,FB-1058,U-0930,Pump controller PC-200,2008-09-19,Scrapped,
+SN-800931,FB-1058,FB-1058,U-0931,Pump controller PC-200,2008-09-19,Shipped,Ganga Pumps Ltd
+SN-800932,FB-1058,FB-1058,U-0932,Pump controller PC-200,2008-09-19,Shipped,GreenField Water
+SN-800933,FB-1059,FB-1059,U-0933,Pump controller PC-100,2008-09-20,Shipped,GreenField Water
+SN-800934,FB-1059,FB-1059,U-0934,Pump controller PC-100,2008-09-20,Shipped,Shakti Irrigation
+SN-800935,FB-1059,FB-1059,U-0935,Pump controller PC-100,2008-09-20,Shipped,Shakti Irrigation
+SN-800936,FB-1059,FB-1059,U-0936,Pump controller PC-100,2008-09-20,Shipped,GreenField Water
+SN-800937,FB-1059,FB-1059,U-0937,Pump controller PC-100,2008-09-20,Shipped,GreenField Water
+SN-800938,FB-1059,FB-1059,U-0938,Pump controller PC-100,2008-09-20,Shipped,Kirloskar Agro Pumps
+SN-800939,FB-1059,FB-1059,U-0939,Pump controller PC-100,2008-09-20,Shipped,Shakti Irrigation
+SN-800940,FB-1059,FB-1059,U-0940,Pump controller PC-100,2008-09-20,Shipped,AquaFlow Systems
+SN-800941,FB-1059,FB-1059,U-0941,Pump controller PC-100,2008-09-20,Shipped,Shakti Irrigation
+SN-800942,FB-1059,FB-1059,U-0942,Pump controller PC-100,2008-09-20,Shipped,Ganga Pumps Ltd
+SN-800943,FB-1059,FB-1059,U-0943,Pump controller PC-100,2008-09-20,Shipped,GreenField Water
+SN-800944,FB-1059,FB-1059,U-0944,Pump controller PC-100,2008-09-20,Shipped,AquaFlow Systems
+SN-800945,FB-1059,FB-1059,U-0945,Pump controller PC-100,2008-09-20,Shipped,GreenField Water
+SN-800946,FB-1059,FB-1059,U-0946,Pump controller PC-100,2008-09-20,Shipped,Shakti Irrigation
+SN-800947,FB-1059,FB-1059,U-0947,Pump controller PC-100,2008-09-20,Shipped,GreenField Water
+SN-800948,FB-1059,FB-1059,U-0948,Pump controller PC-100,2008-09-20,Shipped,Kirloskar Agro Pumps
+SN-800949,FB-1059,FB-1059,U-0949,Pump controller PC-100,2008-09-20,Shipped,GreenField Water
+SN-800950,FB-1059,FB-1059,U-0950,Pump controller PC-100,2008-09-20,Shipped,Shakti Irrigation
+SN-800951,FB-1059,FB-1059,U-0951,Pump controller PC-100,2008-09-20,Shipped,AquaFlow Systems
+SN-800952,FB-1059,FB-1059,U-0952,Pump controller PC-100,2008-09-20,Shipped,Ganga Pumps Ltd
+SN-800953,FB-1059,FB-1059,U-0953,Pump controller PC-100,2008-09-20,Shipped,GreenField Water
+SN-800954,FB-1059,FB-1059,U-0954,Pump controller PC-100,2008-09-20,Shipped,Kirloskar Agro Pumps
+SN-800955,FB-1059,FB-1059,U-0955,Pump controller PC-100,2008-09-20,Shipped,GreenField Water
+SN-800956,FB-1059,FB-1059,U-0956,Pump controller PC-100,2008-09-20,Shipped,Kirloskar Agro Pumps
+SN-800957,FB-1059,FB-1059,U-0957,Pump controller PC-100,2008-09-20,Shipped,Ganga Pumps Ltd
+SN-800958,FB-1059,FB-1059,U-0958,Pump controller PC-100,2008-09-20,Shipped,AquaFlow Systems
+SN-800959,FB-1059,FB-1059,U-0959,Pump controller PC-100,2008-09-20,Shipped,GreenField Water
+SN-800960,FB-1059,FB-1059,U-0960,Pump controller PC-100,2008-09-20,Shipped,GreenField Water
+SN-800961,FB-1059,FB-1059,U-0961,Pump controller PC-100,2008-09-20,Shipped,Ganga Pumps Ltd
+SN-800962,FB-1059,FB-1059,U-0962,Pump controller PC-100,2008-09-20,Shipped,Kirloskar Agro Pumps
+SN-800963,FB-1059,FB-1059,U-0963,Pump controller PC-100,2008-09-20,Shipped,Shakti Irrigation
+SN-800964,FB-1059,FB-1059,U-0964,Pump controller PC-100,2008-09-20,Shipped,GreenField Water
+SN-800965,FB-1059,FB-1059,U-0965,Pump controller PC-100,2008-09-20,Shipped,Kirloskar Agro Pumps
+SN-800966,FB-1059,FB-1059,U-0966,Pump controller PC-100,2008-09-20,Shipped,GreenField Water
+SN-800967,FB-1059,FB-1059,U-0967,Pump controller PC-100,2008-09-20,Shipped,Shakti Irrigation
+SN-800968,FB-1059,FB-1059,U-0968,Pump controller PC-100,2008-09-20,Shipped,Kirloskar Agro Pumps
+SN-800969,FB-1059,FB-1059,U-0969,Pump controller PC-100,2008-09-20,Shipped,Kirloskar Agro Pumps
+SN-800970,FB-1060,FB-1060,U-0970,Pump controller PC-100,2008-09-21,Shipped,GreenField Water
+SN-800971,FB-1060,FB-1060,U-0971,Pump controller PC-100,2008-09-21,Shipped,AquaFlow Systems
+SN-800972,FB-1060,FB-1060,U-0972,Pump controller PC-100,2008-09-21,Shipped,Kirloskar Agro Pumps
+SN-800973,FB-1060,FB-1060,U-0973,Pump controller PC-100,2008-09-21,Shipped,Shakti Irrigation
+SN-800974,FB-1060,FB-1060,U-0974,Pump controller PC-100,2008-09-21,Shipped,Kirloskar Agro Pumps
+SN-800975,FB-1060,FB-1060,U-0975,Pump controller PC-100,2008-09-21,Shipped,AquaFlow Systems
+SN-800976,FB-1060,FB-1060,U-0976,Pump controller PC-100,2008-09-21,Shipped,Ganga Pumps Ltd
+SN-800977,FB-1060,FB-1060,U-0977,Pump controller PC-100,2008-09-21,Shipped,Shakti Irrigation
+SN-800978,FB-1060,FB-1060,U-0978,Pump controller PC-100,2008-09-21,Shipped,AquaFlow Systems
+SN-800979,FB-1060,FB-1060,U-0979,Pump controller PC-100,2008-09-21,Shipped,Ganga Pumps Ltd
+SN-800980,FB-1060,FB-1060,U-0980,Pump controller PC-100,2008-09-21,Shipped,Kirloskar Agro Pumps
+SN-800981,FB-1060,FB-1060,U-0981,Pump controller PC-100,2008-09-21,Shipped,GreenField Water
+SN-800982,FB-1060,FB-1060,U-0982,Pump controller PC-100,2008-09-21,Shipped,GreenField Water
+SN-800983,FB-1060,FB-1060,U-0983,Pump controller PC-100,2008-09-21,Shipped,GreenField Water
+SN-800984,FB-1060,FB-1060,U-0984,Pump controller PC-100,2008-09-21,Shipped,Shakti Irrigation
+SN-800985,FB-1060,FB-1060,U-0985,Pump controller PC-100,2008-09-21,Shipped,Shakti Irrigation
+SN-800986,FB-1060,FB-1060,U-0986,Pump controller PC-100,2008-09-21,Shipped,Shakti Irrigation
+SN-800987,FB-1060,FB-1060,U-0987,Pump controller PC-100,2008-09-21,Shipped,Shakti Irrigation
+SN-800988,FB-1060,FB-1060,U-0988,Pump controller PC-100,2008-09-21,Shipped,GreenField Water
+SN-800989,FB-1060,FB-1060,U-0989,Pump controller PC-100,2008-09-21,Shipped,Shakti Irrigation
+SN-800990,FB-1060,FB-1060,U-0990,Pump controller PC-100,2008-09-21,Shipped,GreenField Water
+SN-800991,FB-1060,FB-1060,U-0991,Pump controller PC-100,2008-09-21,Shipped,Shakti Irrigation
+SN-800992,FB-1060,FB-1060,U-0992,Pump controller PC-100,2008-09-21,Shipped,Kirloskar Agro Pumps
+SN-800993,FB-1060,FB-1060,U-0993,Pump controller PC-100,2008-09-21,Shipped,GreenField Water
+SN-800994,FB-1060,FB-1060,U-0994,Pump controller PC-100,2008-09-21,Shipped,Ganga Pumps Ltd
+SN-800995,FB-1060,FB-1060,U-0995,Pump controller PC-100,2008-09-21,Shipped,GreenField Water
+SN-800996,FB-1060,FB-1060,U-0996,Pump controller PC-100,2008-09-21,Shipped,Ganga Pumps Ltd
+SN-800997,FB-1060,FB-1060,U-0997,Pump controller PC-100,2008-09-21,Shipped,Kirloskar Agro Pumps
+SN-800998,FB-1060,FB-1060,U-0998,Pump controller PC-100,2008-09-21,Shipped,AquaFlow Systems
+SN-800999,FB-1060,FB-1060,U-0999,Pump controller PC-100,2008-09-21,Shipped,GreenField Water
+SN-801000,FB-1060,FB-1060,U-1000,Pump controller PC-100,2008-09-21,Shipped,GreenField Water
+SN-801001,FB-1061,FB-1061,U-1001,Pump controller PC-200,2008-09-22,Shipped,AquaFlow Systems
+SN-801002,FB-1061,FB-1061,U-1002,Pump controller PC-200,2008-09-22,Shipped,GreenField Water
+SN-801003,FB-1061,FB-1061,U-1003,Pump controller PC-200,2008-09-22,Shipped,AquaFlow Systems
+SN-801004,FB-1061,FB-1061,U-1004,Pump controller PC-200,2008-09-22,Shipped,Shakti Irrigation
+SN-801005,FB-1061,FB-1061,U-1005,Pump controller PC-200,2008-09-22,Shipped,GreenField Water
+SN-801006,FB-1061,FB-1061,U-1006,Pump controller PC-200,2008-09-22,Shipped,GreenField Water
+SN-801007,FB-1061,FB-1061,U-1007,Pump controller PC-200,2008-09-22,Shipped,Shakti Irrigation
+SN-801008,FB-1061,FB-1061,U-1008,Pump controller PC-200,2008-09-22,Shipped,GreenField Water
+SN-801009,FB-1061,FB-1061,U-1009,Pump controller PC-200,2008-09-22,Shipped,Ganga Pumps Ltd
+SN-801010,FB-1061,FB-1061,U-1010,Pump controller PC-200,2008-09-22,Shipped,AquaFlow Systems
+SN-801011,FB-1061,FB-1061,U-1011,Pump controller PC-200,2008-09-22,Shipped,Kirloskar Agro Pumps
+SN-801012,FB-1061,FB-1061,U-1012,Pump controller PC-200,2008-09-22,Shipped,Shakti Irrigation
+SN-801013,FB-1061,FB-1061,U-1013,Pump controller PC-200,2008-09-22,Shipped,Kirloskar Agro Pumps
+SN-801014,FB-1061,FB-1061,U-1014,Pump controller PC-200,2008-09-22,Shipped,Shakti Irrigation
+SN-801015,FB-1061,FB-1061,U-1015,Pump controller PC-200,2008-09-22,Shipped,AquaFlow Systems
+SN-801016,FB-1061,FB-1061,U-1016,Pump controller PC-200,2008-09-22,Shipped,Ganga Pumps Ltd
+SN-801017,FB-1061,FB-1061,U-1017,Pump controller PC-200,2008-09-22,Shipped,Ganga Pumps Ltd
+SN-801018,FB-1061,FB-1061,U-1018,Pump controller PC-200,2008-09-22,Shipped,GreenField Water
+SN-801019,FB-1061,FB-1061,U-1019,Pump controller PC-200,2008-09-22,Shipped,Ganga Pumps Ltd
+SN-801020,FB-1061,FB-1061,U-1020,Pump controller PC-200,2008-09-22,Shipped,Kirloskar Agro Pumps
+SN-801021,FB-1061,FB-1061,U-1021,Pump controller PC-200,2008-09-22,Shipped,Shakti Irrigation
+SN-801022,FB-1061,FB-1061,U-1022,Pump controller PC-200,2008-09-22,Shipped,GreenField Water
+SN-801023,FB-1062,FB-1062,U-1023,Pump controller PC-100,2008-09-23,Shipped,Shakti Irrigation
+SN-801024,FB-1062,FB-1062,U-1024,Pump controller PC-100,2008-09-23,Shipped,Kirloskar Agro Pumps
+SN-801025,FB-1062,FB-1062,U-1025,Pump controller PC-100,2008-09-23,Shipped,Kirloskar Agro Pumps
+SN-801026,FB-1062,FB-1062,U-1026,Pump controller PC-100,2008-09-23,Shipped,AquaFlow Systems
+SN-801027,FB-1062,FB-1062,U-1027,Pump controller PC-100,2008-09-23,Shipped,AquaFlow Systems
+SN-801028,FB-1062,FB-1062,U-1028,Pump controller PC-100,2008-09-23,Shipped,Shakti Irrigation
+SN-801029,FB-1062,FB-1062,U-1029,Pump controller PC-100,2008-09-23,Shipped,Shakti Irrigation
+SN-801030,FB-1062,FB-1062,U-1030,Pump controller PC-100,2008-09-23,Scrapped,
+SN-801031,FB-1062,FB-1062,U-1031,Pump controller PC-100,2008-09-23,Shipped,AquaFlow Systems
+SN-801032,FB-1062,FB-1062,U-1032,Pump controller PC-100,2008-09-23,Shipped,Kirloskar Agro Pumps
+SN-801033,FB-1062,FB-1062,U-1033,Pump controller PC-100,2008-09-23,Shipped,Kirloskar Agro Pumps
+SN-801034,FB-1062,FB-1062,U-1034,Pump controller PC-100,2008-09-23,Shipped,GreenField Water
+SN-801035,FB-1062,FB-1062,U-1035,Pump controller PC-100,2008-09-23,Shipped,Ganga Pumps Ltd
+SN-801036,FB-1062,FB-1062,U-1036,Pump controller PC-100,2008-09-23,Shipped,AquaFlow Systems
+SN-801037,FB-1062,FB-1062,U-1037,Pump controller PC-100,2008-09-23,Shipped,AquaFlow Systems
+SN-801038,FB-1062,FB-1062,U-1038,Pump controller PC-100,2008-09-23,Shipped,Kirloskar Agro Pumps
+SN-801039,FB-1062,FB-1062,U-1039,Pump controller PC-100,2008-09-23,Shipped,Shakti Irrigation
+SN-801040,FB-1062,FB-1062,U-1040,Pump controller PC-100,2008-09-23,Shipped,Ganga Pumps Ltd
+SN-801041,FB-1062,FB-1062,U-1041,Pump controller PC-100,2008-09-23,Shipped,AquaFlow Systems
+SN-801042,FB-1062,FB-1062,U-1042,Pump controller PC-100,2008-09-23,Shipped,Shakti Irrigation
+SN-801043,FB-1062,FB-1062,U-1043,Pump controller PC-100,2008-09-23,Shipped,Ganga Pumps Ltd
+SN-801044,FB-1062,FB-1062,U-1044,Pump controller PC-100,2008-09-23,Shipped,Ganga Pumps Ltd
+SN-801045,FB-1062,FB-1062,U-1045,Pump controller PC-100,2008-09-23,Shipped,Kirloskar Agro Pumps
+SN-801046,FB-1062,FB-1062,U-1046,Pump controller PC-100,2008-09-23,Shipped,AquaFlow Systems
+SN-801047,FB-1063,FB-1063,U-1047,Pump controller PC-100,2008-09-24,Shipped,Kirloskar Agro Pumps
+SN-801048,FB-1063,FB-1063,U-1048,Pump controller PC-100,2008-09-24,Shipped,AquaFlow Systems
+SN-801049,FB-1063,FB-1063,U-1049,Pump controller PC-100,2008-09-24,Shipped,Ganga Pumps Ltd
+SN-801050,FB-1063,FB-1063,U-1050,Pump controller PC-100,2008-09-24,Shipped,AquaFlow Systems
+SN-801051,FB-1063,FB-1063,U-1051,Pump controller PC-100,2008-09-24,Shipped,Kirloskar Agro Pumps
+SN-801052,FB-1063,FB-1063,U-1052,Pump controller PC-100,2008-09-24,Shipped,AquaFlow Systems
+SN-801053,FB-1063,FB-1063,U-1053,Pump controller PC-100,2008-09-24,Shipped,AquaFlow Systems
+SN-801054,FB-1063,FB-1063,U-1054,Pump controller PC-100,2008-09-24,Shipped,Ganga Pumps Ltd
+SN-801055,FB-1063,FB-1063,U-1055,Pump controller PC-100,2008-09-24,Shipped,Ganga Pumps Ltd
+SN-801056,FB-1063,FB-1063,U-1056,Pump controller PC-100,2008-09-24,Shipped,Ganga Pumps Ltd
+SN-801057,FB-1063,FB-1063,U-1057,Pump controller PC-100,2008-09-24,Shipped,Ganga Pumps Ltd
+SN-801058,FB-1063,FB-1063,U-1058,Pump controller PC-100,2008-09-24,Shipped,Ganga Pumps Ltd
+SN-801059,FB-1063,FB-1063,U-1059,Pump controller PC-100,2008-09-24,Shipped,Kirloskar Agro Pumps
+SN-801060,FB-1063,FB-1063,U-1060,Pump controller PC-100,2008-09-24,Shipped,Kirloskar Agro Pumps
+SN-801061,FB-1063,FB-1063,U-1061,Pump controller PC-100,2008-09-24,Shipped,GreenField Water
+SN-801062,FB-1063,FB-1063,U-1062,Pump controller PC-100,2008-09-24,Shipped,Ganga Pumps Ltd
+SN-801063,FB-1063,FB-1063,U-1063,Pump controller PC-100,2008-09-24,Scrapped,
+SN-801064,FB-1063,FB-1063,U-1064,Pump controller PC-100,2008-09-24,Shipped,GreenField Water
+SN-801065,FB-1063,FB-1063,U-1065,Pump controller PC-100,2008-09-24,Shipped,GreenField Water
+SN-801066,FB-1063,FB-1063,U-1066,Pump controller PC-100,2008-09-24,Shipped,Shakti Irrigation
+SN-801067,FB-1063,FB-1063,U-1067,Pump controller PC-100,2008-09-24,Shipped,Ganga Pumps Ltd
+SN-801068,FB-1063,FB-1063,U-1068,Pump controller PC-100,2008-09-24,Shipped,GreenField Water
+SN-801069,FB-1063,FB-1063,U-1069,Pump controller PC-100,2008-09-24,Shipped,Ganga Pumps Ltd
+SN-801070,FB-1064,FB-1064,U-1070,Pump controller PC-200,2008-09-25,Shipped,GreenField Water
+SN-801071,FB-1064,FB-1064,U-1071,Pump controller PC-200,2008-09-25,Shipped,AquaFlow Systems
+SN-801072,FB-1064,FB-1064,U-1072,Pump controller PC-200,2008-09-25,Shipped,AquaFlow Systems
+SN-801073,FB-1064,FB-1064,U-1073,Pump controller PC-200,2008-09-25,Shipped,AquaFlow Systems
+SN-801074,FB-1064,FB-1064,U-1074,Pump controller PC-200,2008-09-25,Shipped,Ganga Pumps Ltd
+SN-801075,FB-1064,FB-1064,U-1075,Pump controller PC-200,2008-09-25,Shipped,Shakti Irrigation
+SN-801076,FB-1064,FB-1064,U-1076,Pump controller PC-200,2008-09-25,Shipped,Kirloskar Agro Pumps
+SN-801077,FB-1064,FB-1064,U-1077,Pump controller PC-200,2008-09-25,Shipped,Kirloskar Agro Pumps
+SN-801078,FB-1064,FB-1064,U-1078,Pump controller PC-200,2008-09-25,Shipped,Ganga Pumps Ltd
+SN-801079,FB-1064,FB-1064,U-1079,Pump controller PC-200,2008-09-25,Shipped,GreenField Water
+SN-801080,FB-1064,FB-1064,U-1080,Pump controller PC-200,2008-09-25,Shipped,Shakti Irrigation
+SN-801081,FB-1064,FB-1064,U-1081,Pump controller PC-200,2008-09-25,Shipped,GreenField Water
+SN-801082,FB-1064,FB-1064,U-1082,Pump controller PC-200,2008-09-25,Shipped,Kirloskar Agro Pumps
+SN-801083,FB-1064,FB-1064,U-1083,Pump controller PC-200,2008-09-25,Shipped,GreenField Water
+SN-801084,FB-1064,FB-1064,U-1084,Pump controller PC-200,2008-09-25,Shipped,Ganga Pumps Ltd
+SN-801085,FB-1064,FB-1064,U-1085,Pump controller PC-200,2008-09-25,Shipped,AquaFlow Systems
+SN-801086,FB-1064,FB-1064,U-1086,Pump controller PC-200,2008-09-25,Shipped,Ganga Pumps Ltd
+SN-801087,FB-1064,FB-1064,U-1087,Pump controller PC-200,2008-09-25,Shipped,Ganga Pumps Ltd
+SN-801088,FB-1064,FB-1064,U-1088,Pump controller PC-200,2008-09-25,Shipped,Kirloskar Agro Pumps
+SN-801089,FB-1064,FB-1064,U-1089,Pump controller PC-200,2008-09-25,Shipped,Ganga Pumps Ltd
+SN-801090,FB-1064,FB-1064,U-1090,Pump controller PC-200,2008-09-25,Shipped,Shakti Irrigation
+SN-801091,FB-1064,FB-1064,U-1091,Pump controller PC-200,2008-09-25,Shipped,Kirloskar Agro Pumps
+SN-801092,FB-1064,FB-1064,U-1092,Pump controller PC-200,2008-09-25,Shipped,Kirloskar Agro Pumps
+SN-801093,FB-1064,FB-1064,U-1093,Pump controller PC-200,2008-09-25,Shipped,Ganga Pumps Ltd
+SN-801094,FB-1065,FB-1065,U-1094,Pump controller PC-100,2008-09-26,Shipped,AquaFlow Systems
+SN-801095,FB-1065,FB-1065,U-1095,Pump controller PC-100,2008-09-26,Shipped,Kirloskar Agro Pumps
+SN-801096,FB-1065,FB-1065,U-1096,Pump controller PC-100,2008-09-26,Shipped,Kirloskar Agro Pumps
+SN-801097,FB-1065,FB-1065,U-1097,Pump controller PC-100,2008-09-26,Shipped,AquaFlow Systems
+SN-801098,FB-1065,FB-1065,U-1098,Pump controller PC-100,2008-09-26,Shipped,Shakti Irrigation
+SN-801099,FB-1065,FB-1065,U-1099,Pump controller PC-100,2008-09-26,Shipped,Kirloskar Agro Pumps
+SN-801100,FB-1065,FB-1065,U-1100,Pump controller PC-100,2008-09-26,Shipped,Kirloskar Agro Pumps
+SN-801101,FB-1065,FB-1065,U-1101,Pump controller PC-100,2008-09-26,Shipped,Kirloskar Agro Pumps
+SN-801102,FB-1065,FB-1065,U-1102,Pump controller PC-100,2008-09-26,Shipped,Kirloskar Agro Pumps
+SN-801103,FB-1065,FB-1065,U-1103,Pump controller PC-100,2008-09-26,Shipped,AquaFlow Systems
+SN-801104,FB-1065,FB-1065,U-1104,Pump controller PC-100,2008-09-26,Shipped,Shakti Irrigation
+SN-801105,FB-1065,FB-1065,U-1105,Pump controller PC-100,2008-09-26,Shipped,Shakti Irrigation
+SN-801106,FB-1065,FB-1065,U-1106,Pump controller PC-100,2008-09-26,Shipped,Kirloskar Agro Pumps
+SN-801107,FB-1065,FB-1065,U-1107,Pump controller PC-100,2008-09-26,Shipped,Ganga Pumps Ltd
+SN-801108,FB-1065,FB-1065,U-1108,Pump controller PC-100,2008-09-26,Shipped,GreenField Water
+SN-801109,FB-1065,FB-1065,U-1109,Pump controller PC-100,2008-09-26,Shipped,Ganga Pumps Ltd
+SN-801110,FB-1065,FB-1065,U-1110,Pump controller PC-100,2008-09-26,Shipped,Shakti Irrigation
+SN-801111,FB-1065,FB-1065,U-1111,Pump controller PC-100,2008-09-26,Shipped,AquaFlow Systems
+SN-801112,FB-1065,FB-1065,U-1112,Pump controller PC-100,2008-09-26,Shipped,Ganga Pumps Ltd
+SN-801113,FB-1065,FB-1065,U-1113,Pump controller PC-100,2008-09-26,Shipped,Ganga Pumps Ltd
+SN-801114,FB-1065,FB-1065,U-1114,Pump controller PC-100,2008-09-26,Shipped,GreenField Water
+SN-801115,FB-1065,FB-1065,U-1115,Pump controller PC-100,2008-09-26,Shipped,Kirloskar Agro Pumps
+SN-801116,FB-1065,FB-1065,U-1116,Pump controller PC-100,2008-09-26,Shipped,AquaFlow Systems
+SN-801117,FB-1066,FB-1066,U-1117,Pump controller PC-100,2008-09-27,Shipped,Kirloskar Agro Pumps
+SN-801118,FB-1066,FB-1066,U-1118,Pump controller PC-100,2008-09-27,Shipped,Ganga Pumps Ltd
+SN-801119,FB-1066,FB-1066,U-1119,Pump controller PC-100,2008-09-27,Shipped,AquaFlow Systems
+SN-801120,FB-1066,FB-1066,U-1120,Pump controller PC-100,2008-09-27,Shipped,Ganga Pumps Ltd
+SN-801121,FB-1066,FB-1066,U-1121,Pump controller PC-100,2008-09-27,Shipped,Ganga Pumps Ltd
+SN-801122,FB-1066,FB-1066,U-1122,Pump controller PC-100,2008-09-27,Shipped,Kirloskar Agro Pumps
+SN-801123,FB-1066,FB-1066,U-1123,Pump controller PC-100,2008-09-27,Shipped,AquaFlow Systems
+SN-801124,FB-1066,FB-1066,U-1124,Pump controller PC-100,2008-09-27,Shipped,Ganga Pumps Ltd
+SN-801125,FB-1066,FB-1066,U-1125,Pump controller PC-100,2008-09-27,Shipped,AquaFlow Systems
+SN-801126,FB-1066,FB-1066,U-1126,Pump controller PC-100,2008-09-27,Shipped,AquaFlow Systems
+SN-801127,FB-1066,FB-1066,U-1127,Pump controller PC-100,2008-09-27,Shipped,Shakti Irrigation
+SN-801128,FB-1066,FB-1066,U-1128,Pump controller PC-100,2008-09-27,Shipped,Kirloskar Agro Pumps
+SN-801129,FB-1066,FB-1066,U-1129,Pump controller PC-100,2008-09-27,Shipped,Ganga Pumps Ltd
+SN-801130,FB-1066,FB-1066,U-1130,Pump controller PC-100,2008-09-27,Shipped,GreenField Water
+SN-801131,FB-1066,FB-1066,U-1131,Pump controller PC-100,2008-09-27,Shipped,GreenField Water
+SN-801132,FB-1066,FB-1066,U-1132,Pump controller PC-100,2008-09-27,Shipped,Ganga Pumps Ltd
+SN-801133,FB-1066,FB-1066,U-1133,Pump controller PC-100,2008-09-27,Shipped,Kirloskar Agro Pumps
+SN-801134,FB-1066,FB-1066,U-1134,Pump controller PC-100,2008-09-27,Shipped,AquaFlow Systems
+SN-801135,FB-1066,FB-1066,U-1135,Pump controller PC-100,2008-09-27,Shipped,Kirloskar Agro Pumps
+SN-801136,FB-1066,FB-1066,U-1136,Pump controller PC-100,2008-09-27,Shipped,Kirloskar Agro Pumps
+SN-801137,FB-1066,FB-1066,U-1137,Pump controller PC-100,2008-09-27,Shipped,AquaFlow Systems
+SN-801138,FB-1066,FB-1066,U-1138,Pump controller PC-100,2008-09-27,Shipped,Shakti Irrigation
+SN-801139,FB-1066,FB-1066,U-1139,Pump controller PC-100,2008-09-27,Shipped,Kirloskar Agro Pumps
+SN-801140,FB-1066,FB-1066,U-1140,Pump controller PC-100,2008-09-27,Shipped,Shakti Irrigation
+SN-801141,FB-1066,FB-1066,U-1141,Pump controller PC-100,2008-09-27,Shipped,Kirloskar Agro Pumps
+SN-801142,FB-1067,FB-1067,U-1142,Pump controller PC-200,2008-09-28,Shipped,GreenField Water
+SN-801143,FB-1067,FB-1067,U-1143,Pump controller PC-200,2008-09-28,Shipped,Ganga Pumps Ltd
+SN-801144,FB-1067,FB-1067,U-1144,Pump controller PC-200,2008-09-28,Shipped,Shakti Irrigation
+SN-801145,FB-1067,FB-1067,U-1145,Pump controller PC-200,2008-09-28,Scrapped,
+SN-801146,FB-1067,FB-1067,U-1146,Pump controller PC-200,2008-09-28,Shipped,AquaFlow Systems
+SN-801147,FB-1067,FB-1067,U-1147,Pump controller PC-200,2008-09-28,Shipped,Ganga Pumps Ltd
+SN-801148,FB-1067,FB-1067,U-1148,Pump controller PC-200,2008-09-28,Shipped,GreenField Water
+SN-801149,FB-1067,FB-1067,U-1149,Pump controller PC-200,2008-09-28,Shipped,AquaFlow Systems
+SN-801150,FB-1067,FB-1067,U-1150,Pump controller PC-200,2008-09-28,Shipped,Kirloskar Agro Pumps
+SN-801151,FB-1067,FB-1067,U-1151,Pump controller PC-200,2008-09-28,Shipped,AquaFlow Systems
+SN-801152,FB-1067,FB-1067,U-1152,Pump controller PC-200,2008-09-28,Scrapped,
+SN-801153,FB-1067,FB-1067,U-1153,Pump controller PC-200,2008-09-28,Shipped,Ganga Pumps Ltd
+SN-801154,FB-1067,FB-1067,U-1154,Pump controller PC-200,2008-09-28,Shipped,Shakti Irrigation
+SN-801155,FB-1067,FB-1067,U-1155,Pump controller PC-200,2008-09-28,Shipped,Shakti Irrigation
+SN-801156,FB-1067,FB-1067,U-1156,Pump controller PC-200,2008-09-28,Shipped,Shakti Irrigation
+SN-801157,FB-1067,FB-1067,U-1157,Pump controller PC-200,2008-09-28,Shipped,Kirloskar Agro Pumps
+SN-801158,FB-1067,FB-1067,U-1158,Pump controller PC-200,2008-09-28,Shipped,GreenField Water
+SN-801159,FB-1067,FB-1067,U-1159,Pump controller PC-200,2008-09-28,Shipped,AquaFlow Systems
+SN-801160,FB-1067,FB-1067,U-1160,Pump controller PC-200,2008-09-28,Shipped,GreenField Water
+SN-801161,FB-1067,FB-1067,U-1161,Pump controller PC-200,2008-09-28,Shipped,AquaFlow Systems
+SN-801162,FB-1067,FB-1067,U-1162,Pump controller PC-200,2008-09-28,Shipped,Ganga Pumps Ltd
+SN-801163,FB-1067,FB-1067,U-1163,Pump controller PC-200,2008-09-28,Shipped,Ganga Pumps Ltd
+SN-801164,FB-1067,FB-1067,U-1164,Pump controller PC-200,2008-09-28,Shipped,GreenField Water
+SN-801165,FB-1067,FB-1067,U-1165,Pump controller PC-200,2008-09-28,Shipped,Shakti Irrigation
+SN-801166,FB-1067,FB-1067,U-1166,Pump controller PC-200,2008-09-28,Shipped,AquaFlow Systems
+SN-801167,FB-1068,FB-1068,U-1167,Pump controller PC-100,2008-09-29,Shipped,Kirloskar Agro Pumps
+SN-801168,FB-1068,FB-1068,U-1168,Pump controller PC-100,2008-09-29,Shipped,AquaFlow Systems
+SN-801169,FB-1068,FB-1068,U-1169,Pump controller PC-100,2008-09-29,Shipped,Ganga Pumps Ltd
+SN-801170,FB-1068,FB-1068,U-1170,Pump controller PC-100,2008-09-29,Shipped,Ganga Pumps Ltd
+SN-801171,FB-1068,FB-1068,U-1171,Pump controller PC-100,2008-09-29,Shipped,GreenField Water
+SN-801172,FB-1068,FB-1068,U-1172,Pump controller PC-100,2008-09-29,Shipped,AquaFlow Systems
+SN-801173,FB-1068,FB-1068,U-1173,Pump controller PC-100,2008-09-29,Shipped,GreenField Water
+SN-801174,FB-1068,FB-1068,U-1174,Pump controller PC-100,2008-09-29,Shipped,Kirloskar Agro Pumps
+SN-801175,FB-1068,FB-1068,U-1175,Pump controller PC-100,2008-09-29,Shipped,Ganga Pumps Ltd
+SN-801176,FB-1068,FB-1068,U-1176,Pump controller PC-100,2008-09-29,Shipped,Shakti Irrigation
+SN-801177,FB-1068,FB-1068,U-1177,Pump controller PC-100,2008-09-29,Shipped,GreenField Water
+SN-801178,FB-1068,FB-1068,U-1178,Pump controller PC-100,2008-09-29,Shipped,Shakti Irrigation
+SN-801179,FB-1068,FB-1068,U-1179,Pump controller PC-100,2008-09-29,Shipped,Shakti Irrigation
+SN-801180,FB-1068,FB-1068,U-1180,Pump controller PC-100,2008-09-29,Shipped,AquaFlow Systems
+SN-801181,FB-1068,FB-1068,U-1181,Pump controller PC-100,2008-09-29,Shipped,Shakti Irrigation
+SN-801182,FB-1068,FB-1068,U-1182,Pump controller PC-100,2008-09-29,Shipped,AquaFlow Systems
+SN-801183,FB-1068,FB-1068,U-1183,Pump controller PC-100,2008-09-29,Shipped,Ganga Pumps Ltd
+SN-801184,FB-1068,FB-1068,U-1184,Pump controller PC-100,2008-09-29,Shipped,Shakti Irrigation
+SN-801185,FB-1068,FB-1068,U-1185,Pump controller PC-100,2008-09-29,Shipped,GreenField Water
+SN-801186,FB-1068,FB-1068,U-1186,Pump controller PC-100,2008-09-29,Scrapped,
+SN-801187,FB-1068,FB-1068,U-1187,Pump controller PC-100,2008-09-29,Shipped,GreenField Water
+SN-801188,FB-1069,FB-1069,U-1188,Pump controller PC-100,2008-09-30,Shipped,AquaFlow Systems
+SN-801189,FB-1069,FB-1069,U-1189,Pump controller PC-100,2008-09-30,Shipped,Ganga Pumps Ltd
+SN-801190,FB-1069,FB-1069,U-1190,Pump controller PC-100,2008-09-30,Scrapped,
+SN-801191,FB-1069,FB-1069,U-1191,Pump controller PC-100,2008-09-30,Shipped,GreenField Water
+SN-801192,FB-1069,FB-1069,U-1192,Pump controller PC-100,2008-09-30,Shipped,Shakti Irrigation
+SN-801193,FB-1069,FB-1069,U-1193,Pump controller PC-100,2008-09-30,Shipped,GreenField Water
+SN-801194,FB-1069,FB-1069,U-1194,Pump controller PC-100,2008-09-30,Shipped,Shakti Irrigation
+SN-801195,FB-1069,FB-1069,U-1195,Pump controller PC-100,2008-09-30,Shipped,Kirloskar Agro Pumps
+SN-801196,FB-1069,FB-1069,U-1196,Pump controller PC-100,2008-09-30,Shipped,Kirloskar Agro Pumps
+SN-801197,FB-1069,FB-1069,U-1197,Pump controller PC-100,2008-09-30,Shipped,Ganga Pumps Ltd
+SN-801198,FB-1069,FB-1069,U-1198,Pump controller PC-100,2008-09-30,Shipped,Kirloskar Agro Pumps
+SN-801199,FB-1069,FB-1069,U-1199,Pump controller PC-100,2008-09-30,Shipped,Shakti Irrigation
+SN-801200,FB-1069,FB-1069,U-1200,Pump controller PC-100,2008-09-30,Shipped,AquaFlow Systems
+SN-801201,FB-1069,FB-1069,U-1201,Pump controller PC-100,2008-09-30,Shipped,Shakti Irrigation
+SN-801202,FB-1069,FB-1069,U-1202,Pump controller PC-100,2008-09-30,Shipped,Kirloskar Agro Pumps
+SN-801203,FB-1069,FB-1069,U-1203,Pump controller PC-100,2008-09-30,Shipped,Kirloskar Agro Pumps
+SN-801204,FB-1069,FB-1069,U-1204,Pump controller PC-100,2008-09-30,Shipped,GreenField Water
+SN-801205,FB-1069,FB-1069,U-1205,Pump controller PC-100,2008-09-30,Shipped,Ganga Pumps Ltd
+SN-801206,FB-1069,FB-1069,U-1206,Pump controller PC-100,2008-09-30,Shipped,Kirloskar Agro Pumps
+SN-801207,FB-1069,FB-1069,U-1207,Pump controller PC-100,2008-09-30,Shipped,Shakti Irrigation
+SN-801208,FB-1069,FB-1069,U-1208,Pump controller PC-100,2008-09-30,Shipped,AquaFlow Systems
+SN-801209,FB-1070,FB-1070,U-1209,Pump controller PC-200,2008-10-01,Shipped,Kirloskar Agro Pumps
+SN-801210,FB-1070,FB-1070,U-1210,Pump controller PC-200,2008-10-01,Shipped,Ganga Pumps Ltd
+SN-801211,FB-1070,FB-1070,U-1211,Pump controller PC-200,2008-10-01,Shipped,Shakti Irrigation
+SN-801212,FB-1070,FB-1070,U-1212,Pump controller PC-200,2008-10-01,Scrapped,
+SN-801213,FB-1070,FB-1070,U-1213,Pump controller PC-200,2008-10-01,Shipped,Shakti Irrigation
+SN-801214,FB-1070,FB-1070,U-1214,Pump controller PC-200,2008-10-01,Shipped,Kirloskar Agro Pumps
+SN-801215,FB-1070,FB-1070,U-1215,Pump controller PC-200,2008-10-01,Shipped,AquaFlow Systems
+SN-801216,FB-1070,FB-1070,U-1216,Pump controller PC-200,2008-10-01,Shipped,AquaFlow Systems
+SN-801217,FB-1070,FB-1070,U-1217,Pump controller PC-200,2008-10-01,Shipped,GreenField Water
+SN-801218,FB-1070,FB-1070,U-1218,Pump controller PC-200,2008-10-01,Shipped,Ganga Pumps Ltd
+SN-801219,FB-1070,FB-1070,U-1219,Pump controller PC-200,2008-10-01,Shipped,Shakti Irrigation
+SN-801220,FB-1070,FB-1070,U-1220,Pump controller PC-200,2008-10-01,Shipped,Shakti Irrigation
+SN-801221,FB-1070,FB-1070,U-1221,Pump controller PC-200,2008-10-01,Shipped,Shakti Irrigation
+SN-801222,FB-1070,FB-1070,U-1222,Pump controller PC-200,2008-10-01,Shipped,Ganga Pumps Ltd
+SN-801223,FB-1070,FB-1070,U-1223,Pump controller PC-200,2008-10-01,Shipped,GreenField Water
+SN-801224,FB-1070,FB-1070,U-1224,Pump controller PC-200,2008-10-01,Shipped,Kirloskar Agro Pumps
+SN-801225,FB-1070,FB-1070,U-1225,Pump controller PC-200,2008-10-01,Shipped,GreenField Water
+SN-801226,FB-1071,FB-1071,U-1226,Pump controller PC-100,2008-10-02,Shipped,AquaFlow Systems
+SN-801227,FB-1071,FB-1071,U-1227,Pump controller PC-100,2008-10-02,Shipped,GreenField Water
+SN-801228,FB-1071,FB-1071,U-1228,Pump controller PC-100,2008-10-02,Scrapped,
+SN-801229,FB-1071,FB-1071,U-1229,Pump controller PC-100,2008-10-02,Shipped,Kirloskar Agro Pumps
+SN-801230,FB-1071,FB-1071,U-1230,Pump controller PC-100,2008-10-02,Shipped,Ganga Pumps Ltd
+SN-801231,FB-1071,FB-1071,U-1231,Pump controller PC-100,2008-10-02,Shipped,Kirloskar Agro Pumps
+SN-801232,FB-1071,FB-1071,U-1232,Pump controller PC-100,2008-10-02,Shipped,Ganga Pumps Ltd
+SN-801233,FB-1071,FB-1071,U-1233,Pump controller PC-100,2008-10-02,Shipped,AquaFlow Systems
+SN-801234,FB-1071,FB-1071,U-1234,Pump controller PC-100,2008-10-02,Shipped,Shakti Irrigation
+SN-801235,FB-1071,FB-1071,U-1235,Pump controller PC-100,2008-10-02,Shipped,AquaFlow Systems
+SN-801236,FB-1071,FB-1071,U-1236,Pump controller PC-100,2008-10-02,Shipped,AquaFlow Systems
+SN-801237,FB-1071,FB-1071,U-1237,Pump controller PC-100,2008-10-02,Shipped,Ganga Pumps Ltd
+SN-801238,FB-1071,FB-1071,U-1238,Pump controller PC-100,2008-10-02,Shipped,Ganga Pumps Ltd
+SN-801239,FB-1071,FB-1071,U-1239,Pump controller PC-100,2008-10-02,Scrapped,
+SN-801240,FB-1071,FB-1071,U-1240,Pump controller PC-100,2008-10-02,Shipped,Shakti Irrigation
+SN-801241,FB-1071,FB-1071,U-1241,Pump controller PC-100,2008-10-02,Shipped,Ganga Pumps Ltd
+SN-801242,FB-1071,FB-1071,U-1242,Pump controller PC-100,2008-10-02,Scrapped,
+SN-801243,FB-1071,FB-1071,U-1243,Pump controller PC-100,2008-10-02,Scrapped,
+SN-801244,FB-1071,FB-1071,U-1244,Pump controller PC-100,2008-10-02,Shipped,GreenField Water
+SN-801245,FB-1071,FB-1071,U-1245,Pump controller PC-100,2008-10-02,Shipped,Kirloskar Agro Pumps
+SN-801246,FB-1071,FB-1071,U-1246,Pump controller PC-100,2008-10-02,Shipped,AquaFlow Systems
+SN-801247,FB-1071,FB-1071,U-1247,Pump controller PC-100,2008-10-02,Shipped,AquaFlow Systems
+SN-801248,FB-1071,FB-1071,U-1248,Pump controller PC-100,2008-10-02,Shipped,GreenField Water
+SN-801249,FB-1071,FB-1071,U-1249,Pump controller PC-100,2008-10-02,Shipped,AquaFlow Systems
+SN-801250,FB-1071,FB-1071,U-1250,Pump controller PC-100,2008-10-02,Shipped,Kirloskar Agro Pumps
+SN-801251,FB-1071,FB-1071,U-1251,Pump controller PC-100,2008-10-02,Shipped,Ganga Pumps Ltd
+SN-801252,FB-1071,FB-1071,U-1252,Pump controller PC-100,2008-10-02,Shipped,Ganga Pumps Ltd
+SN-801253,FB-1071,FB-1071,U-1253,Pump controller PC-100,2008-10-02,Shipped,GreenField Water
+SN-801254,FB-1071,FB-1071,U-1254,Pump controller PC-100,2008-10-02,Shipped,GreenField Water
+SN-801255,FB-1071,FB-1071,U-1255,Pump controller PC-100,2008-10-02,Scrapped,
+SN-801256,FB-1071,FB-1071,U-1256,Pump controller PC-100,2008-10-02,Shipped,Ganga Pumps Ltd
+SN-801257,FB-1071,FB-1071,U-1257,Pump controller PC-100,2008-10-02,Shipped,GreenField Water
+SN-801258,FB-1071,FB-1071,U-1258,Pump controller PC-100,2008-10-02,Shipped,GreenField Water
+SN-801259,FB-1071,FB-1071,U-1259,Pump controller PC-100,2008-10-02,Shipped,Ganga Pumps Ltd
+SN-801260,FB-1071,FB-1071,U-1260,Pump controller PC-100,2008-10-02,Shipped,Ganga Pumps Ltd
+SN-801261,FB-1072,FB-1072,U-1261,Pump controller PC-100,2008-10-03,Shipped,GreenField Water
+SN-801262,FB-1072,FB-1072,U-1262,Pump controller PC-100,2008-10-03,Shipped,Ganga Pumps Ltd
+SN-801263,FB-1072,FB-1072,U-1263,Pump controller PC-100,2008-10-03,Shipped,GreenField Water
+SN-801264,FB-1072,FB-1072,U-1264,Pump controller PC-100,2008-10-03,Shipped,Shakti Irrigation
+SN-801265,FB-1072,FB-1072,U-1265,Pump controller PC-100,2008-10-03,Shipped,Shakti Irrigation
+SN-801266,FB-1072,FB-1072,U-1266,Pump controller PC-100,2008-10-03,Shipped,Shakti Irrigation
+SN-801267,FB-1072,FB-1072,U-1267,Pump controller PC-100,2008-10-03,Shipped,AquaFlow Systems
+SN-801268,FB-1072,FB-1072,U-1268,Pump controller PC-100,2008-10-03,Shipped,Kirloskar Agro Pumps
+SN-801269,FB-1072,FB-1072,U-1269,Pump controller PC-100,2008-10-03,Shipped,Ganga Pumps Ltd
+SN-801270,FB-1072,FB-1072,U-1270,Pump controller PC-100,2008-10-03,Shipped,GreenField Water
+SN-801271,FB-1072,FB-1072,U-1271,Pump controller PC-100,2008-10-03,Shipped,AquaFlow Systems
+SN-801272,FB-1072,FB-1072,U-1272,Pump controller PC-100,2008-10-03,Shipped,AquaFlow Systems
+SN-801273,FB-1072,FB-1072,U-1273,Pump controller PC-100,2008-10-03,Shipped,Shakti Irrigation
+SN-801274,FB-1072,FB-1072,U-1274,Pump controller PC-100,2008-10-03,Shipped,GreenField Water
+SN-801275,FB-1072,FB-1072,U-1275,Pump controller PC-100,2008-10-03,Shipped,Ganga Pumps Ltd
+SN-801276,FB-1072,FB-1072,U-1276,Pump controller PC-100,2008-10-03,Shipped,Shakti Irrigation
+SN-801277,FB-1072,FB-1072,U-1277,Pump controller PC-100,2008-10-03,Shipped,Ganga Pumps Ltd
+SN-801278,FB-1072,FB-1072,U-1278,Pump controller PC-100,2008-10-03,Shipped,GreenField Water
+SN-801279,FB-1072,FB-1072,U-1279,Pump controller PC-100,2008-10-03,Shipped,AquaFlow Systems
+SN-801280,FB-1072,FB-1072,U-1280,Pump controller PC-100,2008-10-03,Shipped,AquaFlow Systems
+SN-801281,FB-1072,FB-1072,U-1281,Pump controller PC-100,2008-10-03,Shipped,Shakti Irrigation
+SN-801282,FB-1072,FB-1072,U-1282,Pump controller PC-100,2008-10-03,Shipped,Kirloskar Agro Pumps
+SN-801283,FB-1072,FB-1072,U-1283,Pump controller PC-100,2008-10-03,Shipped,GreenField Water
+SN-801284,FB-1072,FB-1072,U-1284,Pump controller PC-100,2008-10-03,Shipped,GreenField Water
+SN-801285,FB-1072,FB-1072,U-1285,Pump controller PC-100,2008-10-03,Shipped,Shakti Irrigation
+SN-801286,FB-1073,FB-1073,U-1286,Pump controller PC-200,2008-10-04,Shipped,GreenField Water
+SN-801287,FB-1073,FB-1073,U-1287,Pump controller PC-200,2008-10-04,Shipped,Shakti Irrigation
+SN-801288,FB-1073,FB-1073,U-1288,Pump controller PC-200,2008-10-04,Shipped,GreenField Water
+SN-801289,FB-1073,FB-1073,U-1289,Pump controller PC-200,2008-10-04,Shipped,Kirloskar Agro Pumps
+SN-801290,FB-1073,FB-1073,U-1290,Pump controller PC-200,2008-10-04,Shipped,Kirloskar Agro Pumps
+SN-801291,FB-1073,FB-1073,U-1291,Pump controller PC-200,2008-10-04,Shipped,Kirloskar Agro Pumps
+SN-801292,FB-1073,FB-1073,U-1292,Pump controller PC-200,2008-10-04,Shipped,Shakti Irrigation
+SN-801293,FB-1073,FB-1073,U-1293,Pump controller PC-200,2008-10-04,Shipped,Kirloskar Agro Pumps
+SN-801294,FB-1073,FB-1073,U-1294,Pump controller PC-200,2008-10-04,Shipped,GreenField Water
+SN-801295,FB-1073,FB-1073,U-1295,Pump controller PC-200,2008-10-04,Shipped,Kirloskar Agro Pumps
+SN-801296,FB-1073,FB-1073,U-1296,Pump controller PC-200,2008-10-04,Shipped,Kirloskar Agro Pumps
+SN-801297,FB-1073,FB-1073,U-1297,Pump controller PC-200,2008-10-04,Shipped,Shakti Irrigation
+SN-801298,FB-1073,FB-1073,U-1298,Pump controller PC-200,2008-10-04,Shipped,Shakti Irrigation
+SN-801299,FB-1073,FB-1073,U-1299,Pump controller PC-200,2008-10-04,Shipped,Kirloskar Agro Pumps
+SN-801300,FB-1073,FB-1073,U-1300,Pump controller PC-200,2008-10-04,Shipped,Shakti Irrigation
+SN-801301,FB-1073,FB-1073,U-1301,Pump controller PC-200,2008-10-04,Shipped,Shakti Irrigation
+SN-801302,FB-1073,FB-1073,U-1302,Pump controller PC-200,2008-10-04,Shipped,AquaFlow Systems
+SN-801303,FB-1073,FB-1073,U-1303,Pump controller PC-200,2008-10-04,Scrapped,
+SN-801304,FB-1074,FB-1074,U-1304,Pump controller PC-100,2008-10-05,Scrapped,
+SN-801305,FB-1074,FB-1074,U-1305,Pump controller PC-100,2008-10-05,Shipped,Shakti Irrigation
+SN-801306,FB-1074,FB-1074,U-1306,Pump controller PC-100,2008-10-05,Shipped,Shakti Irrigation
+SN-801307,FB-1074,FB-1074,U-1307,Pump controller PC-100,2008-10-05,Shipped,Kirloskar Agro Pumps
+SN-801308,FB-1074,FB-1074,U-1308,Pump controller PC-100,2008-10-05,Shipped,Kirloskar Agro Pumps
+SN-801309,FB-1074,FB-1074,U-1309,Pump controller PC-100,2008-10-05,Shipped,AquaFlow Systems
+SN-801310,FB-1074,FB-1074,U-1310,Pump controller PC-100,2008-10-05,Shipped,AquaFlow Systems
+SN-801311,FB-1074,FB-1074,U-1311,Pump controller PC-100,2008-10-05,Shipped,Ganga Pumps Ltd
+SN-801312,FB-1074,FB-1074,U-1312,Pump controller PC-100,2008-10-05,Shipped,AquaFlow Systems
+SN-801313,FB-1074,FB-1074,U-1313,Pump controller PC-100,2008-10-05,Shipped,GreenField Water
+SN-801314,FB-1074,FB-1074,U-1314,Pump controller PC-100,2008-10-05,Shipped,AquaFlow Systems
+SN-801315,FB-1074,FB-1074,U-1315,Pump controller PC-100,2008-10-05,Shipped,GreenField Water
+SN-801316,FB-1074,FB-1074,U-1316,Pump controller PC-100,2008-10-05,Shipped,Ganga Pumps Ltd
+SN-801317,FB-1074,FB-1074,U-1317,Pump controller PC-100,2008-10-05,Shipped,Ganga Pumps Ltd
+SN-801318,FB-1074,FB-1074,U-1318,Pump controller PC-100,2008-10-05,Shipped,Kirloskar Agro Pumps
+SN-801319,FB-1074,FB-1074,U-1319,Pump controller PC-100,2008-10-05,Shipped,Shakti Irrigation
+SN-801320,FB-1074,FB-1074,U-1320,Pump controller PC-100,2008-10-05,Shipped,Kirloskar Agro Pumps
+SN-801321,FB-1074,FB-1074,U-1321,Pump controller PC-100,2008-10-05,Shipped,AquaFlow Systems
+SN-801322,FB-1074,FB-1074,U-1322,Pump controller PC-100,2008-10-05,Shipped,Kirloskar Agro Pumps
+SN-801323,FB-1074,FB-1074,U-1323,Pump controller PC-100,2008-10-05,Shipped,GreenField Water
+SN-801324,FB-1074,FB-1074,U-1324,Pump controller PC-100,2008-10-05,Shipped,AquaFlow Systems
+SN-801325,FB-1074,FB-1074,U-1325,Pump controller PC-100,2008-10-05,Scrapped,
+SN-801326,FB-1074,FB-1074,U-1326,Pump controller PC-100,2008-10-05,Scrapped,
+SN-801327,FB-1074,FB-1074,U-1327,Pump controller PC-100,2008-10-05,Shipped,AquaFlow Systems
+SN-801328,FB-1074,FB-1074,U-1328,Pump controller PC-100,2008-10-05,Scrapped,
+SN-801329,FB-1074,FB-1074,U-1329,Pump controller PC-100,2008-10-05,Scrapped,
+SN-801330,FB-1074,FB-1074,U-1330,Pump controller PC-100,2008-10-05,Scrapped,
+SN-801331,FB-1074,FB-1074,U-1331,Pump controller PC-100,2008-10-05,Shipped,Ganga Pumps Ltd
+SN-801332,FB-1074,FB-1074,U-1332,Pump controller PC-100,2008-10-05,Shipped,Kirloskar Agro Pumps
+SN-801333,FB-1074,FB-1074,U-1333,Pump controller PC-100,2008-10-05,Shipped,Kirloskar Agro Pumps
+SN-801334,FB-1074,FB-1074,U-1334,Pump controller PC-100,2008-10-05,Shipped,Shakti Irrigation
+SN-801335,FB-1074,FB-1074,U-1335,Pump controller PC-100,2008-10-05,Shipped,Shakti Irrigation
+SN-801336,FB-1075,FB-1075,U-1336,Pump controller PC-100,2008-10-06,Shipped,GreenField Water
+SN-801337,FB-1075,FB-1075,U-1337,Pump controller PC-100,2008-10-06,Shipped,Shakti Irrigation
+SN-801338,FB-1075,FB-1075,U-1338,Pump controller PC-100,2008-10-06,Shipped,AquaFlow Systems
+SN-801339,FB-1075,FB-1075,U-1339,Pump controller PC-100,2008-10-06,Shipped,AquaFlow Systems
+SN-801340,FB-1075,FB-1075,U-1340,Pump controller PC-100,2008-10-06,Shipped,AquaFlow Systems
+SN-801341,FB-1075,FB-1075,U-1341,Pump controller PC-100,2008-10-06,Shipped,GreenField Water
+SN-801342,FB-1075,FB-1075,U-1342,Pump controller PC-100,2008-10-06,Shipped,Shakti Irrigation
+SN-801343,FB-1075,FB-1075,U-1343,Pump controller PC-100,2008-10-06,Scrapped,
+SN-801344,FB-1075,FB-1075,U-1344,Pump controller PC-100,2008-10-06,Scrapped,
+SN-801345,FB-1075,FB-1075,U-1345,Pump controller PC-100,2008-10-06,Shipped,Ganga Pumps Ltd
+SN-801346,FB-1075,FB-1075,U-1346,Pump controller PC-100,2008-10-06,Shipped,GreenField Water
+SN-801347,FB-1075,FB-1075,U-1347,Pump controller PC-100,2008-10-06,Shipped,Ganga Pumps Ltd
+SN-801348,FB-1075,FB-1075,U-1348,Pump controller PC-100,2008-10-06,Shipped,Shakti Irrigation
+SN-801349,FB-1075,FB-1075,U-1349,Pump controller PC-100,2008-10-06,Shipped,Shakti Irrigation
+SN-801350,FB-1075,FB-1075,U-1350,Pump controller PC-100,2008-10-06,Shipped,GreenField Water
+SN-801351,FB-1075,FB-1075,U-1351,Pump controller PC-100,2008-10-06,Shipped,AquaFlow Systems
+SN-801352,FB-1075,FB-1075,U-1352,Pump controller PC-100,2008-10-06,Shipped,Kirloskar Agro Pumps
+SN-801353,FB-1075,FB-1075,U-1353,Pump controller PC-100,2008-10-06,Shipped,GreenField Water
+SN-801354,FB-1075,FB-1075,U-1354,Pump controller PC-100,2008-10-06,Shipped,GreenField Water
+SN-801355,FB-1075,FB-1075,U-1355,Pump controller PC-100,2008-10-06,Shipped,Ganga Pumps Ltd
+SN-801356,FB-1075,FB-1075,U-1356,Pump controller PC-100,2008-10-06,Shipped,Kirloskar Agro Pumps
+SN-801357,FB-1075,FB-1075,U-1357,Pump controller PC-100,2008-10-06,Shipped,Shakti Irrigation
+SN-801358,FB-1075,FB-1075,U-1358,Pump controller PC-100,2008-10-06,Shipped,Shakti Irrigation
+SN-801359,FB-1075,FB-1075,U-1359,Pump controller PC-100,2008-10-06,Shipped,AquaFlow Systems
+SN-801360,FB-1075,FB-1075,U-1360,Pump controller PC-100,2008-10-06,Shipped,Kirloskar Agro Pumps
+SN-801361,FB-1075,FB-1075,U-1361,Pump controller PC-100,2008-10-06,Shipped,GreenField Water
+SN-801362,FB-1075,FB-1075,U-1362,Pump controller PC-100,2008-10-06,Shipped,Shakti Irrigation
+SN-801363,FB-1075,FB-1075,U-1363,Pump controller PC-100,2008-10-06,Shipped,AquaFlow Systems
+SN-801364,FB-1075,FB-1075,U-1364,Pump controller PC-100,2008-10-06,Scrapped,
+SN-801365,FB-1075,FB-1075,U-1365,Pump controller PC-100,2008-10-06,Scrapped,
+SN-801366,FB-1075,FB-1075,U-1366,Pump controller PC-100,2008-10-06,Scrapped,
+SN-801367,FB-1075,FB-1075,U-1367,Pump controller PC-100,2008-10-06,Shipped,AquaFlow Systems
+SN-801368,FB-1075,FB-1075,U-1368,Pump controller PC-100,2008-10-06,Shipped,GreenField Water
+SN-801369,FB-1075,FB-1075,U-1369,Pump controller PC-100,2008-10-06,Shipped,GreenField Water
+SN-801370,FB-1075,FB-1075,U-1370,Pump controller PC-100,2008-10-06,Shipped,Ganga Pumps Ltd
+SN-801371,FB-1075,FB-1075,U-1371,Pump controller PC-100,2008-10-06,Shipped,Shakti Irrigation
+SN-801372,FB-1075,FB-1075,U-1372,Pump controller PC-100,2008-10-06,Shipped,Shakti Irrigation
+SN-801373,FB-1075,FB-1075,U-1373,Pump controller PC-100,2008-10-06,Shipped,GreenField Water
+SN-801374,FB-1075,FB-1075,U-1374,Pump controller PC-100,2008-10-06,Shipped,Shakti Irrigation
+SN-801375,FB-1075,FB-1075,U-1375,Pump controller PC-100,2008-10-06,Shipped,AquaFlow Systems
+SN-801376,FB-1075,FB-1075,U-1376,Pump controller PC-100,2008-10-06,Shipped,Ganga Pumps Ltd
+SN-801377,FB-1075,FB-1075,U-1377,Pump controller PC-100,2008-10-06,Shipped,Kirloskar Agro Pumps
+SN-801378,FB-1075,FB-1075,U-1378,Pump controller PC-100,2008-10-06,Shipped,AquaFlow Systems
+SN-801379,FB-1075,FB-1075,U-1379,Pump controller PC-100,2008-10-06,Shipped,Shakti Irrigation
+SN-801380,FB-1075,FB-1075,U-1380,Pump controller PC-100,2008-10-06,Shipped,Kirloskar Agro Pumps
+SN-801381,FB-1075,FB-1075,U-1381,Pump controller PC-100,2008-10-06,Shipped,Kirloskar Agro Pumps
+SN-801382,FB-1075,FB-1075,U-1382,Pump controller PC-100,2008-10-06,Shipped,GreenField Water
+SN-801383,FB-1075,FB-1075,U-1383,Pump controller PC-100,2008-10-06,Shipped,GreenField Water
+SN-801384,FB-1076,FB-1076,U-1384,Pump controller PC-200,2008-10-07,Shipped,AquaFlow Systems
+SN-801385,FB-1076,FB-1076,U-1385,Pump controller PC-200,2008-10-07,Shipped,Shakti Irrigation
+SN-801386,FB-1076,FB-1076,U-1386,Pump controller PC-200,2008-10-07,Shipped,GreenField Water
+SN-801387,FB-1076,FB-1076,U-1387,Pump controller PC-200,2008-10-07,Shipped,Kirloskar Agro Pumps
+SN-801388,FB-1076,FB-1076,U-1388,Pump controller PC-200,2008-10-07,Shipped,Shakti Irrigation
+SN-801389,FB-1076,FB-1076,U-1389,Pump controller PC-200,2008-10-07,Shipped,AquaFlow Systems
+SN-801390,FB-1076,FB-1076,U-1390,Pump controller PC-200,2008-10-07,Shipped,GreenField Water
+SN-801391,FB-1076,FB-1076,U-1391,Pump controller PC-200,2008-10-07,Shipped,Ganga Pumps Ltd
+SN-801392,FB-1076,FB-1076,U-1392,Pump controller PC-200,2008-10-07,Shipped,AquaFlow Systems
+SN-801393,FB-1076,FB-1076,U-1393,Pump controller PC-200,2008-10-07,Shipped,AquaFlow Systems
+SN-801394,FB-1076,FB-1076,U-1394,Pump controller PC-200,2008-10-07,Shipped,GreenField Water
+SN-801395,FB-1076,FB-1076,U-1395,Pump controller PC-200,2008-10-07,Shipped,AquaFlow Systems
+SN-801396,FB-1076,FB-1076,U-1396,Pump controller PC-200,2008-10-07,Shipped,GreenField Water
+SN-801397,FB-1076,FB-1076,U-1397,Pump controller PC-200,2008-10-07,Shipped,Ganga Pumps Ltd
+SN-801398,FB-1076,FB-1076,U-1398,Pump controller PC-200,2008-10-07,Shipped,Kirloskar Agro Pumps
+SN-801399,FB-1076,FB-1076,U-1399,Pump controller PC-200,2008-10-07,Shipped,Ganga Pumps Ltd
+SN-801400,FB-1076,FB-1076,U-1400,Pump controller PC-200,2008-10-07,Shipped,GreenField Water
+SN-801401,FB-1076,FB-1076,U-1401,Pump controller PC-200,2008-10-07,Scrapped,
+SN-801402,FB-1076,FB-1076,U-1402,Pump controller PC-200,2008-10-07,Shipped,Kirloskar Agro Pumps
+SN-801403,FB-1076,FB-1076,U-1403,Pump controller PC-200,2008-10-07,Shipped,Shakti Irrigation
+SN-801404,FB-1076,FB-1076,U-1404,Pump controller PC-200,2008-10-07,Shipped,AquaFlow Systems
+SN-801405,FB-1076,FB-1076,U-1405,Pump controller PC-200,2008-10-07,Shipped,Kirloskar Agro Pumps
+SN-801406,FB-1076,FB-1076,U-1406,Pump controller PC-200,2008-10-07,Shipped,Kirloskar Agro Pumps
+SN-801407,FB-1076,FB-1076,U-1407,Pump controller PC-200,2008-10-07,Shipped,Ganga Pumps Ltd
+SN-801408,FB-1076,FB-1076,U-1408,Pump controller PC-200,2008-10-07,Shipped,AquaFlow Systems
+SN-801409,FB-1076,FB-1076,U-1409,Pump controller PC-200,2008-10-07,Shipped,Ganga Pumps Ltd
+SN-801410,FB-1076,FB-1076,U-1410,Pump controller PC-200,2008-10-07,Shipped,Shakti Irrigation
+SN-801411,FB-1076,FB-1076,U-1411,Pump controller PC-200,2008-10-07,Shipped,Kirloskar Agro Pumps
+SN-801412,FB-1077,FB-1077,U-1412,Pump controller PC-100,2008-10-08,Shipped,Shakti Irrigation
+SN-801413,FB-1077,FB-1077,U-1413,Pump controller PC-100,2008-10-08,Shipped,AquaFlow Systems
+SN-801414,FB-1077,FB-1077,U-1414,Pump controller PC-100,2008-10-08,Shipped,Ganga Pumps Ltd
+SN-801415,FB-1077,FB-1077,U-1415,Pump controller PC-100,2008-10-08,Shipped,Ganga Pumps Ltd
+SN-801416,FB-1077,FB-1077,U-1416,Pump controller PC-100,2008-10-08,Shipped,AquaFlow Systems
+SN-801417,FB-1077,FB-1077,U-1417,Pump controller PC-100,2008-10-08,Shipped,Ganga Pumps Ltd
+SN-801418,FB-1077,FB-1077,U-1418,Pump controller PC-100,2008-10-08,Shipped,Kirloskar Agro Pumps
+SN-801419,FB-1077,FB-1077,U-1419,Pump controller PC-100,2008-10-08,Shipped,AquaFlow Systems
+SN-801420,FB-1077,FB-1077,U-1420,Pump controller PC-100,2008-10-08,Shipped,GreenField Water
+SN-801421,FB-1077,FB-1077,U-1421,Pump controller PC-100,2008-10-08,Shipped,AquaFlow Systems
+SN-801422,FB-1077,FB-1077,U-1422,Pump controller PC-100,2008-10-08,Shipped,Ganga Pumps Ltd
+SN-801423,FB-1077,FB-1077,U-1423,Pump controller PC-100,2008-10-08,Shipped,AquaFlow Systems
+SN-801424,FB-1077,FB-1077,U-1424,Pump controller PC-100,2008-10-08,Shipped,GreenField Water
+SN-801425,FB-1077,FB-1077,U-1425,Pump controller PC-100,2008-10-08,Shipped,AquaFlow Systems
+SN-801426,FB-1077,FB-1077,U-1426,Pump controller PC-100,2008-10-08,Shipped,AquaFlow Systems
+SN-801427,FB-1077,FB-1077,U-1427,Pump controller PC-100,2008-10-08,Shipped,Shakti Irrigation
+SN-801428,FB-1077,FB-1077,U-1428,Pump controller PC-100,2008-10-08,Shipped,GreenField Water
+SN-801429,FB-1077,FB-1077,U-1429,Pump controller PC-100,2008-10-08,Shipped,Kirloskar Agro Pumps
+SN-801430,FB-1077,FB-1077,U-1430,Pump controller PC-100,2008-10-08,Shipped,GreenField Water
+SN-801431,FB-1077,FB-1077,U-1431,Pump controller PC-100,2008-10-08,Shipped,Kirloskar Agro Pumps
+SN-801432,FB-1077,FB-1077,U-1432,Pump controller PC-100,2008-10-08,Shipped,Shakti Irrigation
+SN-801433,FB-1077,FB-1077,U-1433,Pump controller PC-100,2008-10-08,Shipped,Kirloskar Agro Pumps
+SN-801434,FB-1077,FB-1077,U-1434,Pump controller PC-100,2008-10-08,Shipped,AquaFlow Systems
+SN-801435,FB-1077,FB-1077,U-1435,Pump controller PC-100,2008-10-08,Shipped,Shakti Irrigation
+SN-801436,FB-1077,FB-1077,U-1436,Pump controller PC-100,2008-10-08,Shipped,Shakti Irrigation
+SN-801437,FB-1077,FB-1077,U-1437,Pump controller PC-100,2008-10-08,Shipped,Kirloskar Agro Pumps
+SN-801438,FB-1078,FB-1078,U-1438,Pump controller PC-100,2008-10-09,Shipped,Shakti Irrigation
+SN-801439,FB-1078,FB-1078,U-1439,Pump controller PC-100,2008-10-09,Scrapped,
+SN-801440,FB-1078,FB-1078,U-1440,Pump controller PC-100,2008-10-09,Shipped,Shakti Irrigation
+SN-801441,FB-1078,FB-1078,U-1441,Pump controller PC-100,2008-10-09,Shipped,AquaFlow Systems
+SN-801442,FB-1078,FB-1078,U-1442,Pump controller PC-100,2008-10-09,Shipped,Shakti Irrigation
+SN-801443,FB-1078,FB-1078,U-1443,Pump controller PC-100,2008-10-09,Shipped,GreenField Water
+SN-801444,FB-1078,FB-1078,U-1444,Pump controller PC-100,2008-10-09,Scrapped,
+SN-801445,FB-1078,FB-1078,U-1445,Pump controller PC-100,2008-10-09,Shipped,Kirloskar Agro Pumps
+SN-801446,FB-1079,FB-1079,U-1446,Pump controller PC-200,2008-10-10,Shipped,AquaFlow Systems
+SN-801447,FB-1079,FB-1079,U-1447,Pump controller PC-200,2008-10-10,Shipped,Kirloskar Agro Pumps
+SN-801448,FB-1079,FB-1079,U-1448,Pump controller PC-200,2008-10-10,Shipped,GreenField Water
+SN-801449,FB-1079,FB-1079,U-1449,Pump controller PC-200,2008-10-10,Shipped,Kirloskar Agro Pumps
+SN-801450,FB-1079,FB-1079,U-1450,Pump controller PC-200,2008-10-10,Shipped,AquaFlow Systems
+SN-801451,FB-1079,FB-1079,U-1451,Pump controller PC-200,2008-10-10,Shipped,Shakti Irrigation
+SN-801452,FB-1079,FB-1079,U-1452,Pump controller PC-200,2008-10-10,Shipped,AquaFlow Systems
+SN-801453,FB-1079,FB-1079,U-1453,Pump controller PC-200,2008-10-10,Shipped,Kirloskar Agro Pumps
+SN-801454,FB-1079,FB-1079,U-1454,Pump controller PC-200,2008-10-10,Shipped,GreenField Water
+SN-801455,FB-1079,FB-1079,U-1455,Pump controller PC-200,2008-10-10,Shipped,Ganga Pumps Ltd
+SN-801456,FB-1080,FB-1080,U-1456,Pump controller PC-100,2008-10-11,Shipped,Kirloskar Agro Pumps
+SN-801457,FB-1080,FB-1080,U-1457,Pump controller PC-100,2008-10-11,Shipped,Kirloskar Agro Pumps
+SN-801458,FB-1080,FB-1080,U-1458,Pump controller PC-100,2008-10-11,Shipped,Shakti Irrigation
+SN-801459,FB-1080,FB-1080,U-1459,Pump controller PC-100,2008-10-11,Shipped,Kirloskar Agro Pumps
+SN-801460,FB-1080,FB-1080,U-1460,Pump controller PC-100,2008-10-11,Shipped,Kirloskar Agro Pumps
+SN-801461,FB-1080,FB-1080,U-1461,Pump controller PC-100,2008-10-11,Shipped,Kirloskar Agro Pumps
+SN-801462,FB-1080,FB-1080,U-1462,Pump controller PC-100,2008-10-11,Shipped,Kirloskar Agro Pumps
+SN-801463,FB-1080,FB-1080,U-1463,Pump controller PC-100,2008-10-11,Shipped,Shakti Irrigation
+SN-801464,FB-1080,FB-1080,U-1464,Pump controller PC-100,2008-10-11,Shipped,Shakti Irrigation
+SN-801465,FB-1080,FB-1080,U-1465,Pump controller PC-100,2008-10-11,Shipped,Ganga Pumps Ltd
+SN-801466,FB-1080,FB-1080,U-1466,Pump controller PC-100,2008-10-11,Shipped,AquaFlow Systems
+SN-801467,FB-1081,FB-1081,U-1467,Pump controller PC-100,2008-10-12,Shipped,Ganga Pumps Ltd
+SN-801468,FB-1081,FB-1081,U-1468,Pump controller PC-100,2008-10-12,Shipped,Kirloskar Agro Pumps
+SN-801469,FB-1081,FB-1081,U-1469,Pump controller PC-100,2008-10-12,Shipped,AquaFlow Systems
+SN-801470,FB-1081,FB-1081,U-1470,Pump controller PC-100,2008-10-12,Shipped,Ganga Pumps Ltd
+SN-801471,FB-1081,FB-1081,U-1471,Pump controller PC-100,2008-10-12,Shipped,AquaFlow Systems
+SN-801472,FB-1081,FB-1081,U-1472,Pump controller PC-100,2008-10-12,Shipped,Kirloskar Agro Pumps
+SN-801473,FB-1081,FB-1081,U-1473,Pump controller PC-100,2008-10-12,Shipped,Shakti Irrigation
+SN-801474,FB-1082,FB-1082,U-1474,Pump controller PC-200,2008-10-13,Shipped,GreenField Water
+SN-801475,FB-1082,FB-1082,U-1475,Pump controller PC-200,2008-10-13,Shipped,Shakti Irrigation
+SN-801476,FB-1082,FB-1082,U-1476,Pump controller PC-200,2008-10-13,Shipped,Shakti Irrigation
+SN-801477,FB-1082,FB-1082,U-1477,Pump controller PC-200,2008-10-13,Shipped,Ganga Pumps Ltd
+SN-801478,FB-1082,FB-1082,U-1478,Pump controller PC-200,2008-10-13,Shipped,GreenField Water
+SN-801479,FB-1082,FB-1082,U-1479,Pump controller PC-200,2008-10-13,Shipped,Kirloskar Agro Pumps
+SN-801480,FB-1082,FB-1082,U-1480,Pump controller PC-200,2008-10-13,Shipped,Ganga Pumps Ltd
+SN-801481,FB-1082,FB-1082,U-1481,Pump controller PC-200,2008-10-13,Shipped,AquaFlow Systems
+SN-801482,FB-1082,FB-1082,U-1482,Pump controller PC-200,2008-10-13,Shipped,Shakti Irrigation
+SN-801483,FB-1082,FB-1082,U-1483,Pump controller PC-200,2008-10-13,Shipped,Shakti Irrigation
+SN-801484,FB-1082,FB-1082,U-1484,Pump controller PC-200,2008-10-13,Shipped,Shakti Irrigation
+SN-801485,FB-1082,FB-1082,U-1485,Pump controller PC-200,2008-10-13,Shipped,GreenField Water
+SN-801486,FB-1082,FB-1082,U-1486,Pump controller PC-200,2008-10-13,Shipped,AquaFlow Systems
+SN-801487,FB-1082,FB-1082,U-1487,Pump controller PC-200,2008-10-13,Shipped,Kirloskar Agro Pumps
+SN-801488,FB-1082,FB-1082,U-1488,Pump controller PC-200,2008-10-13,Shipped,AquaFlow Systems
+SN-801489,FB-1082,FB-1082,U-1489,Pump controller PC-200,2008-10-13,Shipped,Ganga Pumps Ltd
+SN-801490,FB-1082,FB-1082,U-1490,Pump controller PC-200,2008-10-13,Shipped,Ganga Pumps Ltd
+SN-801491,FB-1082,FB-1082,U-1491,Pump controller PC-200,2008-10-13,Shipped,Shakti Irrigation
+SN-801492,FB-1082,FB-1082,U-1492,Pump controller PC-200,2008-10-13,Shipped,Ganga Pumps Ltd
+SN-801493,FB-1082,FB-1082,U-1493,Pump controller PC-200,2008-10-13,Shipped,Shakti Irrigation
+SN-801494,FB-1082,FB-1082,U-1494,Pump controller PC-200,2008-10-13,Shipped,Shakti Irrigation
+SN-801495,FB-1082,FB-1082,U-1495,Pump controller PC-200,2008-10-13,Shipped,Ganga Pumps Ltd
+SN-801496,FB-1083,FB-1083,U-1496,Pump controller PC-100,2008-10-14,Shipped,Shakti Irrigation
+SN-801497,FB-1083,FB-1083,U-1497,Pump controller PC-100,2008-10-14,Shipped,GreenField Water
+SN-801498,FB-1083,FB-1083,U-1498,Pump controller PC-100,2008-10-14,Shipped,Kirloskar Agro Pumps
+SN-801499,FB-1083,FB-1083,U-1499,Pump controller PC-100,2008-10-14,Shipped,Ganga Pumps Ltd
+SN-801500,FB-1083,FB-1083,U-1500,Pump controller PC-100,2008-10-14,Shipped,Ganga Pumps Ltd
+SN-801501,FB-1083,FB-1083,U-1501,Pump controller PC-100,2008-10-14,Shipped,Ganga Pumps Ltd
+SN-801502,FB-1083,FB-1083,U-1502,Pump controller PC-100,2008-10-14,Shipped,GreenField Water
+SN-801503,FB-1083,FB-1083,U-1503,Pump controller PC-100,2008-10-14,Shipped,Kirloskar Agro Pumps
+SN-801504,FB-1083,FB-1083,U-1504,Pump controller PC-100,2008-10-14,Shipped,Kirloskar Agro Pumps
+SN-801505,FB-1083,FB-1083,U-1505,Pump controller PC-100,2008-10-14,Shipped,AquaFlow Systems
+SN-801506,FB-1083,FB-1083,U-1506,Pump controller PC-100,2008-10-14,Shipped,Ganga Pumps Ltd
+SN-801507,FB-1083,FB-1083,U-1507,Pump controller PC-100,2008-10-14,Shipped,Ganga Pumps Ltd
+SN-801508,FB-1083,FB-1083,U-1508,Pump controller PC-100,2008-10-14,Shipped,AquaFlow Systems
+SN-801509,FB-1083,FB-1083,U-1509,Pump controller PC-100,2008-10-14,Shipped,Kirloskar Agro Pumps
+SN-801510,FB-1083,FB-1083,U-1510,Pump controller PC-100,2008-10-14,Shipped,AquaFlow Systems
+SN-801511,FB-1083,FB-1083,U-1511,Pump controller PC-100,2008-10-14,Shipped,Ganga Pumps Ltd
+SN-801512,FB-1084,FB-1084,U-1512,Pump controller PC-100,2008-10-15,Shipped,AquaFlow Systems
+SN-801513,FB-1084,FB-1084,U-1513,Pump controller PC-100,2008-10-15,Shipped,Kirloskar Agro Pumps
+SN-801514,FB-1084,FB-1084,U-1514,Pump controller PC-100,2008-10-15,Shipped,Shakti Irrigation
+SN-801515,FB-1084,FB-1084,U-1515,Pump controller PC-100,2008-10-15,Shipped,Kirloskar Agro Pumps
+SN-801516,FB-1084,FB-1084,U-1516,Pump controller PC-100,2008-10-15,Shipped,Kirloskar Agro Pumps
+SN-801517,FB-1084,FB-1084,U-1517,Pump controller PC-100,2008-10-15,Shipped,AquaFlow Systems
+SN-801518,FB-1084,FB-1084,U-1518,Pump controller PC-100,2008-10-15,Shipped,AquaFlow Systems
+SN-801519,FB-1084,FB-1084,U-1519,Pump controller PC-100,2008-10-15,Shipped,AquaFlow Systems
+SN-801520,FB-1084,FB-1084,U-1520,Pump controller PC-100,2008-10-15,Scrapped,
+SN-801521,FB-1084,FB-1084,U-1521,Pump controller PC-100,2008-10-15,Shipped,Shakti Irrigation
+SN-801522,FB-1084,FB-1084,U-1522,Pump controller PC-100,2008-10-15,Shipped,Shakti Irrigation
+SN-801523,FB-1084,FB-1084,U-1523,Pump controller PC-100,2008-10-15,Shipped,GreenField Water
+SN-801524,FB-1084,FB-1084,U-1524,Pump controller PC-100,2008-10-15,Shipped,GreenField Water
+SN-801525,FB-1084,FB-1084,U-1525,Pump controller PC-100,2008-10-15,Shipped,Kirloskar Agro Pumps
+SN-801526,FB-1084,FB-1084,U-1526,Pump controller PC-100,2008-10-15,Shipped,Shakti Irrigation
+SN-801527,FB-1084,FB-1084,U-1527,Pump controller PC-100,2008-10-15,Shipped,Kirloskar Agro Pumps
+SN-801528,FB-1084,FB-1084,U-1528,Pump controller PC-100,2008-10-15,Shipped,Kirloskar Agro Pumps
+SN-801529,FB-1084,FB-1084,U-1529,Pump controller PC-100,2008-10-15,Shipped,GreenField Water
+SN-801530,FB-1084,FB-1084,U-1530,Pump controller PC-100,2008-10-15,Shipped,Shakti Irrigation
+SN-801531,FB-1084,FB-1084,U-1531,Pump controller PC-100,2008-10-15,Shipped,Kirloskar Agro Pumps
+SN-801532,FB-1084,FB-1084,U-1532,Pump controller PC-100,2008-10-15,Shipped,Shakti Irrigation
+SN-801533,FB-1084,FB-1084,U-1533,Pump controller PC-100,2008-10-15,Shipped,GreenField Water
+SN-801534,FB-1084,FB-1084,U-1534,Pump controller PC-100,2008-10-15,Shipped,Shakti Irrigation
+SN-801535,FB-1084,FB-1084,U-1535,Pump controller PC-100,2008-10-15,Shipped,Shakti Irrigation
+SN-801536,FB-1084,FB-1084,U-1536,Pump controller PC-100,2008-10-15,Shipped,Ganga Pumps Ltd
+SN-801537,FB-1084,FB-1084,U-1537,Pump controller PC-100,2008-10-15,Shipped,AquaFlow Systems
+SN-801538,FB-1084,FB-1084,U-1538,Pump controller PC-100,2008-10-15,Shipped,Shakti Irrigation
+SN-801539,FB-1084,FB-1084,U-1539,Pump controller PC-100,2008-10-15,Shipped,Shakti Irrigation
+SN-801540,FB-1084,FB-1084,U-1540,Pump controller PC-100,2008-10-15,Shipped,Shakti Irrigation
+SN-801541,FB-1084,FB-1084,U-1541,Pump controller PC-100,2008-10-15,Shipped,GreenField Water
+SN-801542,FB-1084,FB-1084,U-1542,Pump controller PC-100,2008-10-15,Shipped,Ganga Pumps Ltd
+SN-801543,FB-1084,FB-1084,U-1543,Pump controller PC-100,2008-10-15,Shipped,Shakti Irrigation
+SN-801544,FB-1084,FB-1084,U-1544,Pump controller PC-100,2008-10-15,Shipped,AquaFlow Systems
+SN-801545,FB-1084,FB-1084,U-1545,Pump controller PC-100,2008-10-15,Shipped,Kirloskar Agro Pumps
+SN-801546,FB-1085,FB-1085,U-1546,Pump controller PC-200,2008-10-16,Shipped,GreenField Water
+SN-801547,FB-1085,FB-1085,U-1547,Pump controller PC-200,2008-10-16,Shipped,Shakti Irrigation
+SN-801548,FB-1085,FB-1085,U-1548,Pump controller PC-200,2008-10-16,Shipped,Ganga Pumps Ltd
+SN-801549,FB-1085,FB-1085,U-1549,Pump controller PC-200,2008-10-16,Shipped,Kirloskar Agro Pumps
+SN-801550,FB-1085,FB-1085,U-1550,Pump controller PC-200,2008-10-16,Shipped,GreenField Water
+SN-801551,FB-1085,FB-1085,U-1551,Pump controller PC-200,2008-10-16,Shipped,Kirloskar Agro Pumps
+SN-801552,FB-1085,FB-1085,U-1552,Pump controller PC-200,2008-10-16,Shipped,Shakti Irrigation
+SN-801553,FB-1085,FB-1085,U-1553,Pump controller PC-200,2008-10-16,Shipped,Kirloskar Agro Pumps
+SN-801554,FB-1085,FB-1085,U-1554,Pump controller PC-200,2008-10-16,Shipped,AquaFlow Systems
+SN-801555,FB-1085,FB-1085,U-1555,Pump controller PC-200,2008-10-16,Shipped,Kirloskar Agro Pumps
+SN-801556,FB-1085,FB-1085,U-1556,Pump controller PC-200,2008-10-16,Shipped,AquaFlow Systems
+SN-801557,FB-1085,FB-1085,U-1557,Pump controller PC-200,2008-10-16,Shipped,Ganga Pumps Ltd
+SN-801558,FB-1085,FB-1085,U-1558,Pump controller PC-200,2008-10-16,Shipped,Shakti Irrigation
+SN-801559,FB-1085,FB-1085,U-1559,Pump controller PC-200,2008-10-16,Shipped,Shakti Irrigation
+SN-801560,FB-1085,FB-1085,U-1560,Pump controller PC-200,2008-10-16,Shipped,Kirloskar Agro Pumps
+SN-801561,FB-1085,FB-1085,U-1561,Pump controller PC-200,2008-10-16,Shipped,Shakti Irrigation
+SN-801562,FB-1085,FB-1085,U-1562,Pump controller PC-200,2008-10-16,Shipped,Ganga Pumps Ltd
+SN-801563,FB-1085,FB-1085,U-1563,Pump controller PC-200,2008-10-16,Shipped,Shakti Irrigation
+SN-801564,FB-1085,FB-1085,U-1564,Pump controller PC-200,2008-10-16,Shipped,Shakti Irrigation
+SN-801565,FB-1086,FB-1086,U-1565,Pump controller PC-100,2008-10-17,Shipped,Ganga Pumps Ltd
+SN-801566,FB-1086,FB-1086,U-1566,Pump controller PC-100,2008-10-17,Shipped,Kirloskar Agro Pumps
+SN-801567,FB-1086,FB-1086,U-1567,Pump controller PC-100,2008-10-17,Shipped,GreenField Water

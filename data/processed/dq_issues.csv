@@ -1,0 +1,1498 @@
+issue_id,source_file,row_ref,column_name,issue_type,raw_value,action_taken,severity
+1,suppliers.csv,8,supplier_id,duplicate_key,SUP-02,dropped duplicate supplier row,LOW
+2,raw_material_lots.csv,122,*,duplicate_row,GRN-26-0042,dropped exact duplicate,LOW
+3,raw_material_lots.csv,123,*,duplicate_row,GRN-26-0107,dropped exact duplicate,LOW
+4,raw_material_lots.csv,124,*,duplicate_row,GRN-26-0075,dropped exact duplicate,LOW
+5,raw_material_lots.csv,125,*,duplicate_row,GRN-26-0025,dropped exact duplicate,LOW
+6,raw_material_lots.csv,2,supplier_id,code_format,sup-01,standardised to SUP-01,LOW
+7,raw_material_lots.csv,3,supplier_id,code_format,sup-02,standardised to SUP-02,LOW
+8,raw_material_lots.csv,4,received_date,date_format,28/05/2008,converted to 2008-05-28,LOW
+9,raw_material_lots.csv,5,supplier_id,code_format,sup-04,standardised to SUP-04,LOW
+10,raw_material_lots.csv,5,received_date,date_format,31/05/2008,converted to 2008-05-31,LOW
+11,raw_material_lots.csv,5,qty_received,units_in_number,756 pcs,converted to 756,LOW
+12,raw_material_lots.csv,6,lot_no,lot_id_format,LOT_005,standardised to LOT-0005,LOW
+13,raw_material_lots.csv,8,received_date,date_format,03/06/2008,converted to 2008-06-03,LOW
+14,raw_material_lots.csv,8,qty_received,units_in_number,915 kg,converted to 915,LOW
+15,raw_material_lots.csv,9,lot_no,lot_id_format,L8,standardised to LOT-0008,LOW
+16,raw_material_lots.csv,12,received_date,date_format,06-Jun-2008,converted to 2008-06-06,LOW
+17,raw_material_lots.csv,13,received_date,date_format,06-Jun-2008,converted to 2008-06-06,LOW
+18,raw_material_lots.csv,13,qty_received,units_in_number,"1,176",converted to 1176,LOW
+19,raw_material_lots.csv,15,supplier_id,code_format,sup-02,standardised to SUP-02,LOW
+20,raw_material_lots.csv,15,received_date,date_format,09-Jun-2008,converted to 2008-06-09,LOW
+21,raw_material_lots.csv,18,lot_no,lot_id_format,lot0017,standardised to LOT-0017,LOW
+22,raw_material_lots.csv,18,supplier_id,code_format,sup-05,standardised to SUP-05,LOW
+23,raw_material_lots.csv,19,lot_no,lot_id_format,Lot 18,standardised to LOT-0018,LOW
+24,raw_material_lots.csv,19,received_date,date_format,12/06/2008,converted to 2008-06-12,LOW
+25,raw_material_lots.csv,20,lot_no,lot_id_format,lot0019,standardised to LOT-0019,LOW
+26,raw_material_lots.csv,21,supplier_id,code_format,SUP02,standardised to SUP-02,LOW
+27,raw_material_lots.csv,21,received_date,date_format,14-Jun-2008,converted to 2008-06-14,LOW
+28,raw_material_lots.csv,22,lot_no,lot_id_format,lot0021,standardised to LOT-0021,LOW
+29,raw_material_lots.csv,22,material,text_case,RUBBER SEAL KIT,standardised to Rubber seal kit,LOW
+30,raw_material_lots.csv,23,lot_no,lot_id_format,Lot 22,standardised to LOT-0022,LOW
+31,raw_material_lots.csv,24,lot_no,lot_id_format,Lot 23,standardised to LOT-0023,LOW
+32,raw_material_lots.csv,24,supplier_id,code_format,SUP05,standardised to SUP-05,LOW
+33,raw_material_lots.csv,24,received_date,date_format,20-Jun-2008,converted to 2008-06-20,LOW
+34,raw_material_lots.csv,25,lot_no,lot_id_format,lot0025,standardised to LOT-0025,LOW
+35,raw_material_lots.csv,25,received_date,date_format,20-Jun-2008,converted to 2008-06-20,LOW
+36,raw_material_lots.csv,25,qty_received,units_in_number,945 kg,converted to 945,LOW
+37,raw_material_lots.csv,26,received_date,date_format,21-Jun-2008,converted to 2008-06-21,LOW
+38,raw_material_lots.csv,27,lot_no,lot_id_format,Lot 26,standardised to LOT-0026,LOW
+39,raw_material_lots.csv,28,lot_no,lot_id_format,Lot 27,standardised to LOT-0027,LOW
+40,raw_material_lots.csv,29,supplier_id,code_format,SUP04,standardised to SUP-04,LOW
+41,raw_material_lots.csv,29,qty_received,units_in_number,723 pcs,converted to 723,LOW
+42,raw_material_lots.csv,30,lot_no,lot_id_format,LOT_029,standardised to LOT-0029,LOW
+43,raw_material_lots.csv,30,material,text_case,BALL BEARING,standardised to Ball bearing,LOW
+44,raw_material_lots.csv,31,lot_no,lot_id_format,Lot 30,standardised to LOT-0030,LOW
+45,raw_material_lots.csv,31,supplier_id,code_format,SUP06,standardised to SUP-06,LOW
+46,raw_material_lots.csv,31,received_date,date_format,25-Jun-2008,converted to 2008-06-25,LOW
+47,raw_material_lots.csv,32,received_date,date_format,27/06/2008,converted to 2008-06-27,LOW
+48,raw_material_lots.csv,33,lot_no,lot_id_format,Lot 32,standardised to LOT-0032,LOW
+49,raw_material_lots.csv,33,supplier_id,code_format,SUP02,standardised to SUP-02,LOW
+50,raw_material_lots.csv,34,supplier_id,code_format,sup-03,standardised to SUP-03,LOW
+51,raw_material_lots.csv,34,received_date,date_format,29/06/2008,converted to 2008-06-29,LOW
+52,raw_material_lots.csv,35,received_date,date_format,29/06/2008,converted to 2008-06-29,LOW
+53,raw_material_lots.csv,35,qty_received,units_in_number,635 pcs,converted to 635,LOW
+54,raw_material_lots.csv,36,received_date,date_format,01-Jul-2008,converted to 2008-07-01,LOW
+55,raw_material_lots.csv,36,material,text_case,BALL BEARING,standardised to Ball bearing,LOW
+56,raw_material_lots.csv,37,supplier_id,code_format,SUP06,standardised to SUP-06,LOW
+57,raw_material_lots.csv,37,received_date,date_format,03/07/2008,converted to 2008-07-03,LOW
+58,raw_material_lots.csv,38,lot_no,lot_id_format,L37,standardised to LOT-0037,LOW
+59,raw_material_lots.csv,38,received_date,date_format,04-Jul-2008,converted to 2008-07-04,LOW
+60,raw_material_lots.csv,39,supplier_id,code_format,SUP02,standardised to SUP-02,LOW
+61,raw_material_lots.csv,40,qty_received,units_in_number,634 pcs,converted to 634,LOW
+62,raw_material_lots.csv,41,supplier_id,code_format,sup-03,standardised to SUP-03,LOW
+63,raw_material_lots.csv,41,received_date,date_format,06-Jul-2008,converted to 2008-07-06,LOW
+64,raw_material_lots.csv,42,supplier_id,code_format,SUP05,standardised to SUP-05,LOW
+65,raw_material_lots.csv,42,qty_received,units_in_number,698 pcs,converted to 698,LOW
+66,raw_material_lots.csv,43,lot_no,lot_id_format,L42,standardised to LOT-0042,LOW
+67,raw_material_lots.csv,44,received_date,date_format,10/07/2008,converted to 2008-07-10,LOW
+68,raw_material_lots.csv,45,lot_no,lot_id_format,Lot 44,standardised to LOT-0044,LOW
+69,raw_material_lots.csv,45,supplier_id,code_format,SUP02,standardised to SUP-02,LOW
+70,raw_material_lots.csv,45,qty_received,units_in_number,733 pcs,converted to 733,LOW
+71,raw_material_lots.csv,45,material,text_case,ALUMINIUM HOUSING,standardised to Aluminium housing,LOW
+72,raw_material_lots.csv,46,lot_no,lot_id_format,L45,standardised to LOT-0045,LOW
+73,raw_material_lots.csv,48,lot_no,lot_id_format,Lot 47,standardised to LOT-0047,LOW
+74,raw_material_lots.csv,48,supplier_id,code_format,sup-05,standardised to SUP-05,LOW
+75,raw_material_lots.csv,50,lot_no,lot_id_format,LOT_049,standardised to LOT-0049,LOW
+76,raw_material_lots.csv,50,received_date,date_format,16/07/2008,converted to 2008-07-16,LOW
+77,raw_material_lots.csv,50,qty_received,units_in_number,689 kg,converted to 689,LOW
+78,raw_material_lots.csv,51,lot_no,lot_id_format,Lot 50,standardised to LOT-0050,LOW
+79,raw_material_lots.csv,51,qty_received,units_in_number,370 pcs,converted to 370,LOW
+80,raw_material_lots.csv,52,received_date,date_format,18/07/2008,converted to 2008-07-18,LOW
+81,raw_material_lots.csv,52,qty_received,units_in_number,845 pcs,converted to 845,LOW
+82,raw_material_lots.csv,53,received_date,date_format,19-Jul-2008,converted to 2008-07-19,LOW
+83,raw_material_lots.csv,53,material,text_case,CONTROL PCB,standardised to Control PCB,LOW
+84,raw_material_lots.csv,54,received_date,date_format,19-Jul-2008,converted to 2008-07-19,LOW
+85,raw_material_lots.csv,55,lot_no,lot_id_format,lot0055,standardised to LOT-0055,LOW
+86,raw_material_lots.csv,56,received_date,date_format,22/07/2008,converted to 2008-07-22,LOW
+87,raw_material_lots.csv,56,qty_received,invalid_value,-50,negative quantity set to empty,MEDIUM
+88,raw_material_lots.csv,57,qty_received,units_in_number,573 pcs,converted to 573,LOW
+89,raw_material_lots.csv,58,received_date,date_format,25/07/2008,converted to 2008-07-25,LOW
+90,raw_material_lots.csv,59,received_date,date_format,25/07/2008,converted to 2008-07-25,LOW
+91,raw_material_lots.csv,59,material,text_case,CONTROL PCB,standardised to Control PCB,LOW
+92,raw_material_lots.csv,63,material,text_case,ALUMINIUM HOUSING,standardised to Aluminium housing,LOW
+93,raw_material_lots.csv,64,lot_no,lot_id_format,L64,standardised to LOT-0064,LOW
+94,raw_material_lots.csv,64,received_date,date_format,31/07/2008,converted to 2008-07-31,LOW
+95,raw_material_lots.csv,65,qty_received,units_in_number,324 pcs,converted to 324,LOW
+96,raw_material_lots.csv,65,material,text_case,RUBBER SEAL KIT,standardised to Rubber seal kit,LOW
+97,raw_material_lots.csv,66,lot_no,lot_id_format,lot0065,standardised to LOT-0065,LOW
+98,raw_material_lots.csv,66,material,text_case,BALL BEARING,standardised to Ball bearing,LOW
+99,raw_material_lots.csv,67,supplier_id,code_format,sup-06,standardised to SUP-06,LOW
+100,raw_material_lots.csv,68,lot_no,lot_id_format,lot0067,standardised to LOT-0067,LOW
+101,raw_material_lots.csv,69,received_date,date_format,05-Aug-2008,converted to 2008-08-05,LOW
+102,raw_material_lots.csv,69,material,text_case,ALUMINIUM HOUSING,standardised to Aluminium housing,LOW
+103,raw_material_lots.csv,70,lot_no,lot_id_format,lot0069,standardised to LOT-0069,LOW
+104,raw_material_lots.csv,70,supplier_id,code_format,SUP03,standardised to SUP-03,LOW
+105,raw_material_lots.csv,70,received_date,date_format,05-Aug-2008,converted to 2008-08-05,LOW
+106,raw_material_lots.csv,72,lot_no,lot_id_format,L70,standardised to LOT-0070,LOW
+107,raw_material_lots.csv,73,qty_received,units_in_number,591 pcs,converted to 591,LOW
+108,raw_material_lots.csv,74,lot_no,lot_id_format,Lot 72,standardised to LOT-0072,LOW
+109,raw_material_lots.csv,74,received_date,date_format,09/08/2008,converted to 2008-08-09,LOW
+110,raw_material_lots.csv,76,lot_no,lot_id_format,lot0074,standardised to LOT-0074,LOW
+111,raw_material_lots.csv,76,qty_received,units_in_number,498 pcs,converted to 498,LOW
+112,raw_material_lots.csv,77,lot_no,lot_id_format,Lot 75,standardised to LOT-0075,LOW
+113,raw_material_lots.csv,77,received_date,date_format,13/08/2008,converted to 2008-08-13,LOW
+114,raw_material_lots.csv,78,lot_no,lot_id_format,lot0076,standardised to LOT-0076,LOW
+115,raw_material_lots.csv,78,received_date,date_format,13/08/2008,converted to 2008-08-13,LOW
+116,raw_material_lots.csv,79,supplier_id,code_format,sup-05,standardised to SUP-05,LOW
+117,raw_material_lots.csv,79,received_date,date_format,14/08/2008,converted to 2008-08-14,LOW
+118,raw_material_lots.csv,80,supplier_id,code_format,sup-06,standardised to SUP-06,LOW
+119,raw_material_lots.csv,80,received_date,date_format,14/08/2008,converted to 2008-08-14,LOW
+120,raw_material_lots.csv,81,received_date,date_format,15/08/2008,converted to 2008-08-15,LOW
+121,raw_material_lots.csv,83,lot_no,lot_id_format,lot0081,standardised to LOT-0081,LOW
+122,raw_material_lots.csv,84,lot_no,lot_id_format,LOT_083,standardised to LOT-0083,LOW
+123,raw_material_lots.csv,85,received_date,date_format,20-Aug-2008,converted to 2008-08-20,LOW
+124,raw_material_lots.csv,86,received_date,date_format,21/08/2008,converted to 2008-08-21,LOW
+125,raw_material_lots.csv,87,supplier_id,code_format,sup-06,standardised to SUP-06,LOW
+126,raw_material_lots.csv,87,qty_received,units_in_number,1063 kg,converted to 1063,LOW
+127,raw_material_lots.csv,88,qty_received,units_in_number,653 kg,converted to 653,LOW
+128,raw_material_lots.csv,89,received_date,date_format,24-Aug-2008,converted to 2008-08-24,LOW
+129,raw_material_lots.csv,91,received_date,date_format,26-Aug-2008,converted to 2008-08-26,LOW
+130,raw_material_lots.csv,92,lot_no,lot_id_format,Lot 89,standardised to LOT-0089,LOW
+131,raw_material_lots.csv,93,lot_no,lot_id_format,L90,standardised to LOT-0090,LOW
+132,raw_material_lots.csv,93,supplier_id,code_format,sup-06,standardised to SUP-06,LOW
+133,raw_material_lots.csv,93,received_date,date_format,27/08/2008,converted to 2008-08-27,LOW
+134,raw_material_lots.csv,93,qty_received,units_in_number,1113 kg,converted to 1113,LOW
+135,raw_material_lots.csv,94,lot_no,lot_id_format,L92,standardised to LOT-0092,LOW
+136,raw_material_lots.csv,94,received_date,date_format,29/08/2008,converted to 2008-08-29,LOW
+137,raw_material_lots.csv,95,lot_no,lot_id_format,Lot 91,standardised to LOT-0091,LOW
+138,raw_material_lots.csv,95,received_date,date_format,30-Aug-2008,converted to 2008-08-30,LOW
+139,raw_material_lots.csv,96,supplier_id,code_format,SUP03,standardised to SUP-03,LOW
+140,raw_material_lots.csv,96,received_date,date_format,30/08/2008,converted to 2008-08-30,LOW
+141,raw_material_lots.csv,97,qty_received,missing_value,,left empty,MEDIUM
+142,raw_material_lots.csv,97,material,text_case,CONTROL PCB,standardised to Control PCB,LOW
+143,raw_material_lots.csv,98,material,text_case,RESIN COMPOUND,standardised to Resin compound,LOW
+144,raw_material_lots.csv,99,supplier_id,code_format,sup-05,standardised to SUP-05,LOW
+145,raw_material_lots.csv,100,lot_no,lot_id_format,L97,standardised to LOT-0097,LOW
+146,raw_material_lots.csv,100,material,text_case,STEEL SHAFT BAR,standardised to Steel shaft bar,LOW
+147,raw_material_lots.csv,101,lot_no,lot_id_format,LOT_098,standardised to LOT-0098,LOW
+148,raw_material_lots.csv,101,supplier_id,code_format,sup-02,standardised to SUP-02,LOW
+149,raw_material_lots.csv,101,received_date,date_format,06/09/2008,converted to 2008-09-06,LOW
+150,raw_material_lots.csv,101,material,text_case,ALUMINIUM HOUSING,standardised to Aluminium housing,LOW
+151,raw_material_lots.csv,103,lot_no,lot_id_format,Lot 100,standardised to LOT-0100,LOW
+152,raw_material_lots.csv,103,supplier_id,code_format,SUP04,standardised to SUP-04,LOW
+153,raw_material_lots.csv,104,lot_no,lot_id_format,lot0101,standardised to LOT-0101,LOW
+154,raw_material_lots.csv,104,material,text_case,BALL BEARING,standardised to Ball bearing,LOW
+155,raw_material_lots.csv,105,lot_no,lot_id_format,L102,standardised to LOT-0102,LOW
+156,raw_material_lots.csv,105,received_date,date_format,10/09/2008,converted to 2008-09-10,LOW
+157,raw_material_lots.csv,106,lot_no,lot_id_format,LOT_077,standardised to LOT-0077,LOW
+158,raw_material_lots.csv,107,lot_no,lot_id_format,L104,standardised to LOT-0104,LOW
+159,raw_material_lots.csv,107,qty_received,units_in_number,379 pcs,converted to 379,LOW
+160,raw_material_lots.csv,107,material,text_case,ALUMINIUM HOUSING,standardised to Aluminium housing,LOW
+161,raw_material_lots.csv,109,lot_no,lot_id_format,lot0105,standardised to LOT-0105,LOW
+162,raw_material_lots.csv,111,received_date,date_format,15/09/2008,converted to 2008-09-15,LOW
+163,raw_material_lots.csv,112,lot_no,lot_id_format,L108,standardised to LOT-0108,LOW
+164,raw_material_lots.csv,112,supplier_id,code_format,sup-06,standardised to SUP-06,LOW
+165,raw_material_lots.csv,113,received_date,date_format,18-Sep-2008,converted to 2008-09-18,LOW
+166,raw_material_lots.csv,115,lot_no,lot_id_format,lot0111,standardised to LOT-0111,LOW
+167,raw_material_lots.csv,117,lot_no,lot_id_format,LOT_113,standardised to LOT-0113,LOW
+168,raw_material_lots.csv,117,supplier_id,code_format,SUP05,standardised to SUP-05,LOW
+169,raw_material_lots.csv,117,received_date,date_format,21/09/2008,converted to 2008-09-21,LOW
+170,raw_material_lots.csv,117,material,text_case,BALL BEARING,standardised to Ball bearing,LOW
+171,raw_material_lots.csv,119,received_date,date_format,22-Sep-2008,converted to 2008-09-22,LOW
+172,raw_material_lots.csv,120,lot_no,lot_id_format,lot0117,standardised to LOT-0117,LOW
+173,raw_material_lots.csv,120,received_date,date_format,24-Sep-2008,converted to 2008-09-24,LOW
+174,raw_material_lots.csv,121,lot_no,lot_id_format,Lot 116,standardised to LOT-0116,LOW
+175,raw_material_lots.csv,121,supplier_id,code_format,SUP02,standardised to SUP-02,LOW
+176,raw_material_lots.csv,GRN-26-0070,lot_no,reused_lot_id,LOT-0015,same lot number already used; this receipt stored as LOT-0015-R2,HIGH
+177,raw_material_lots.csv,GRN-26-0084,lot_no,reused_lot_id,LOT-0042,same lot number already used; this receipt stored as LOT-0042-R2,HIGH
+178,raw_material_lots.csv,GRN-26-0105,lot_no,reused_lot_id,LOT-0077,same lot number already used; this receipt stored as LOT-0077-R2,HIGH
+179,receiving_inspections.csv,4,result,category_label,Pass,mapped to PASS,LOW
+180,receiving_inspections.csv,8,inspection_date,date_format,04-Jun-2008,converted to 2008-06-04,LOW
+181,receiving_inspections.csv,9,inspection_date,date_format,05-Jun-2008,converted to 2008-06-05,LOW
+182,receiving_inspections.csv,9,result,category_label,Rejected,mapped to FAIL,LOW
+183,receiving_inspections.csv,10,result,category_label,REJ,mapped to FAIL,LOW
+184,receiving_inspections.csv,11,result,category_label,PASS (after sort),mapped to PASS,LOW
+185,receiving_inspections.csv,12,inspection_date,date_format,06/06/2008,converted to 2008-06-06,LOW
+186,receiving_inspections.csv,12,result,category_label,ACCEPTED,mapped to PASS,LOW
+187,receiving_inspections.csv,13,result,category_label,Pass,mapped to PASS,LOW
+188,receiving_inspections.csv,14,result,category_label,ACCEPTED,mapped to PASS,LOW
+189,receiving_inspections.csv,15,inspection_date,date_format,10-Jun-2008,converted to 2008-06-10,LOW
+190,receiving_inspections.csv,16,result,category_label,UAI,mapped to CONDITIONAL,LOW
+191,receiving_inspections.csv,17,inspection_date,date_format,11-Jun-2008,converted to 2008-06-11,LOW
+192,receiving_inspections.csv,17,lot_no,ambiguous_lot_id,LOT-0015,lot number re-used; picked latest receipt before 2008-06-11,MEDIUM
+193,receiving_inspections.csv,17,result,category_label,ACCEPTED,mapped to PASS,LOW
+194,receiving_inspections.csv,20,result,category_label,ok,mapped to PASS,LOW
+195,receiving_inspections.csv,22,result,category_label,ACCEPTED,mapped to PASS,LOW
+196,receiving_inspections.csv,23,result,category_label,ACCEPTED,mapped to PASS,LOW
+197,receiving_inspections.csv,26,inspection_date,date_format,22-Jun-2008,converted to 2008-06-22,LOW
+198,receiving_inspections.csv,27,inspection_date,date_format,21/06/2008,converted to 2008-06-21,LOW
+199,receiving_inspections.csv,28,inspection_date,date_format,23/06/2008,converted to 2008-06-23,LOW
+200,receiving_inspections.csv,28,result,category_label,Rejected,mapped to FAIL,LOW
+201,receiving_inspections.csv,30,inspection_date,date_format,24/06/2008,converted to 2008-06-24,LOW
+202,receiving_inspections.csv,30,result,category_label,ACCEPTED,mapped to PASS,LOW
+203,receiving_inspections.csv,31,inspection_date,date_format,25/06/2008,converted to 2008-06-25,LOW
+204,receiving_inspections.csv,32,inspection_date,date_format,25-Jun-2008,converted to 2008-06-25,LOW
+205,receiving_inspections.csv,34,inspection_date,date_format,29/06/2008,converted to 2008-06-29,LOW
+206,receiving_inspections.csv,36,result,category_label,ACCEPTED,mapped to PASS,LOW
+207,receiving_inspections.csv,37,inspection_date,date_format,03-Jul-2008,converted to 2008-07-03,LOW
+208,receiving_inspections.csv,42,result,category_label,ACCEPTED,mapped to PASS,LOW
+209,receiving_inspections.csv,43,inspection_date,date_format,11/07/2008,converted to 2008-07-11,LOW
+210,receiving_inspections.csv,43,result,category_label,Pass,mapped to PASS,LOW
+211,receiving_inspections.csv,44,inspection_date,date_format,12/07/2008,converted to 2008-07-12,LOW
+212,receiving_inspections.csv,44,result,category_label,ACCEPTED,mapped to PASS,LOW
+213,receiving_inspections.csv,45,inspection_date,date_format,12/07/2008,converted to 2008-07-12,LOW
+214,receiving_inspections.csv,45,result,category_label,Pass,mapped to PASS,LOW
+215,receiving_inspections.csv,48,inspection_date,date_format,14-Jul-2008,converted to 2008-07-14,LOW
+216,receiving_inspections.csv,48,result,category_label,ACCEPTED,mapped to PASS,LOW
+217,receiving_inspections.csv,49,inspection_date,date_format,15/07/2008,converted to 2008-07-15,LOW
+218,receiving_inspections.csv,50,result,category_label,ACCEPTED,mapped to PASS,LOW
+219,receiving_inspections.csv,51,result,category_label,Pass,mapped to PASS,LOW
+220,receiving_inspections.csv,54,result,category_label,ACCEPTED,mapped to PASS,LOW
+221,receiving_inspections.csv,56,result,category_label,ok,mapped to PASS,LOW
+222,receiving_inspections.csv,57,result,category_label,REJ,mapped to FAIL,LOW
+223,receiving_inspections.csv,58,inspection_date,date_format,25/07/2008,converted to 2008-07-25,LOW
+224,receiving_inspections.csv,59,inspection_date,date_format,27-Jul-2008,converted to 2008-07-27,LOW
+225,receiving_inspections.csv,60,inspection_date,date_format,27-Jul-2008,converted to 2008-07-27,LOW
+226,receiving_inspections.csv,61,inspection_date,date_format,29/07/2008,converted to 2008-07-29,LOW
+227,receiving_inspections.csv,62,result,category_label,ok,mapped to PASS,LOW
+228,receiving_inspections.csv,64,inspection_date,date_format,01-Aug-2008,converted to 2008-08-01,LOW
+229,receiving_inspections.csv,64,result,category_label,REJ,mapped to FAIL,LOW
+230,receiving_inspections.csv,65,result,category_label,ACCEPTED,mapped to PASS,LOW
+231,receiving_inspections.csv,66,result,category_label,ok,mapped to PASS,LOW
+232,receiving_inspections.csv,67,result,category_label,ok,mapped to PASS,LOW
+233,receiving_inspections.csv,68,inspection_date,date_format,06/08/2008,converted to 2008-08-06,LOW
+234,receiving_inspections.csv,68,result,category_label,Pass,mapped to PASS,LOW
+235,receiving_inspections.csv,69,inspection_date,date_format,07/08/2008,converted to 2008-08-07,LOW
+236,receiving_inspections.csv,70,inspection_date,date_format,06/08/2008,converted to 2008-08-06,LOW
+237,receiving_inspections.csv,71,lot_no,ambiguous_lot_id,Lot 15,lot number re-used; picked latest receipt before 2008-08-06,MEDIUM
+238,receiving_inspections.csv,71,result,category_label,UAI,mapped to CONDITIONAL,LOW
+239,receiving_inspections.csv,72,inspection_date,date_format,08/08/2008,converted to 2008-08-08,LOW
+240,receiving_inspections.csv,74,result,category_label,ACCEPTED,mapped to PASS,LOW
+241,receiving_inspections.csv,75,result,category_label,ACCEPTED,mapped to PASS,LOW
+242,receiving_inspections.csv,77,inspection_date,date_format,13-Aug-2008,converted to 2008-08-13,LOW
+243,receiving_inspections.csv,77,result,category_label,Rejected,mapped to FAIL,LOW
+244,receiving_inspections.csv,78,result,category_label,PASS (after sort),mapped to PASS,LOW
+245,receiving_inspections.csv,79,result,category_label,Pass,mapped to PASS,LOW
+246,receiving_inspections.csv,80,result,category_label,ok,mapped to PASS,LOW
+247,receiving_inspections.csv,81,inspection_date,date_format,14/08/2008,converted to 2008-08-14,LOW
+248,receiving_inspections.csv,81,result,category_label,ok,mapped to PASS,LOW
+249,receiving_inspections.csv,82,inspection_date,date_format,16-Aug-2008,converted to 2008-08-16,LOW
+250,receiving_inspections.csv,87,inspection_date,date_format,22/08/2008,converted to 2008-08-22,LOW
+251,receiving_inspections.csv,87,result,category_label,UAI,mapped to CONDITIONAL,LOW
+252,receiving_inspections.csv,89,inspection_date,date_format,25/08/2008,converted to 2008-08-25,LOW
+253,receiving_inspections.csv,90,inspection_date,date_format,26-Aug-2008,converted to 2008-08-26,LOW
+254,receiving_inspections.csv,91,inspection_date,date_format,27-Aug-2008,converted to 2008-08-27,LOW
+255,receiving_inspections.csv,91,result,category_label,ACCEPTED,mapped to PASS,LOW
+256,receiving_inspections.csv,92,inspection_date,date_format,28-Aug-2008,converted to 2008-08-28,LOW
+257,receiving_inspections.csv,92,result,category_label,ACCEPTED,mapped to PASS,LOW
+258,receiving_inspections.csv,94,result,category_label,Pass,mapped to PASS,LOW
+259,receiving_inspections.csv,96,inspection_date,date_format,01/09/2008,converted to 2008-09-01,LOW
+260,receiving_inspections.csv,97,inspection_date,date_format,01-Sep-2008,converted to 2008-09-01,LOW
+261,receiving_inspections.csv,98,inspection_date,date_format,04/09/2008,converted to 2008-09-04,LOW
+262,receiving_inspections.csv,99,result,category_label,ACCEPTED,mapped to PASS,LOW
+263,receiving_inspections.csv,104,result,category_label,Pass,mapped to PASS,LOW
+264,receiving_inspections.csv,105,inspection_date,date_format,12/09/2008,converted to 2008-09-12,LOW
+265,receiving_inspections.csv,105,result,category_label,ok,mapped to PASS,LOW
+266,receiving_inspections.csv,108,inspection_date,date_format,14-Sep-2008,converted to 2008-09-14,LOW
+267,receiving_inspections.csv,109,result,category_label,ok,mapped to PASS,LOW
+268,receiving_inspections.csv,110,inspection_date,date_format,17/09/2008,converted to 2008-09-17,LOW
+269,receiving_inspections.csv,111,inspection_date,date_format,17-Sep-2008,converted to 2008-09-17,LOW
+270,receiving_inspections.csv,111,result,category_label,ACCEPTED,mapped to PASS,LOW
+271,receiving_inspections.csv,112,result,category_label,Pass,mapped to PASS,LOW
+272,receiving_inspections.csv,117,result,category_label,ACCEPTED,mapped to PASS,LOW
+273,receiving_inspections.csv,118,result,category_label,ok,mapped to PASS,LOW
+274,receiving_inspections.csv,119,inspection_date,date_format,23-Sep-2008,converted to 2008-09-23,LOW
+275,receiving_inspections.csv,120,inspection_date,date_format,25-Sep-2008,converted to 2008-09-25,LOW
+276,receiving_inspections.csv,121,result,category_label,ACCEPTED,mapped to PASS,LOW
+277,receiving_inspections.csv,LOT-0031,lot_key,missing_inspection,LOT-0031,lot has no receiving inspection record,HIGH
+278,receiving_inspections.csv,LOT-0088,lot_key,missing_inspection,LOT-0088,lot has no receiving inspection record,HIGH
+279,production_batches.csv,3,start_date,date_format,15/07/2008,converted to 2008-07-15,LOW
+280,production_batches.csv,6,start_date,date_format,27/07/2008,converted to 2008-07-27,LOW
+281,production_batches.csv,7,status,category_label,closed,mapped to Closed,LOW
+282,production_batches.csv,8,start_date,date_format,03/08/2008,converted to 2008-08-03,LOW
+283,production_batches.csv,9,start_date,date_format,07/08/2008,converted to 2008-08-07,LOW
+284,production_batches.csv,15,batch_id,batch_id_format,sa-2014,standardised to SA-2014,LOW
+285,production_batches.csv,17,end_date,date_format,08-Sep-2008,converted to 2008-09-08,LOW
+286,production_batches.csv,19,batch_id,batch_id_format,sa-2018,standardised to SA-2018,LOW
+287,production_batches.csv,19,end_date,date_format,15-Sep-2008,converted to 2008-09-15,LOW
+288,production_batches.csv,20,end_date,date_format,19/09/2008,converted to 2008-09-19,LOW
+289,production_batches.csv,21,batch_id,batch_id_format,sa-2020,standardised to SA-2020,LOW
+290,production_batches.csv,21,end_date,date_format,23-Sep-2008,converted to 2008-09-23,LOW
+291,production_batches.csv,23,start_date,date_format,29/09/2008,converted to 2008-09-29,LOW
+292,production_batches.csv,23,end_date,date_format,30/09/2008,converted to 2008-09-30,LOW
+293,production_batches.csv,25,status,category_label,CLOSED,mapped to Closed,LOW
+294,production_batches.csv,25,start_date,date_format,07/10/2008,converted to 2008-10-07,LOW
+295,production_batches.csv,25,end_date,date_format,08/10/2008,converted to 2008-10-08,LOW
+296,production_batches.csv,26,start_date,date_format,19-Jul-2008,converted to 2008-07-19,LOW
+297,production_batches.csv,32,status,category_label,closed,mapped to Closed,LOW
+298,production_batches.csv,32,start_date,date_format,27/07/2008,converted to 2008-07-27,LOW
+299,production_batches.csv,33,start_date,date_format,28-Jul-2008,converted to 2008-07-28,LOW
+300,production_batches.csv,34,batch_id,batch_id_format,fb-1009,standardised to FB-1009,LOW
+301,production_batches.csv,35,start_date,date_format,30/07/2008,converted to 2008-07-30,LOW
+302,production_batches.csv,36,end_date,date_format,31-Jul-2008,converted to 2008-07-31,LOW
+303,production_batches.csv,37,status,category_label,CLOSED,mapped to Closed,LOW
+304,production_batches.csv,37,start_date,date_format,01-Aug-2008,converted to 2008-08-01,LOW
+305,production_batches.csv,38,start_date,date_format,02/08/2008,converted to 2008-08-02,LOW
+306,production_batches.csv,38,end_date,date_format,02-Aug-2008,converted to 2008-08-02,LOW
+307,production_batches.csv,39,status,category_label,closed,mapped to Closed,LOW
+308,production_batches.csv,39,end_date,date_format,03/08/2008,converted to 2008-08-03,LOW
+309,production_batches.csv,41,status,category_label,CLOSED,mapped to Closed,LOW
+310,production_batches.csv,42,end_date,date_format,06-Aug-2008,converted to 2008-08-06,LOW
+311,production_batches.csv,43,end_date,date_format,07/08/2008,converted to 2008-08-07,LOW
+312,production_batches.csv,44,start_date,date_format,08-Aug-2008,converted to 2008-08-08,LOW
+313,production_batches.csv,45,end_date,date_format,09-Aug-2008,converted to 2008-08-09,LOW
+314,production_batches.csv,46,start_date,date_format,10/08/2008,converted to 2008-08-10,LOW
+315,production_batches.csv,46,end_date,date_format,10-Aug-2008,converted to 2008-08-10,LOW
+316,production_batches.csv,47,end_date,date_format,11/08/2008,converted to 2008-08-11,LOW
+317,production_batches.csv,50,batch_id,batch_id_format,fb-1025,standardised to FB-1025,LOW
+318,production_batches.csv,51,start_date,date_format,16-Aug-2008,converted to 2008-08-16,LOW
+319,production_batches.csv,53,start_date,date_format,18-Aug-2008,converted to 2008-08-18,LOW
+320,production_batches.csv,53,end_date,date_format,18-Aug-2008,converted to 2008-08-18,LOW
+321,production_batches.csv,54,end_date,date_format,19/08/2008,converted to 2008-08-19,LOW
+322,production_batches.csv,57,end_date,date_format,22-Aug-2008,converted to 2008-08-22,LOW
+323,production_batches.csv,58,start_date,date_format,23-Aug-2008,converted to 2008-08-23,LOW
+324,production_batches.csv,59,start_date,date_format,24-Aug-2008,converted to 2008-08-24,LOW
+325,production_batches.csv,60,status,category_label,closed,mapped to Closed,LOW
+326,production_batches.csv,60,start_date,date_format,25/08/2008,converted to 2008-08-25,LOW
+327,production_batches.csv,61,end_date,date_format,27/08/2008,converted to 2008-08-27,LOW
+328,production_batches.csv,62,start_date,date_format,28/08/2008,converted to 2008-08-28,LOW
+329,production_batches.csv,65,batch_id,batch_id_format,fb-1040,standardised to FB-1040,LOW
+330,production_batches.csv,65,status,category_label,closed,mapped to Closed,LOW
+331,production_batches.csv,65,start_date,date_format,31-Aug-2008,converted to 2008-08-31,LOW
+332,production_batches.csv,65,end_date,date_format,31/08/2008,converted to 2008-08-31,LOW
+333,production_batches.csv,66,end_date,date_format,01-Sep-2008,converted to 2008-09-01,LOW
+334,production_batches.csv,67,status,category_label,closed,mapped to Closed,LOW
+335,production_batches.csv,67,start_date,date_format,02-Sep-2008,converted to 2008-09-02,LOW
+336,production_batches.csv,67,end_date,date_format,02-Sep-2008,converted to 2008-09-02,LOW
+337,production_batches.csv,68,start_date,date_format,03-Sep-2008,converted to 2008-09-03,LOW
+338,production_batches.csv,68,end_date,date_format,03-Sep-2008,converted to 2008-09-03,LOW
+339,production_batches.csv,69,start_date,date_format,04-Sep-2008,converted to 2008-09-04,LOW
+340,production_batches.csv,69,end_date,date_format,04-Sep-2008,converted to 2008-09-04,LOW
+341,production_batches.csv,70,start_date,date_format,05/09/2008,converted to 2008-09-05,LOW
+342,production_batches.csv,70,end_date,date_format,05/09/2008,converted to 2008-09-05,LOW
+343,production_batches.csv,71,batch_id,batch_id_format,fb-1046,standardised to FB-1046,LOW
+344,production_batches.csv,71,end_date,date_format,07/09/2008,converted to 2008-09-07,LOW
+345,production_batches.csv,74,start_date,date_format,10/09/2008,converted to 2008-09-10,LOW
+346,production_batches.csv,74,end_date,date_format,10-Sep-2008,converted to 2008-09-10,LOW
+347,production_batches.csv,76,start_date,date_format,12/09/2008,converted to 2008-09-12,LOW
+348,production_batches.csv,78,start_date,date_format,14-Sep-2008,converted to 2008-09-14,LOW
+349,production_batches.csv,78,end_date,date_format,14-Sep-2008,converted to 2008-09-14,LOW
+350,production_batches.csv,79,status,category_label,CLOSED,mapped to Closed,LOW
+351,production_batches.csv,80,status,category_label,closed,mapped to Closed,LOW
+352,production_batches.csv,80,end_date,date_format,16/09/2008,converted to 2008-09-16,LOW
+353,production_batches.csv,81,start_date,date_format,17/09/2008,converted to 2008-09-17,LOW
+354,production_batches.csv,81,end_date,date_format,17/09/2008,converted to 2008-09-17,LOW
+355,production_batches.csv,84,start_date,date_format,20/09/2008,converted to 2008-09-20,LOW
+356,production_batches.csv,84,end_date,date_format,20/09/2008,converted to 2008-09-20,LOW
+357,production_batches.csv,85,end_date,date_format,21-Sep-2008,converted to 2008-09-21,LOW
+358,production_batches.csv,86,start_date,date_format,22-Sep-2008,converted to 2008-09-22,LOW
+359,production_batches.csv,87,status,category_label,CLOSED,mapped to Closed,LOW
+360,production_batches.csv,87,start_date,date_format,23-Sep-2008,converted to 2008-09-23,LOW
+361,production_batches.csv,88,start_date,date_format,24-Sep-2008,converted to 2008-09-24,LOW
+362,production_batches.csv,90,start_date,date_format,26/09/2008,converted to 2008-09-26,LOW
+363,production_batches.csv,92,end_date,date_format,28-Sep-2008,converted to 2008-09-28,LOW
+364,production_batches.csv,93,status,category_label,closed,mapped to Closed,LOW
+365,production_batches.csv,94,status,category_label,closed,mapped to Closed,LOW
+366,production_batches.csv,96,end_date,date_format,02/10/2008,converted to 2008-10-02,LOW
+367,production_batches.csv,97,end_date,date_format,03/10/2008,converted to 2008-10-03,LOW
+368,production_batches.csv,98,end_date,date_format,04-Oct-2008,converted to 2008-10-04,LOW
+369,production_batches.csv,99,status,category_label,closed,mapped to Closed,LOW
+370,production_batches.csv,99,start_date,date_format,05-Oct-2008,converted to 2008-10-05,LOW
+371,production_batches.csv,99,end_date,date_format,05/10/2008,converted to 2008-10-05,LOW
+372,production_batches.csv,100,start_date,date_format,06/10/2008,converted to 2008-10-06,LOW
+373,production_batches.csv,101,start_date,date_format,07-Oct-2008,converted to 2008-10-07,LOW
+374,production_batches.csv,103,status,category_label,closed,mapped to Closed,LOW
+375,production_batches.csv,104,start_date,date_format,10-Oct-2008,converted to 2008-10-10,LOW
+376,production_batches.csv,104,end_date,date_format,10/10/2008,converted to 2008-10-10,LOW
+377,production_batches.csv,105,status,category_label,CLOSED,mapped to Closed,LOW
+378,production_batches.csv,105,start_date,date_format,11/10/2008,converted to 2008-10-11,LOW
+379,production_batches.csv,106,status,category_label,closed,mapped to Closed,LOW
+380,production_batches.csv,107,start_date,date_format,13-Oct-2008,converted to 2008-10-13,LOW
+381,production_batches.csv,108,status,category_label,CLOSED,mapped to Closed,LOW
+382,production_batches.csv,108,start_date,date_format,14-Oct-2008,converted to 2008-10-14,LOW
+383,production_batches.csv,109,start_date,date_format,15-Oct-2008,converted to 2008-10-15,LOW
+384,production_batches.csv,110,status,category_label,closed,mapped to Closed,LOW
+385,production_batches.csv,110,start_date,date_format,16/10/2008,converted to 2008-10-16,LOW
+386,production_batches.csv,111,start_date,date_format,17-Oct-2008,converted to 2008-10-17,LOW
+387,production_batches.csv,111,end_date,date_format,17-Oct-2008,converted to 2008-10-17,LOW
+388,batch_inputs.csv,459,*,duplicate_row,LOT-0042,dropped duplicate consumption line,MEDIUM
+389,batch_inputs.csv,460,*,duplicate_row,lot0115,dropped duplicate consumption line,MEDIUM
+390,batch_inputs.csv,461,*,duplicate_row,LOT-0052,dropped duplicate consumption line,MEDIUM
+391,batch_inputs.csv,2,input_ref,lot_id_format,Lot 32,standardised to LOT-0032,LOW
+392,batch_inputs.csv,3,input_ref,lot_id_format,Lot 20,standardised to LOT-0020,LOW
+393,batch_inputs.csv,4,input_ref,missing_lot_id,,recovered LOT-0027 from GRN-26-0027,MEDIUM
+394,batch_inputs.csv,5,input_ref,missing_lot_id,,recovered LOT-0023 from GRN-26-0023,MEDIUM
+395,batch_inputs.csv,6,input_ref,missing_lot_id,,recovered LOT-0038 from GRN-26-0038,MEDIUM
+396,batch_inputs.csv,7,batch_id,batch_id_format,SA 2002,standardised to SA-2002,LOW
+397,batch_inputs.csv,7,input_ref,missing_lot_id,,recovered LOT-0039 from GRN-26-0040,MEDIUM
+398,batch_inputs.csv,9,input_ref,missing_lot_id,,cannot recover - lineage gap,HIGH
+399,batch_inputs.csv,10,qty_used,units_in_number,57pcs,converted to 57,LOW
+400,batch_inputs.csv,10,input_ref,missing_lot_id,,recovered LOT-0050 from GRN-26-0050,MEDIUM
+401,batch_inputs.csv,11,input_ref,lot_id_format,LOT_033,standardised to LOT-0033,LOW
+402,batch_inputs.csv,12,batch_id,batch_id_format,sa2003,standardised to SA-2003,LOW
+403,batch_inputs.csv,12,input_ref,missing_lot_id,-,cannot recover - lineage gap,HIGH
+404,batch_inputs.csv,13,input_ref,missing_lot_id,unknown,cannot recover - lineage gap,HIGH
+405,batch_inputs.csv,14,batch_id,batch_id_format,sa2003,standardised to SA-2003,LOW
+406,batch_inputs.csv,14,input_ref,lot_id_format,L35,standardised to LOT-0035,LOW
+407,batch_inputs.csv,18,input_ref,lot_id_format,lot0038,standardised to LOT-0038,LOW
+408,batch_inputs.csv,20,input_ref,lot_id_format,Lot 47,standardised to LOT-0047,LOW
+409,batch_inputs.csv,21,qty_used,units_in_number,56pcs,converted to 56,LOW
+410,batch_inputs.csv,21,input_ref,lot_id_format,lot0044,standardised to LOT-0044,LOW
+411,batch_inputs.csv,24,qty_used,units_in_number,46pcs,converted to 46,LOW
+412,batch_inputs.csv,25,input_ref,lot_id_format,lot0044,standardised to LOT-0044,LOW
+413,batch_inputs.csv,27,input_ref,lot_id_format,LOT_041,standardised to LOT-0041,LOW
+414,batch_inputs.csv,28,qty_used,units_in_number,55pcs,converted to 55,LOW
+415,batch_inputs.csv,29,input_ref,lot_id_format,LOT_044,standardised to LOT-0044,LOW
+416,batch_inputs.csv,30,qty_used,units_in_number,50pcs,converted to 50,LOW
+417,batch_inputs.csv,32,input_ref,lot_id_format,LOT_044,standardised to LOT-0044,LOW
+418,batch_inputs.csv,33,input_ref,lot_id_format,Lot 63,standardised to LOT-0063,LOW
+419,batch_inputs.csv,38,input_ref,lot_id_format,lot0050,standardised to LOT-0050,LOW
+420,batch_inputs.csv,40,batch_id,batch_id_format,sa2011,standardised to SA-2011,LOW
+421,batch_inputs.csv,42,batch_id,batch_id_format,SA 2012,standardised to SA-2012,LOW
+422,batch_inputs.csv,43,input_ref,lot_id_format,Lot 75,standardised to LOT-0075,LOW
+423,batch_inputs.csv,47,input_ref,lot_id_format,L69,standardised to LOT-0069,LOW
+424,batch_inputs.csv,48,input_ref,ambiguous_lot_id,LOT-0015,lot number re-used; picked latest receipt before 2008-08-26 -> LOT-0015-R2,MEDIUM
+425,batch_inputs.csv,49,input_ref,lot_id_format,lot0071,standardised to LOT-0071,LOW
+426,batch_inputs.csv,51,batch_id,batch_id_format,sa2014,standardised to SA-2014,LOW
+427,batch_inputs.csv,51,input_ref,lot_id_format,L15,standardised to LOT-0015,LOW
+428,batch_inputs.csv,51,input_ref,ambiguous_lot_id,L15,lot number re-used; picked latest receipt before 2008-08-30 -> LOT-0015-R2,MEDIUM
+429,batch_inputs.csv,53,batch_id,batch_id_format,SA 2015,standardised to SA-2015,LOW
+430,batch_inputs.csv,58,qty_used,units_in_number,35pcs,converted to 35,LOW
+431,batch_inputs.csv,58,input_ref,lot_id_format,LOT_089,standardised to LOT-0089,LOW
+432,batch_inputs.csv,60,input_ref,lot_id_format,lot0099,standardised to LOT-0099,LOW
+433,batch_inputs.csv,61,input_ref,ambiguous_lot_id,LOT-0077,lot number re-used; picked latest receipt before 2008-09-10 -> LOT-0077-R2,MEDIUM
+434,batch_inputs.csv,62,batch_id,batch_id_format,sa2018,standardised to SA-2018,LOW
+435,batch_inputs.csv,62,qty_used,units_in_number,48pcs,converted to 48,LOW
+436,batch_inputs.csv,64,qty_used,units_in_number,58pcs,converted to 58,LOW
+437,batch_inputs.csv,66,input_ref,ambiguous_lot_id,LOT-0077,lot number re-used; picked latest receipt before 2008-09-18 -> LOT-0077-R2,MEDIUM
+438,batch_inputs.csv,67,qty_used,units_in_number,30pcs,converted to 30,LOW
+439,batch_inputs.csv,73,batch_id,batch_id_format,SA 2021,standardised to SA-2021,LOW
+440,batch_inputs.csv,73,input_ref,lot_id_format,LOT_104,standardised to LOT-0104,LOW
+441,batch_inputs.csv,74,input_ref,lot_id_format,LOT_105,standardised to LOT-0105,LOW
+442,batch_inputs.csv,75,input_ref,lot_id_format,Lot 117,standardised to LOT-0117,LOW
+443,batch_inputs.csv,76,input_ref,lot_id_format,LOT_095,standardised to LOT-0095,LOW
+444,batch_inputs.csv,77,input_ref,lot_id_format,LOT_104,standardised to LOT-0104,LOW
+445,batch_inputs.csv,78,batch_id,batch_id_format,sa2022,standardised to SA-2022,LOW
+446,batch_inputs.csv,78,input_ref,lot_id_format,LOT_117,standardised to LOT-0117,LOW
+447,batch_inputs.csv,79,batch_id,batch_id_format,SA 2022,standardised to SA-2022,LOW
+448,batch_inputs.csv,80,qty_used,units_in_number,38pcs,converted to 38,LOW
+449,batch_inputs.csv,80,input_ref,lot_id_format,Lot 110,standardised to LOT-0110,LOW
+450,batch_inputs.csv,81,input_ref,lot_id_format,L99,standardised to LOT-0099,LOW
+451,batch_inputs.csv,82,batch_id,batch_id_format,sa2023,standardised to SA-2023,LOW
+452,batch_inputs.csv,87,input_ref,lot_id_format,lot0025,standardised to LOT-0025,LOW
+453,batch_inputs.csv,97,batch_id,batch_id_format,fb1003,standardised to FB-1003,LOW
+454,batch_inputs.csv,98,qty_used,units_in_number,32kg,converted to 32,LOW
+455,batch_inputs.csv,98,input_ref,lot_id_format,L42,standardised to LOT-0042,LOW
+456,batch_inputs.csv,100,batch_id,batch_id_format,FB 1004,standardised to FB-1004,LOW
+457,batch_inputs.csv,100,input_ref,lot_id_format,LOT_043,standardised to LOT-0043,LOW
+458,batch_inputs.csv,102,input_ref,lot_id_format,lot0042,standardised to LOT-0042,LOW
+459,batch_inputs.csv,102,input_ref,ambiguous_lot_id,lot0042,lot number re-used; picked latest receipt before 2008-07-22 -> LOT-0042,MEDIUM
+460,batch_inputs.csv,105,input_ref,lot_id_format,L43,standardised to LOT-0043,LOW
+461,batch_inputs.csv,106,input_ref,lot_id_format,Lot 40,standardised to LOT-0040,LOW
+462,batch_inputs.csv,110,input_ref,lot_id_format,lot0034,standardised to LOT-0034,LOW
+463,batch_inputs.csv,111,qty_used,units_in_number,32kg,converted to 32,LOW
+464,batch_inputs.csv,111,input_ref,lot_id_format,L54,standardised to LOT-0054,LOW
+465,batch_inputs.csv,112,batch_id,batch_id_format,fb1007,standardised to FB-1007,LOW
+466,batch_inputs.csv,113,input_ref,lot_id_format,LOT_055,standardised to LOT-0055,LOW
+467,batch_inputs.csv,114,batch_id,batch_id_format,fb1007,standardised to FB-1007,LOW
+468,batch_inputs.csv,114,input_ref,lot_id_format,LOT_040,standardised to LOT-0040,LOW
+469,batch_inputs.csv,117,input_ref,lot_id_format,L55,standardised to LOT-0055,LOW
+470,batch_inputs.csv,124,batch_id,batch_id_format,FB 1009,standardised to FB-1009,LOW
+471,batch_inputs.csv,124,input_ref,lot_id_format,LOT_060,standardised to LOT-0060,LOW
+472,batch_inputs.csv,127,input_ref,lot_id_format,L58,standardised to LOT-0058,LOW
+473,batch_inputs.csv,129,batch_id,batch_id_format,FB 1011,standardised to FB-1011,LOW
+474,batch_inputs.csv,132,batch_id,batch_id_format,fb1011,standardised to FB-1011,LOW
+475,batch_inputs.csv,133,batch_id,batch_id_format,fb1011,standardised to FB-1011,LOW
+476,batch_inputs.csv,133,input_ref,lot_id_format,L54,standardised to LOT-0054,LOW
+477,batch_inputs.csv,134,batch_id,batch_id_format,fb1012,standardised to FB-1012,LOW
+478,batch_inputs.csv,135,input_ref,lot_id_format,L55,standardised to LOT-0055,LOW
+479,batch_inputs.csv,136,batch_id,batch_id_format,fb1012,standardised to FB-1012,LOW
+480,batch_inputs.csv,136,qty_used,units_in_number,13pcs,converted to 13,LOW
+481,batch_inputs.csv,136,input_ref,lot_id_format,Lot 46,standardised to LOT-0046,LOW
+482,batch_inputs.csv,137,qty_used,units_in_number,20kg,converted to 20,LOW
+483,batch_inputs.csv,137,input_ref,ambiguous_lot_id,LOT-0042,lot number re-used; picked latest receipt before 2008-08-01 -> LOT-0042,MEDIUM
+484,batch_inputs.csv,139,batch_id,batch_id_format,FB 1013,standardised to FB-1013,LOW
+485,batch_inputs.csv,140,input_ref,lot_id_format,lot0052,standardised to LOT-0052,LOW
+486,batch_inputs.csv,144,qty_used,units_in_number,11pcs,converted to 11,LOW
+487,batch_inputs.csv,148,input_ref,lot_id_format,LOT_049,standardised to LOT-0049,LOW
+488,batch_inputs.csv,152,batch_id,batch_id_format,FB 1016,standardised to FB-1016,LOW
+489,batch_inputs.csv,153,input_ref,lot_id_format,lot0058,standardised to LOT-0058,LOW
+490,batch_inputs.csv,156,qty_used,units_in_number,5kg,converted to 5,LOW
+491,batch_inputs.csv,157,input_ref,lot_id_format,lot0052,standardised to LOT-0052,LOW
+492,batch_inputs.csv,158,batch_id,batch_id_format,fb1017,standardised to FB-1017,LOW
+493,batch_inputs.csv,158,input_ref,lot_id_format,L54,standardised to LOT-0054,LOW
+494,batch_inputs.csv,161,qty_used,units_in_number,26pcs,converted to 26,LOW
+495,batch_inputs.csv,162,input_ref,lot_id_format,lot0060,standardised to LOT-0060,LOW
+496,batch_inputs.csv,164,batch_id,batch_id_format,fb1019,standardised to FB-1019,LOW
+497,batch_inputs.csv,165,batch_id,batch_id_format,FB 1019,standardised to FB-1019,LOW
+498,batch_inputs.csv,165,input_ref,lot_id_format,Lot 52,standardised to LOT-0052,LOW
+499,batch_inputs.csv,169,input_ref,lot_id_format,LOT_058,standardised to LOT-0058,LOW
+500,batch_inputs.csv,173,input_ref,lot_id_format,LOT_070,standardised to LOT-0070,LOW
+501,batch_inputs.csv,174,input_ref,lot_id_format,lot0048,standardised to LOT-0048,LOW
+502,batch_inputs.csv,177,batch_id,batch_id_format,FB 1022,standardised to FB-1022,LOW
+503,batch_inputs.csv,181,input_ref,lot_id_format,Lot 46,standardised to LOT-0046,LOW
+504,batch_inputs.csv,182,input_ref,lot_id_format,L66,standardised to LOT-0066,LOW
+505,batch_inputs.csv,184,input_ref,lot_id_format,lot0061,standardised to LOT-0061,LOW
+506,batch_inputs.csv,186,qty_used,units_in_number,20kg,converted to 20,LOW
+507,batch_inputs.csv,186,input_ref,lot_id_format,LOT_060,standardised to LOT-0060,LOW
+508,batch_inputs.csv,188,input_ref,lot_id_format,Lot 73,standardised to LOT-0073,LOW
+509,batch_inputs.csv,189,input_ref,lot_id_format,Lot 70,standardised to LOT-0070,LOW
+510,batch_inputs.csv,194,batch_id,batch_id_format,fb1027,standardised to FB-1027,LOW
+511,batch_inputs.csv,194,input_ref,lot_id_format,Lot 72,standardised to LOT-0072,LOW
+512,batch_inputs.csv,202,batch_id,batch_id_format,fb1029,standardised to FB-1029,LOW
+513,batch_inputs.csv,203,batch_id,batch_id_format,fb1029,standardised to FB-1029,LOW
+514,batch_inputs.csv,203,qty_used,units_in_number,20pcs,converted to 20,LOW
+515,batch_inputs.csv,204,batch_id,batch_id_format,FB 1029,standardised to FB-1029,LOW
+516,batch_inputs.csv,208,qty_used,units_in_number,30pcs,converted to 30,LOW
+517,batch_inputs.csv,208,input_ref,lot_id_format,LOT_076,standardised to LOT-0076,LOW
+518,batch_inputs.csv,209,qty_used,units_in_number,6kg,converted to 6,LOW
+519,batch_inputs.csv,211,qty_used,units_in_number,11kg,converted to 11,LOW
+520,batch_inputs.csv,211,input_ref,lot_id_format,Lot 61,standardised to LOT-0061,LOW
+521,batch_inputs.csv,212,qty_used,units_in_number,5pcs,converted to 5,LOW
+522,batch_inputs.csv,213,input_ref,lot_id_format,LOT_072,standardised to LOT-0072,LOW
+523,batch_inputs.csv,218,batch_id,batch_id_format,FB 1032,standardised to FB-1032,LOW
+524,batch_inputs.csv,218,input_ref,lot_id_format,lot0078,standardised to LOT-0078,LOW
+525,batch_inputs.csv,222,input_ref,lot_id_format,L42,standardised to LOT-0042,LOW
+526,batch_inputs.csv,223,batch_id,batch_id_format,fb1033,standardised to FB-1033,LOW
+527,batch_inputs.csv,223,qty_used,units_in_number,26kg,converted to 26,LOW
+528,batch_inputs.csv,225,input_ref,lot_id_format,lot0061,standardised to LOT-0061,LOW
+529,batch_inputs.csv,226,qty_used,units_in_number,6pcs,converted to 6,LOW
+530,batch_inputs.csv,229,qty_used,units_in_number,26kg,converted to 26,LOW
+531,batch_inputs.csv,229,input_ref,lot_id_format,Lot 67,standardised to LOT-0067,LOW
+532,batch_inputs.csv,230,input_ref,lot_id_format,L76,standardised to LOT-0076,LOW
+533,batch_inputs.csv,233,input_ref,lot_id_format,L85,standardised to LOT-0085,LOW
+534,batch_inputs.csv,234,input_ref,lot_id_format,LOT_042,standardised to LOT-0042,LOW
+535,batch_inputs.csv,236,batch_id,batch_id_format,FB 1037,standardised to FB-1037,LOW
+536,batch_inputs.csv,237,input_ref,lot_id_format,Lot 79,standardised to LOT-0079,LOW
+537,batch_inputs.csv,240,batch_id,batch_id_format,FB 1038,standardised to FB-1038,LOW
+538,batch_inputs.csv,245,qty_used,units_in_number,11kg,converted to 11,LOW
+539,batch_inputs.csv,245,input_ref,lot_id_format,Lot 85,standardised to LOT-0085,LOW
+540,batch_inputs.csv,246,input_ref,lot_id_format,L82,standardised to LOT-0082,LOW
+541,batch_inputs.csv,249,qty_used,units_in_number,25kg,converted to 25,LOW
+542,batch_inputs.csv,249,input_ref,lot_id_format,Lot 85,standardised to LOT-0085,LOW
+543,batch_inputs.csv,251,input_ref,lot_id_format,LOT_078,standardised to LOT-0078,LOW
+544,batch_inputs.csv,253,input_ref,lot_id_format,L85,standardised to LOT-0085,LOW
+545,batch_inputs.csv,254,batch_id,batch_id_format,FB 1041,standardised to FB-1041,LOW
+546,batch_inputs.csv,257,batch_id,batch_id_format,fb1042,standardised to FB-1042,LOW
+547,batch_inputs.csv,257,qty_used,units_in_number,35kg,converted to 35,LOW
+548,batch_inputs.csv,259,qty_used,units_in_number,20kg,converted to 20,LOW
+549,batch_inputs.csv,259,input_ref,lot_id_format,L84,standardised to LOT-0084,LOW
+550,batch_inputs.csv,260,batch_id,batch_id_format,FB 1043,standardised to FB-1043,LOW
+551,batch_inputs.csv,262,batch_id,batch_id_format,fb1043,standardised to FB-1043,LOW
+552,batch_inputs.csv,262,input_ref,lot_id_format,lot0091,standardised to LOT-0091,LOW
+553,batch_inputs.csv,263,batch_id,batch_id_format,FB 1043,standardised to FB-1043,LOW
+554,batch_inputs.csv,266,batch_id,batch_id_format,fb1044,standardised to FB-1044,LOW
+555,batch_inputs.csv,267,batch_id,batch_id_format,fb1044,standardised to FB-1044,LOW
+556,batch_inputs.csv,268,input_ref,lot_id_format,L76,standardised to LOT-0076,LOW
+557,batch_inputs.csv,269,batch_id,batch_id_format,fb1044,standardised to FB-1044,LOW
+558,batch_inputs.csv,269,input_ref,lot_id_format,LOT_096,standardised to LOT-0096,LOW
+559,batch_inputs.csv,272,input_ref,lot_id_format,LOT_085,standardised to LOT-0085,LOW
+560,batch_inputs.csv,276,batch_id,batch_id_format,fb1046,standardised to FB-1046,LOW
+561,batch_inputs.csv,276,input_ref,lot_id_format,L91,standardised to LOT-0091,LOW
+562,batch_inputs.csv,277,batch_id,batch_id_format,FB 1046,standardised to FB-1046,LOW
+563,batch_inputs.csv,277,input_ref,lot_id_format,Lot 76,standardised to LOT-0076,LOW
+564,batch_inputs.csv,278,input_ref,lot_id_format,LOT_090,standardised to LOT-0090,LOW
+565,batch_inputs.csv,282,input_ref,lot_id_format,lot0096,standardised to LOT-0096,LOW
+566,batch_inputs.csv,285,batch_id,batch_id_format,fb1048,standardised to FB-1048,LOW
+567,batch_inputs.csv,289,batch_id,batch_id_format,fb1049,standardised to FB-1049,LOW
+568,batch_inputs.csv,289,input_ref,lot_id_format,LOT_082,standardised to LOT-0082,LOW
+569,batch_inputs.csv,292,batch_id,batch_id_format,fb1050,standardised to FB-1050,LOW
+570,batch_inputs.csv,292,input_ref,lot_id_format,Lot 97,standardised to LOT-0097,LOW
+571,batch_inputs.csv,294,qty_used,units_in_number,39kg,converted to 39,LOW
+572,batch_inputs.csv,294,input_ref,lot_id_format,lot0090,standardised to LOT-0090,LOW
+573,batch_inputs.csv,306,input_ref,lot_id_format,Lot 97,standardised to LOT-0097,LOW
+574,batch_inputs.csv,308,qty_used,units_in_number,26kg,converted to 26,LOW
+575,batch_inputs.csv,312,input_ref,ambiguous_lot_id,LOT-0042,lot number re-used; picked latest receipt before 2008-09-15 -> LOT-0042-R2,MEDIUM
+576,batch_inputs.csv,313,batch_id,batch_id_format,fb1054,standardised to FB-1054,LOW
+577,batch_inputs.csv,314,batch_id,batch_id_format,fb1055,standardised to FB-1055,LOW
+578,batch_inputs.csv,317,input_ref,lot_id_format,Lot 96,standardised to LOT-0096,LOW
+579,batch_inputs.csv,320,batch_id,batch_id_format,fb1056,standardised to FB-1056,LOW
+580,batch_inputs.csv,320,input_ref,lot_id_format,lot0085,standardised to LOT-0085,LOW
+581,batch_inputs.csv,322,input_ref,lot_id_format,lot0096,standardised to LOT-0096,LOW
+582,batch_inputs.csv,324,qty_used,units_in_number,25kg,converted to 25,LOW
+583,batch_inputs.csv,329,input_ref,lot_id_format,LOT_091,standardised to LOT-0091,LOW
+584,batch_inputs.csv,333,qty_used,units_in_number,19kg,converted to 19,LOW
+585,batch_inputs.csv,334,batch_id,batch_id_format,FB 1059,standardised to FB-1059,LOW
+586,batch_inputs.csv,338,batch_id,batch_id_format,fb1060,standardised to FB-1060,LOW
+587,batch_inputs.csv,338,input_ref,lot_id_format,L91,standardised to LOT-0091,LOW
+588,batch_inputs.csv,339,batch_id,batch_id_format,fb1060,standardised to FB-1060,LOW
+589,batch_inputs.csv,340,input_ref,lot_id_format,lot0102,standardised to LOT-0102,LOW
+590,batch_inputs.csv,343,qty_used,units_in_number,17pcs,converted to 17,LOW
+591,batch_inputs.csv,343,input_ref,lot_id_format,LOT_106,standardised to LOT-0106,LOW
+592,batch_inputs.csv,344,input_ref,lot_id_format,Lot 90,standardised to LOT-0090,LOW
+593,batch_inputs.csv,345,batch_id,batch_id_format,fb1062,standardised to FB-1062,LOW
+594,batch_inputs.csv,346,input_ref,lot_id_format,Lot 103,standardised to LOT-0103,LOW
+595,batch_inputs.csv,347,input_ref,lot_id_format,lot0106,standardised to LOT-0106,LOW
+596,batch_inputs.csv,348,input_ref,lot_id_format,LOT_090,standardised to LOT-0090,LOW
+597,batch_inputs.csv,351,input_ref,lot_id_format,LOT_094,standardised to LOT-0094,LOW
+598,batch_inputs.csv,354,batch_id,batch_id_format,fb1064,standardised to FB-1064,LOW
+599,batch_inputs.csv,354,input_ref,lot_id_format,lot0115,standardised to LOT-0115,LOW
+600,batch_inputs.csv,356,input_ref,lot_id_format,LOT_108,standardised to LOT-0108,LOW
+601,batch_inputs.csv,359,qty_used,units_in_number,16pcs,converted to 16,LOW
+602,batch_inputs.csv,363,batch_id,batch_id_format,fb1066,standardised to FB-1066,LOW
+603,batch_inputs.csv,366,input_ref,lot_id_format,lot0109,standardised to LOT-0109,LOW
+604,batch_inputs.csv,367,input_ref,lot_id_format,Lot 106,standardised to LOT-0106,LOW
+605,batch_inputs.csv,371,qty_used,units_in_number,38kg,converted to 38,LOW
+606,batch_inputs.csv,371,input_ref,lot_id_format,LOT_109,standardised to LOT-0109,LOW
+607,batch_inputs.csv,374,batch_id,batch_id_format,FB 1069,standardised to FB-1069,LOW
+608,batch_inputs.csv,375,batch_id,batch_id_format,FB 1069,standardised to FB-1069,LOW
+609,batch_inputs.csv,376,batch_id,batch_id_format,fb1069,standardised to FB-1069,LOW
+610,batch_inputs.csv,378,batch_id,batch_id_format,fb1069,standardised to FB-1069,LOW
+611,batch_inputs.csv,380,batch_id,batch_id_format,fb1070,standardised to FB-1070,LOW
+612,batch_inputs.csv,385,input_ref,lot_id_format,Lot 100,standardised to LOT-0100,LOW
+613,batch_inputs.csv,391,qty_used,units_in_number,13kg,converted to 13,LOW
+614,batch_inputs.csv,391,input_ref,lot_id_format,LOT_096,standardised to LOT-0096,LOW
+615,batch_inputs.csv,393,batch_id,batch_id_format,fb1073,standardised to FB-1073,LOW
+616,batch_inputs.csv,394,input_ref,lot_id_format,LOT_109,standardised to LOT-0109,LOW
+617,batch_inputs.csv,396,input_ref,lot_id_format,L96,standardised to LOT-0096,LOW
+618,batch_inputs.csv,398,batch_id,batch_id_format,fb1074,standardised to FB-1074,LOW
+619,batch_inputs.csv,398,input_ref,lot_id_format,lot0115,standardised to LOT-0115,LOW
+620,batch_inputs.csv,401,batch_id,batch_id_format,fb1075,standardised to FB-1075,LOW
+621,batch_inputs.csv,403,batch_id,batch_id_format,fb1075,standardised to FB-1075,LOW
+622,batch_inputs.csv,403,input_ref,lot_id_format,Lot 106,standardised to LOT-0106,LOW
+623,batch_inputs.csv,404,input_ref,lot_id_format,L114,standardised to LOT-0114,LOW
+624,batch_inputs.csv,405,batch_id,batch_id_format,fb1076,standardised to FB-1076,LOW
+625,batch_inputs.csv,406,batch_id,batch_id_format,fb1076,standardised to FB-1076,LOW
+626,batch_inputs.csv,407,input_ref,lot_id_format,LOT_097,standardised to LOT-0097,LOW
+627,batch_inputs.csv,408,batch_id,batch_id_format,FB 1076,standardised to FB-1076,LOW
+628,batch_inputs.csv,411,batch_id,batch_id_format,FB 1077,standardised to FB-1077,LOW
+629,batch_inputs.csv,413,input_ref,lot_id_format,LOT_108,standardised to LOT-0108,LOW
+630,batch_inputs.csv,415,batch_id,batch_id_format,FB 1078,standardised to FB-1078,LOW
+631,batch_inputs.csv,415,input_ref,lot_id_format,LOT_109,standardised to LOT-0109,LOW
+632,batch_inputs.csv,416,qty_used,units_in_number,16pcs,converted to 16,LOW
+633,batch_inputs.csv,419,batch_id,batch_id_format,fb1079,standardised to FB-1079,LOW
+634,batch_inputs.csv,420,input_ref,lot_id_format,lot0103,standardised to LOT-0103,LOW
+635,batch_inputs.csv,426,qty_used,units_in_number,36kg,converted to 36,LOW
+636,batch_inputs.csv,426,input_ref,lot_id_format,L108,standardised to LOT-0108,LOW
+637,batch_inputs.csv,429,input_ref,lot_id_format,lot0106,standardised to LOT-0106,LOW
+638,batch_inputs.csv,433,batch_id,batch_id_format,fb1082,standardised to FB-1082,LOW
+639,batch_inputs.csv,435,batch_id,batch_id_format,fb1082,standardised to FB-1082,LOW
+640,batch_inputs.csv,438,batch_id,batch_id_format,fb1083,standardised to FB-1083,LOW
+641,batch_inputs.csv,439,input_ref,lot_id_format,lot0102,standardised to LOT-0102,LOW
+642,batch_inputs.csv,440,batch_id,batch_id_format,fb1084,standardised to FB-1084,LOW
+643,batch_inputs.csv,441,batch_id,batch_id_format,fb1084,standardised to FB-1084,LOW
+644,batch_inputs.csv,441,input_ref,lot_id_format,LOT_097,standardised to LOT-0097,LOW
+645,batch_inputs.csv,446,input_ref,lot_id_format,Lot 112,standardised to LOT-0112,LOW
+646,batch_inputs.csv,447,input_ref,lot_id_format,L114,standardised to LOT-0114,LOW
+647,batch_inputs.csv,452,input_ref,lot_id_format,lot0008,standardised to LOT-0008,LOW
+648,batch_inputs.csv,454,input_ref,lot_id_format,L61,standardised to LOT-0061,LOW
+649,batch_inputs.csv,455,input_ref,unknown_lot_id,LOT-0999,LOT-0999 not found in receiving records - lineage gap,HIGH
+650,batch_inputs.csv,456,input_ref,lot_id_format,lot0042,standardised to LOT-0042,LOW
+651,batch_inputs.csv,456,input_ref,ambiguous_lot_id,lot0042,lot number re-used; picked latest receipt before 2008-08-24 -> LOT-0042-R2,MEDIUM
+652,batch_inputs.csv,457,input_ref,lot_id_format,L77,standardised to LOT-0077,LOW
+653,batch_inputs.csv,457,input_ref,ambiguous_lot_id,L77,lot number re-used; picked latest receipt before 2008-09-14 -> LOT-0077-R2,MEDIUM
+654,batch_inputs.csv,458,input_ref,lot_id_format,L15,standardised to LOT-0015,LOW
+655,batch_inputs.csv,458,input_ref,ambiguous_lot_id,L15,lot number re-used; picked latest receipt before 2008-08-11 -> LOT-0015-R2,MEDIUM
+656,line_tests.csv,*,sensor columns,sparse_measurements,4.5% empty,"kept: 590 sensor columns, empty readings are ignored in averages",LOW
+657,line_tests.csv,*,sensor columns,constant_column,116 columns,sensor never changes - left out of the sensor comparison,LOW
+658,finished_products.csv,8,build_date,date_format,19-Jul-2008,converted to 2008-07-19,LOW
+659,finished_products.csv,9,build_date,date_format,19/07/2008,converted to 2008-07-19,LOW
+660,finished_products.csv,10,build_date,date_format,19-Jul-2008,converted to 2008-07-19,LOW
+661,finished_products.csv,15,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+662,finished_products.csv,15,build_date,date_format,21/07/2008,converted to 2008-07-21,LOW
+663,finished_products.csv,17,build_date,date_format,22-Jul-2008,converted to 2008-07-22,LOW
+664,finished_products.csv,18,build_date,date_format,22-Jul-2008,converted to 2008-07-22,LOW
+665,finished_products.csv,20,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+666,finished_products.csv,21,serial_no,serial_format,sn800020,standardised to SN-800020,LOW
+667,finished_products.csv,22,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+668,finished_products.csv,23,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+669,finished_products.csv,23,build_date,date_format,23-Jul-2008,converted to 2008-07-23,LOW
+670,finished_products.csv,24,build_date,date_format,23/07/2008,converted to 2008-07-23,LOW
+671,finished_products.csv,25,build_date,date_format,25-Jul-2008,converted to 2008-07-25,LOW
+672,finished_products.csv,29,build_date,date_format,27-Jul-2008,converted to 2008-07-27,LOW
+673,finished_products.csv,30,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+674,finished_products.csv,31,build_date,date_format,27/07/2008,converted to 2008-07-27,LOW
+675,finished_products.csv,39,batch_id,missing_batch_id,,product cannot be traced to a batch,HIGH
+676,finished_products.csv,39,build_date,date_format,28/07/2008,converted to 2008-07-28,LOW
+677,finished_products.csv,42,build_date,date_format,28-Jul-2008,converted to 2008-07-28,LOW
+678,finished_products.csv,47,build_date,date_format,29-Jul-2008,converted to 2008-07-29,LOW
+679,finished_products.csv,49,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+680,finished_products.csv,49,build_date,date_format,29-Jul-2008,converted to 2008-07-29,LOW
+681,finished_products.csv,50,build_date,date_format,29/07/2008,converted to 2008-07-29,LOW
+682,finished_products.csv,53,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+683,finished_products.csv,57,build_date,date_format,30-Jul-2008,converted to 2008-07-30,LOW
+684,finished_products.csv,58,build_date,date_format,30-Jul-2008,converted to 2008-07-30,LOW
+685,finished_products.csv,59,build_date,date_format,30/07/2008,converted to 2008-07-30,LOW
+686,finished_products.csv,61,build_date,date_format,31/07/2008,converted to 2008-07-31,LOW
+687,finished_products.csv,62,build_date,date_format,31-Jul-2008,converted to 2008-07-31,LOW
+688,finished_products.csv,63,build_date,date_format,31-Jul-2008,converted to 2008-07-31,LOW
+689,finished_products.csv,66,build_date,date_format,01/08/2008,converted to 2008-08-01,LOW
+690,finished_products.csv,67,build_date,date_format,01/08/2008,converted to 2008-08-01,LOW
+691,finished_products.csv,68,build_date,date_format,01-Aug-2008,converted to 2008-08-01,LOW
+692,finished_products.csv,69,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+693,finished_products.csv,69,build_date,date_format,01-Aug-2008,converted to 2008-08-01,LOW
+694,finished_products.csv,71,build_date,date_format,01/08/2008,converted to 2008-08-01,LOW
+695,finished_products.csv,73,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+696,finished_products.csv,73,build_date,date_format,02-Aug-2008,converted to 2008-08-02,LOW
+697,finished_products.csv,76,build_date,date_format,03-Aug-2008,converted to 2008-08-03,LOW
+698,finished_products.csv,79,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+699,finished_products.csv,81,build_date,date_format,03-Aug-2008,converted to 2008-08-03,LOW
+700,finished_products.csv,82,build_date,date_format,03/08/2008,converted to 2008-08-03,LOW
+701,finished_products.csv,83,build_date,date_format,03/08/2008,converted to 2008-08-03,LOW
+702,finished_products.csv,84,build_date,date_format,04/08/2008,converted to 2008-08-04,LOW
+703,finished_products.csv,86,build_date,date_format,04/08/2008,converted to 2008-08-04,LOW
+704,finished_products.csv,87,build_date,date_format,04/08/2008,converted to 2008-08-04,LOW
+705,finished_products.csv,89,build_date,date_format,04/08/2008,converted to 2008-08-04,LOW
+706,finished_products.csv,90,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+707,finished_products.csv,90,build_date,date_format,04/08/2008,converted to 2008-08-04,LOW
+708,finished_products.csv,96,build_date,date_format,04/08/2008,converted to 2008-08-04,LOW
+709,finished_products.csv,97,build_date,date_format,04/08/2008,converted to 2008-08-04,LOW
+710,finished_products.csv,101,batch_id,unknown_batch_id,FB-1099,batch not in production records,HIGH
+711,finished_products.csv,105,build_date,date_format,05/08/2008,converted to 2008-08-05,LOW
+712,finished_products.csv,109,serial_no,serial_format,sn800108,standardised to SN-800108,LOW
+713,finished_products.csv,109,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+714,finished_products.csv,109,build_date,date_format,05/08/2008,converted to 2008-08-05,LOW
+715,finished_products.csv,110,build_date,date_format,05/08/2008,converted to 2008-08-05,LOW
+716,finished_products.csv,112,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+717,finished_products.csv,113,build_date,date_format,05-Aug-2008,converted to 2008-08-05,LOW
+718,finished_products.csv,114,build_date,date_format,05/08/2008,converted to 2008-08-05,LOW
+719,finished_products.csv,115,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+720,finished_products.csv,116,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+721,finished_products.csv,117,build_date,date_format,05-Aug-2008,converted to 2008-08-05,LOW
+722,finished_products.csv,118,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+723,finished_products.csv,118,build_date,date_format,05/08/2008,converted to 2008-08-05,LOW
+724,finished_products.csv,120,serial_no,serial_format,sn800119,standardised to SN-800119,LOW
+725,finished_products.csv,120,build_date,date_format,05/08/2008,converted to 2008-08-05,LOW
+726,finished_products.csv,121,build_date,date_format,05/08/2008,converted to 2008-08-05,LOW
+727,finished_products.csv,122,batch_id,missing_batch_id,,product cannot be traced to a batch,HIGH
+728,finished_products.csv,122,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+729,finished_products.csv,122,build_date,date_format,05/08/2008,converted to 2008-08-05,LOW
+730,finished_products.csv,123,build_date,date_format,05/08/2008,converted to 2008-08-05,LOW
+731,finished_products.csv,124,build_date,date_format,05-Aug-2008,converted to 2008-08-05,LOW
+732,finished_products.csv,128,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+733,finished_products.csv,128,build_date,date_format,05-Aug-2008,converted to 2008-08-05,LOW
+734,finished_products.csv,132,serial_no,serial_format,sn800131,standardised to SN-800131,LOW
+735,finished_products.csv,132,build_date,date_format,06-Aug-2008,converted to 2008-08-06,LOW
+736,finished_products.csv,133,build_date,date_format,06/08/2008,converted to 2008-08-06,LOW
+737,finished_products.csv,136,build_date,date_format,06/08/2008,converted to 2008-08-06,LOW
+738,finished_products.csv,138,build_date,date_format,06/08/2008,converted to 2008-08-06,LOW
+739,finished_products.csv,139,build_date,date_format,06/08/2008,converted to 2008-08-06,LOW
+740,finished_products.csv,140,build_date,date_format,06/08/2008,converted to 2008-08-06,LOW
+741,finished_products.csv,141,build_date,date_format,06-Aug-2008,converted to 2008-08-06,LOW
+742,finished_products.csv,142,build_date,date_format,06-Aug-2008,converted to 2008-08-06,LOW
+743,finished_products.csv,144,build_date,date_format,06-Aug-2008,converted to 2008-08-06,LOW
+744,finished_products.csv,145,build_date,date_format,06-Aug-2008,converted to 2008-08-06,LOW
+745,finished_products.csv,146,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+746,finished_products.csv,149,build_date,date_format,07/08/2008,converted to 2008-08-07,LOW
+747,finished_products.csv,151,serial_no,serial_format,sn800150,standardised to SN-800150,LOW
+748,finished_products.csv,151,build_date,date_format,07-Aug-2008,converted to 2008-08-07,LOW
+749,finished_products.csv,152,build_date,date_format,07/08/2008,converted to 2008-08-07,LOW
+750,finished_products.csv,153,build_date,date_format,07/08/2008,converted to 2008-08-07,LOW
+751,finished_products.csv,154,build_date,date_format,07-Aug-2008,converted to 2008-08-07,LOW
+752,finished_products.csv,158,build_date,date_format,08-Aug-2008,converted to 2008-08-08,LOW
+753,finished_products.csv,161,build_date,date_format,08/08/2008,converted to 2008-08-08,LOW
+754,finished_products.csv,162,build_date,date_format,08/08/2008,converted to 2008-08-08,LOW
+755,finished_products.csv,167,build_date,date_format,09/08/2008,converted to 2008-08-09,LOW
+756,finished_products.csv,171,serial_no,serial_format,sn800170,standardised to SN-800170,LOW
+757,finished_products.csv,174,build_date,date_format,09/08/2008,converted to 2008-08-09,LOW
+758,finished_products.csv,175,build_date,date_format,09-Aug-2008,converted to 2008-08-09,LOW
+759,finished_products.csv,179,build_date,date_format,09-Aug-2008,converted to 2008-08-09,LOW
+760,finished_products.csv,180,serial_no,serial_format,sn800179,standardised to SN-800179,LOW
+761,finished_products.csv,180,build_date,date_format,10/08/2008,converted to 2008-08-10,LOW
+762,finished_products.csv,183,build_date,date_format,10/08/2008,converted to 2008-08-10,LOW
+763,finished_products.csv,184,build_date,date_format,10/08/2008,converted to 2008-08-10,LOW
+764,finished_products.csv,186,serial_no,serial_format,sn800185,standardised to SN-800185,LOW
+765,finished_products.csv,189,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+766,finished_products.csv,190,build_date,date_format,10/08/2008,converted to 2008-08-10,LOW
+767,finished_products.csv,192,build_date,date_format,11/08/2008,converted to 2008-08-11,LOW
+768,finished_products.csv,195,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+769,finished_products.csv,196,build_date,date_format,11-Aug-2008,converted to 2008-08-11,LOW
+770,finished_products.csv,200,build_date,date_format,12-Aug-2008,converted to 2008-08-12,LOW
+771,finished_products.csv,202,build_date,date_format,13/08/2008,converted to 2008-08-13,LOW
+772,finished_products.csv,207,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+773,finished_products.csv,208,build_date,date_format,15-Aug-2008,converted to 2008-08-15,LOW
+774,finished_products.csv,212,build_date,date_format,15-Aug-2008,converted to 2008-08-15,LOW
+775,finished_products.csv,213,batch_id,missing_batch_id,,product cannot be traced to a batch,HIGH
+776,finished_products.csv,213,build_date,date_format,15/08/2008,converted to 2008-08-15,LOW
+777,finished_products.csv,217,build_date,date_format,16/08/2008,converted to 2008-08-16,LOW
+778,finished_products.csv,219,build_date,date_format,16-Aug-2008,converted to 2008-08-16,LOW
+779,finished_products.csv,222,serial_no,serial_format,sn800221,standardised to SN-800221,LOW
+780,finished_products.csv,223,build_date,date_format,16/08/2008,converted to 2008-08-16,LOW
+781,finished_products.csv,225,build_date,date_format,16-Aug-2008,converted to 2008-08-16,LOW
+782,finished_products.csv,227,serial_no,serial_format,sn800226,standardised to SN-800226,LOW
+783,finished_products.csv,227,build_date,date_format,17-Aug-2008,converted to 2008-08-17,LOW
+784,finished_products.csv,230,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+785,finished_products.csv,231,build_date,date_format,17-Aug-2008,converted to 2008-08-17,LOW
+786,finished_products.csv,235,serial_no,serial_format,sn800234,standardised to SN-800234,LOW
+787,finished_products.csv,235,build_date,date_format,17/08/2008,converted to 2008-08-17,LOW
+788,finished_products.csv,236,build_date,date_format,17/08/2008,converted to 2008-08-17,LOW
+789,finished_products.csv,238,serial_no,serial_format,sn800237,standardised to SN-800237,LOW
+790,finished_products.csv,240,build_date,date_format,17/08/2008,converted to 2008-08-17,LOW
+791,finished_products.csv,243,build_date,date_format,18/08/2008,converted to 2008-08-18,LOW
+792,finished_products.csv,244,build_date,date_format,18-Aug-2008,converted to 2008-08-18,LOW
+793,finished_products.csv,245,build_date,date_format,18/08/2008,converted to 2008-08-18,LOW
+794,finished_products.csv,248,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+795,finished_products.csv,248,build_date,date_format,18-Aug-2008,converted to 2008-08-18,LOW
+796,finished_products.csv,258,build_date,date_format,18-Aug-2008,converted to 2008-08-18,LOW
+797,finished_products.csv,260,build_date,date_format,18-Aug-2008,converted to 2008-08-18,LOW
+798,finished_products.csv,267,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+799,finished_products.csv,269,build_date,date_format,18-Aug-2008,converted to 2008-08-18,LOW
+800,finished_products.csv,271,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+801,finished_products.csv,271,build_date,date_format,18-Aug-2008,converted to 2008-08-18,LOW
+802,finished_products.csv,272,build_date,date_format,18-Aug-2008,converted to 2008-08-18,LOW
+803,finished_products.csv,278,build_date,date_format,18/08/2008,converted to 2008-08-18,LOW
+804,finished_products.csv,281,build_date,date_format,18/08/2008,converted to 2008-08-18,LOW
+805,finished_products.csv,283,build_date,date_format,19/08/2008,converted to 2008-08-19,LOW
+806,finished_products.csv,284,serial_no,serial_format,sn800283,standardised to SN-800283,LOW
+807,finished_products.csv,284,build_date,date_format,19-Aug-2008,converted to 2008-08-19,LOW
+808,finished_products.csv,286,build_date,date_format,19/08/2008,converted to 2008-08-19,LOW
+809,finished_products.csv,287,build_date,date_format,19-Aug-2008,converted to 2008-08-19,LOW
+810,finished_products.csv,288,build_date,date_format,19-Aug-2008,converted to 2008-08-19,LOW
+811,finished_products.csv,295,build_date,date_format,19/08/2008,converted to 2008-08-19,LOW
+812,finished_products.csv,296,build_date,date_format,19/08/2008,converted to 2008-08-19,LOW
+813,finished_products.csv,297,serial_no,serial_format,sn800296,standardised to SN-800296,LOW
+814,finished_products.csv,298,build_date,date_format,19-Aug-2008,converted to 2008-08-19,LOW
+815,finished_products.csv,302,batch_id,unknown_batch_id,FB-1099,batch not in production records,HIGH
+816,finished_products.csv,304,build_date,date_format,19/08/2008,converted to 2008-08-19,LOW
+817,finished_products.csv,308,build_date,date_format,19-Aug-2008,converted to 2008-08-19,LOW
+818,finished_products.csv,312,build_date,date_format,19/08/2008,converted to 2008-08-19,LOW
+819,finished_products.csv,313,build_date,date_format,19-Aug-2008,converted to 2008-08-19,LOW
+820,finished_products.csv,315,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+821,finished_products.csv,318,build_date,date_format,19-Aug-2008,converted to 2008-08-19,LOW
+822,finished_products.csv,319,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+823,finished_products.csv,319,build_date,date_format,20/08/2008,converted to 2008-08-20,LOW
+824,finished_products.csv,321,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+825,finished_products.csv,325,build_date,date_format,20-Aug-2008,converted to 2008-08-20,LOW
+826,finished_products.csv,326,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+827,finished_products.csv,327,serial_no,serial_format,sn800326,standardised to SN-800326,LOW
+828,finished_products.csv,327,build_date,date_format,20/08/2008,converted to 2008-08-20,LOW
+829,finished_products.csv,331,build_date,date_format,20-Aug-2008,converted to 2008-08-20,LOW
+830,finished_products.csv,334,build_date,date_format,20-Aug-2008,converted to 2008-08-20,LOW
+831,finished_products.csv,335,build_date,date_format,20/08/2008,converted to 2008-08-20,LOW
+832,finished_products.csv,338,build_date,date_format,20/08/2008,converted to 2008-08-20,LOW
+833,finished_products.csv,342,build_date,date_format,20/08/2008,converted to 2008-08-20,LOW
+834,finished_products.csv,344,build_date,date_format,20/08/2008,converted to 2008-08-20,LOW
+835,finished_products.csv,348,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+836,finished_products.csv,350,build_date,date_format,21-Aug-2008,converted to 2008-08-21,LOW
+837,finished_products.csv,351,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+838,finished_products.csv,358,build_date,date_format,21-Aug-2008,converted to 2008-08-21,LOW
+839,finished_products.csv,360,build_date,date_format,21/08/2008,converted to 2008-08-21,LOW
+840,finished_products.csv,362,build_date,date_format,21-Aug-2008,converted to 2008-08-21,LOW
+841,finished_products.csv,363,serial_no,serial_format,sn800362,standardised to SN-800362,LOW
+842,finished_products.csv,363,build_date,date_format,21-Aug-2008,converted to 2008-08-21,LOW
+843,finished_products.csv,364,build_date,date_format,21/08/2008,converted to 2008-08-21,LOW
+844,finished_products.csv,365,build_date,date_format,21/08/2008,converted to 2008-08-21,LOW
+845,finished_products.csv,366,build_date,date_format,21/08/2008,converted to 2008-08-21,LOW
+846,finished_products.csv,371,build_date,date_format,21/08/2008,converted to 2008-08-21,LOW
+847,finished_products.csv,374,build_date,date_format,21-Aug-2008,converted to 2008-08-21,LOW
+848,finished_products.csv,375,build_date,date_format,21/08/2008,converted to 2008-08-21,LOW
+849,finished_products.csv,376,build_date,date_format,21-Aug-2008,converted to 2008-08-21,LOW
+850,finished_products.csv,379,build_date,date_format,21-Aug-2008,converted to 2008-08-21,LOW
+851,finished_products.csv,381,build_date,date_format,21/08/2008,converted to 2008-08-21,LOW
+852,finished_products.csv,382,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+853,finished_products.csv,383,build_date,date_format,21/08/2008,converted to 2008-08-21,LOW
+854,finished_products.csv,386,build_date,date_format,21-Aug-2008,converted to 2008-08-21,LOW
+855,finished_products.csv,388,serial_no,serial_format,sn800387,standardised to SN-800387,LOW
+856,finished_products.csv,388,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+857,finished_products.csv,388,build_date,date_format,21/08/2008,converted to 2008-08-21,LOW
+858,finished_products.csv,389,build_date,date_format,21/08/2008,converted to 2008-08-21,LOW
+859,finished_products.csv,390,batch_id,missing_batch_id,,product cannot be traced to a batch,HIGH
+860,finished_products.csv,390,build_date,date_format,21-Aug-2008,converted to 2008-08-21,LOW
+861,finished_products.csv,396,build_date,date_format,22-Aug-2008,converted to 2008-08-22,LOW
+862,finished_products.csv,397,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+863,finished_products.csv,399,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+864,finished_products.csv,400,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+865,finished_products.csv,401,build_date,date_format,22/08/2008,converted to 2008-08-22,LOW
+866,finished_products.csv,404,build_date,date_format,22-Aug-2008,converted to 2008-08-22,LOW
+867,finished_products.csv,407,build_date,date_format,22-Aug-2008,converted to 2008-08-22,LOW
+868,finished_products.csv,408,build_date,date_format,22-Aug-2008,converted to 2008-08-22,LOW
+869,finished_products.csv,409,build_date,date_format,22/08/2008,converted to 2008-08-22,LOW
+870,finished_products.csv,410,build_date,date_format,22-Aug-2008,converted to 2008-08-22,LOW
+871,finished_products.csv,412,build_date,date_format,22/08/2008,converted to 2008-08-22,LOW
+872,finished_products.csv,414,build_date,date_format,22-Aug-2008,converted to 2008-08-22,LOW
+873,finished_products.csv,415,build_date,date_format,22-Aug-2008,converted to 2008-08-22,LOW
+874,finished_products.csv,419,build_date,date_format,22-Aug-2008,converted to 2008-08-22,LOW
+875,finished_products.csv,420,build_date,date_format,22-Aug-2008,converted to 2008-08-22,LOW
+876,finished_products.csv,422,serial_no,serial_format,sn800421,standardised to SN-800421,LOW
+877,finished_products.csv,426,build_date,date_format,22/08/2008,converted to 2008-08-22,LOW
+878,finished_products.csv,427,serial_no,serial_format,sn800426,standardised to SN-800426,LOW
+879,finished_products.csv,427,build_date,date_format,22/08/2008,converted to 2008-08-22,LOW
+880,finished_products.csv,429,build_date,date_format,22-Aug-2008,converted to 2008-08-22,LOW
+881,finished_products.csv,430,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+882,finished_products.csv,433,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+883,finished_products.csv,433,build_date,date_format,23-Aug-2008,converted to 2008-08-23,LOW
+884,finished_products.csv,438,build_date,date_format,23-Aug-2008,converted to 2008-08-23,LOW
+885,finished_products.csv,439,build_date,date_format,23/08/2008,converted to 2008-08-23,LOW
+886,finished_products.csv,440,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+887,finished_products.csv,441,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+888,finished_products.csv,443,build_date,date_format,23/08/2008,converted to 2008-08-23,LOW
+889,finished_products.csv,444,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+890,finished_products.csv,444,build_date,date_format,24/08/2008,converted to 2008-08-24,LOW
+891,finished_products.csv,445,build_date,date_format,24-Aug-2008,converted to 2008-08-24,LOW
+892,finished_products.csv,446,build_date,date_format,24/08/2008,converted to 2008-08-24,LOW
+893,finished_products.csv,450,build_date,date_format,24-Aug-2008,converted to 2008-08-24,LOW
+894,finished_products.csv,451,serial_no,serial_format,sn800450,standardised to SN-800450,LOW
+895,finished_products.csv,454,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+896,finished_products.csv,454,build_date,date_format,27-Aug-2008,converted to 2008-08-27,LOW
+897,finished_products.csv,456,build_date,date_format,27-Aug-2008,converted to 2008-08-27,LOW
+898,finished_products.csv,457,batch_id,missing_batch_id,,product cannot be traced to a batch,HIGH
+899,finished_products.csv,457,build_date,date_format,27-Aug-2008,converted to 2008-08-27,LOW
+900,finished_products.csv,460,build_date,date_format,28-Aug-2008,converted to 2008-08-28,LOW
+901,finished_products.csv,461,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+902,finished_products.csv,464,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+903,finished_products.csv,465,build_date,date_format,28/08/2008,converted to 2008-08-28,LOW
+904,finished_products.csv,471,serial_no,serial_format,sn800470,standardised to SN-800470,LOW
+905,finished_products.csv,472,batch_id,unknown_batch_id,FB-1099,batch not in production records,HIGH
+906,finished_products.csv,475,build_date,date_format,28-Aug-2008,converted to 2008-08-28,LOW
+907,finished_products.csv,476,serial_no,serial_format,sn800475,standardised to SN-800475,LOW
+908,finished_products.csv,476,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+909,finished_products.csv,478,build_date,date_format,28-Aug-2008,converted to 2008-08-28,LOW
+910,finished_products.csv,483,build_date,date_format,28/08/2008,converted to 2008-08-28,LOW
+911,finished_products.csv,485,build_date,date_format,28-Aug-2008,converted to 2008-08-28,LOW
+912,finished_products.csv,487,build_date,date_format,28/08/2008,converted to 2008-08-28,LOW
+913,finished_products.csv,490,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+914,finished_products.csv,490,build_date,date_format,28/08/2008,converted to 2008-08-28,LOW
+915,finished_products.csv,492,build_date,date_format,28-Aug-2008,converted to 2008-08-28,LOW
+916,finished_products.csv,493,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+917,finished_products.csv,494,build_date,date_format,28-Aug-2008,converted to 2008-08-28,LOW
+918,finished_products.csv,495,build_date,date_format,28-Aug-2008,converted to 2008-08-28,LOW
+919,finished_products.csv,498,build_date,date_format,28-Aug-2008,converted to 2008-08-28,LOW
+920,finished_products.csv,501,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+921,finished_products.csv,503,batch_id,missing_batch_id,,product cannot be traced to a batch,HIGH
+922,finished_products.csv,503,build_date,date_format,29-Aug-2008,converted to 2008-08-29,LOW
+923,finished_products.csv,504,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+924,finished_products.csv,507,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+925,finished_products.csv,507,build_date,date_format,29-Aug-2008,converted to 2008-08-29,LOW
+926,finished_products.csv,508,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+927,finished_products.csv,510,build_date,date_format,29-Aug-2008,converted to 2008-08-29,LOW
+928,finished_products.csv,511,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+929,finished_products.csv,512,build_date,date_format,29/08/2008,converted to 2008-08-29,LOW
+930,finished_products.csv,514,build_date,date_format,29/08/2008,converted to 2008-08-29,LOW
+931,finished_products.csv,515,build_date,date_format,29-Aug-2008,converted to 2008-08-29,LOW
+932,finished_products.csv,516,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+933,finished_products.csv,517,build_date,date_format,29-Aug-2008,converted to 2008-08-29,LOW
+934,finished_products.csv,518,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+935,finished_products.csv,520,build_date,date_format,29-Aug-2008,converted to 2008-08-29,LOW
+936,finished_products.csv,522,build_date,date_format,29/08/2008,converted to 2008-08-29,LOW
+937,finished_products.csv,528,build_date,date_format,29/08/2008,converted to 2008-08-29,LOW
+938,finished_products.csv,531,build_date,date_format,29-Aug-2008,converted to 2008-08-29,LOW
+939,finished_products.csv,532,serial_no,serial_format,sn800531,standardised to SN-800531,LOW
+940,finished_products.csv,532,build_date,date_format,29-Aug-2008,converted to 2008-08-29,LOW
+941,finished_products.csv,534,build_date,date_format,29-Aug-2008,converted to 2008-08-29,LOW
+942,finished_products.csv,535,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+943,finished_products.csv,535,build_date,date_format,29-Aug-2008,converted to 2008-08-29,LOW
+944,finished_products.csv,538,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+945,finished_products.csv,539,build_date,date_format,29-Aug-2008,converted to 2008-08-29,LOW
+946,finished_products.csv,540,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+947,finished_products.csv,540,build_date,date_format,29/08/2008,converted to 2008-08-29,LOW
+948,finished_products.csv,541,serial_no,serial_format,sn800540,standardised to SN-800540,LOW
+949,finished_products.csv,541,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+950,finished_products.csv,542,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+951,finished_products.csv,545,build_date,date_format,29/08/2008,converted to 2008-08-29,LOW
+952,finished_products.csv,546,build_date,date_format,29-Aug-2008,converted to 2008-08-29,LOW
+953,finished_products.csv,547,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+954,finished_products.csv,548,build_date,date_format,29/08/2008,converted to 2008-08-29,LOW
+955,finished_products.csv,549,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+956,finished_products.csv,551,serial_no,serial_format,sn800550,standardised to SN-800550,LOW
+957,finished_products.csv,551,build_date,date_format,29/08/2008,converted to 2008-08-29,LOW
+958,finished_products.csv,552,build_date,date_format,29-Aug-2008,converted to 2008-08-29,LOW
+959,finished_products.csv,554,serial_no,serial_format,sn800553,standardised to SN-800553,LOW
+960,finished_products.csv,557,build_date,date_format,30/08/2008,converted to 2008-08-30,LOW
+961,finished_products.csv,558,build_date,date_format,30-Aug-2008,converted to 2008-08-30,LOW
+962,finished_products.csv,560,build_date,date_format,30/08/2008,converted to 2008-08-30,LOW
+963,finished_products.csv,561,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+964,finished_products.csv,562,batch_id,missing_batch_id,,product cannot be traced to a batch,HIGH
+965,finished_products.csv,563,build_date,date_format,30-Aug-2008,converted to 2008-08-30,LOW
+966,finished_products.csv,567,build_date,date_format,30/08/2008,converted to 2008-08-30,LOW
+967,finished_products.csv,571,build_date,date_format,30-Aug-2008,converted to 2008-08-30,LOW
+968,finished_products.csv,572,build_date,date_format,30-Aug-2008,converted to 2008-08-30,LOW
+969,finished_products.csv,573,build_date,date_format,30-Aug-2008,converted to 2008-08-30,LOW
+970,finished_products.csv,575,build_date,date_format,30-Aug-2008,converted to 2008-08-30,LOW
+971,finished_products.csv,576,build_date,date_format,30/08/2008,converted to 2008-08-30,LOW
+972,finished_products.csv,578,serial_no,serial_format,sn800577,standardised to SN-800577,LOW
+973,finished_products.csv,581,serial_no,serial_format,sn800580,standardised to SN-800580,LOW
+974,finished_products.csv,582,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+975,finished_products.csv,584,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+976,finished_products.csv,584,build_date,date_format,30-Aug-2008,converted to 2008-08-30,LOW
+977,finished_products.csv,585,build_date,date_format,30-Aug-2008,converted to 2008-08-30,LOW
+978,finished_products.csv,591,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+979,finished_products.csv,592,batch_id,missing_batch_id,,product cannot be traced to a batch,HIGH
+980,finished_products.csv,595,serial_no,serial_format,sn800594,standardised to SN-800594,LOW
+981,finished_products.csv,595,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+982,finished_products.csv,598,build_date,date_format,30-Aug-2008,converted to 2008-08-30,LOW
+983,finished_products.csv,599,build_date,date_format,30/08/2008,converted to 2008-08-30,LOW
+984,finished_products.csv,600,build_date,date_format,30-Aug-2008,converted to 2008-08-30,LOW
+985,finished_products.csv,603,build_date,date_format,31-Aug-2008,converted to 2008-08-31,LOW
+986,finished_products.csv,608,build_date,date_format,31-Aug-2008,converted to 2008-08-31,LOW
+987,finished_products.csv,613,build_date,date_format,31-Aug-2008,converted to 2008-08-31,LOW
+988,finished_products.csv,614,build_date,date_format,31-Aug-2008,converted to 2008-08-31,LOW
+989,finished_products.csv,615,build_date,date_format,31/08/2008,converted to 2008-08-31,LOW
+990,finished_products.csv,618,serial_no,serial_format,sn800617,standardised to SN-800617,LOW
+991,finished_products.csv,618,build_date,date_format,31-Aug-2008,converted to 2008-08-31,LOW
+992,finished_products.csv,620,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+993,finished_products.csv,622,build_date,date_format,01/09/2008,converted to 2008-09-01,LOW
+994,finished_products.csv,624,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+995,finished_products.csv,624,build_date,date_format,01-Sep-2008,converted to 2008-09-01,LOW
+996,finished_products.csv,629,serial_no,serial_format,sn800628,standardised to SN-800628,LOW
+997,finished_products.csv,629,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+998,finished_products.csv,631,serial_no,serial_format,sn800630,standardised to SN-800630,LOW
+999,finished_products.csv,633,build_date,date_format,01-Sep-2008,converted to 2008-09-01,LOW
+1000,finished_products.csv,635,build_date,date_format,01/09/2008,converted to 2008-09-01,LOW
+1001,finished_products.csv,638,build_date,date_format,01/09/2008,converted to 2008-09-01,LOW
+1002,finished_products.csv,639,build_date,date_format,01/09/2008,converted to 2008-09-01,LOW
+1003,finished_products.csv,640,build_date,date_format,01-Sep-2008,converted to 2008-09-01,LOW
+1004,finished_products.csv,644,build_date,date_format,01/09/2008,converted to 2008-09-01,LOW
+1005,finished_products.csv,650,build_date,date_format,02-Sep-2008,converted to 2008-09-02,LOW
+1006,finished_products.csv,653,build_date,date_format,02/09/2008,converted to 2008-09-02,LOW
+1007,finished_products.csv,656,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1008,finished_products.csv,656,build_date,date_format,02-Sep-2008,converted to 2008-09-02,LOW
+1009,finished_products.csv,659,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1010,finished_products.csv,659,build_date,date_format,02-Sep-2008,converted to 2008-09-02,LOW
+1011,finished_products.csv,660,build_date,date_format,02/09/2008,converted to 2008-09-02,LOW
+1012,finished_products.csv,661,build_date,date_format,02/09/2008,converted to 2008-09-02,LOW
+1013,finished_products.csv,663,build_date,date_format,02-Sep-2008,converted to 2008-09-02,LOW
+1014,finished_products.csv,664,build_date,date_format,02/09/2008,converted to 2008-09-02,LOW
+1015,finished_products.csv,665,build_date,date_format,02/09/2008,converted to 2008-09-02,LOW
+1016,finished_products.csv,667,serial_no,serial_format,sn800666,standardised to SN-800666,LOW
+1017,finished_products.csv,667,build_date,date_format,02/09/2008,converted to 2008-09-02,LOW
+1018,finished_products.csv,668,build_date,date_format,02-Sep-2008,converted to 2008-09-02,LOW
+1019,finished_products.csv,673,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1020,finished_products.csv,673,build_date,date_format,02-Sep-2008,converted to 2008-09-02,LOW
+1021,finished_products.csv,678,build_date,date_format,02/09/2008,converted to 2008-09-02,LOW
+1022,finished_products.csv,679,build_date,date_format,02-Sep-2008,converted to 2008-09-02,LOW
+1023,finished_products.csv,680,build_date,date_format,02-Sep-2008,converted to 2008-09-02,LOW
+1024,finished_products.csv,681,build_date,date_format,02-Sep-2008,converted to 2008-09-02,LOW
+1025,finished_products.csv,683,serial_no,serial_format,sn800682,standardised to SN-800682,LOW
+1026,finished_products.csv,684,build_date,date_format,02/09/2008,converted to 2008-09-02,LOW
+1027,finished_products.csv,686,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1028,finished_products.csv,686,build_date,date_format,02-Sep-2008,converted to 2008-09-02,LOW
+1029,finished_products.csv,688,build_date,date_format,02/09/2008,converted to 2008-09-02,LOW
+1030,finished_products.csv,690,build_date,date_format,02/09/2008,converted to 2008-09-02,LOW
+1031,finished_products.csv,691,build_date,date_format,02-Sep-2008,converted to 2008-09-02,LOW
+1032,finished_products.csv,697,build_date,date_format,02-Sep-2008,converted to 2008-09-02,LOW
+1033,finished_products.csv,700,build_date,date_format,02/09/2008,converted to 2008-09-02,LOW
+1034,finished_products.csv,701,build_date,date_format,02-Sep-2008,converted to 2008-09-02,LOW
+1035,finished_products.csv,702,build_date,date_format,02-Sep-2008,converted to 2008-09-02,LOW
+1036,finished_products.csv,703,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1037,finished_products.csv,711,build_date,date_format,03-Sep-2008,converted to 2008-09-03,LOW
+1038,finished_products.csv,716,serial_no,serial_format,sn800715,standardised to SN-800715,LOW
+1039,finished_products.csv,716,build_date,date_format,03-Sep-2008,converted to 2008-09-03,LOW
+1040,finished_products.csv,717,build_date,date_format,03-Sep-2008,converted to 2008-09-03,LOW
+1041,finished_products.csv,718,build_date,date_format,03/09/2008,converted to 2008-09-03,LOW
+1042,finished_products.csv,723,build_date,date_format,04/09/2008,converted to 2008-09-04,LOW
+1043,finished_products.csv,732,build_date,date_format,04-Sep-2008,converted to 2008-09-04,LOW
+1044,finished_products.csv,733,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1045,finished_products.csv,733,build_date,date_format,04/09/2008,converted to 2008-09-04,LOW
+1046,finished_products.csv,735,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1047,finished_products.csv,737,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1048,finished_products.csv,739,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1049,finished_products.csv,740,build_date,date_format,07-Sep-2008,converted to 2008-09-07,LOW
+1050,finished_products.csv,741,serial_no,serial_format,sn800740,standardised to SN-800740,LOW
+1051,finished_products.csv,742,build_date,date_format,07-Sep-2008,converted to 2008-09-07,LOW
+1052,finished_products.csv,744,build_date,date_format,07-Sep-2008,converted to 2008-09-07,LOW
+1053,finished_products.csv,746,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1054,finished_products.csv,748,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1055,finished_products.csv,748,build_date,date_format,07-Sep-2008,converted to 2008-09-07,LOW
+1056,finished_products.csv,749,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1057,finished_products.csv,753,build_date,date_format,08-Sep-2008,converted to 2008-09-08,LOW
+1058,finished_products.csv,754,build_date,date_format,08-Sep-2008,converted to 2008-09-08,LOW
+1059,finished_products.csv,756,build_date,date_format,08-Sep-2008,converted to 2008-09-08,LOW
+1060,finished_products.csv,757,build_date,date_format,08-Sep-2008,converted to 2008-09-08,LOW
+1061,finished_products.csv,762,build_date,date_format,08/09/2008,converted to 2008-09-08,LOW
+1062,finished_products.csv,766,build_date,date_format,08/09/2008,converted to 2008-09-08,LOW
+1063,finished_products.csv,768,build_date,date_format,08-Sep-2008,converted to 2008-09-08,LOW
+1064,finished_products.csv,772,build_date,date_format,09-Sep-2008,converted to 2008-09-09,LOW
+1065,finished_products.csv,774,build_date,date_format,10-Sep-2008,converted to 2008-09-10,LOW
+1066,finished_products.csv,775,build_date,date_format,10/09/2008,converted to 2008-09-10,LOW
+1067,finished_products.csv,777,build_date,date_format,10-Sep-2008,converted to 2008-09-10,LOW
+1068,finished_products.csv,779,build_date,date_format,10/09/2008,converted to 2008-09-10,LOW
+1069,finished_products.csv,782,serial_no,serial_format,sn800781,standardised to SN-800781,LOW
+1070,finished_products.csv,782,build_date,date_format,11-Sep-2008,converted to 2008-09-11,LOW
+1071,finished_products.csv,783,build_date,date_format,11-Sep-2008,converted to 2008-09-11,LOW
+1072,finished_products.csv,789,build_date,date_format,11/09/2008,converted to 2008-09-11,LOW
+1073,finished_products.csv,791,build_date,date_format,11-Sep-2008,converted to 2008-09-11,LOW
+1074,finished_products.csv,794,build_date,date_format,11-Sep-2008,converted to 2008-09-11,LOW
+1075,finished_products.csv,795,build_date,date_format,11/09/2008,converted to 2008-09-11,LOW
+1076,finished_products.csv,796,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1077,finished_products.csv,801,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1078,finished_products.csv,801,build_date,date_format,12/09/2008,converted to 2008-09-12,LOW
+1079,finished_products.csv,802,build_date,date_format,12-Sep-2008,converted to 2008-09-12,LOW
+1080,finished_products.csv,803,build_date,date_format,12/09/2008,converted to 2008-09-12,LOW
+1081,finished_products.csv,808,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1082,finished_products.csv,809,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1083,finished_products.csv,809,build_date,date_format,12/09/2008,converted to 2008-09-12,LOW
+1084,finished_products.csv,810,build_date,date_format,12-Sep-2008,converted to 2008-09-12,LOW
+1085,finished_products.csv,813,build_date,date_format,12/09/2008,converted to 2008-09-12,LOW
+1086,finished_products.csv,819,build_date,date_format,12/09/2008,converted to 2008-09-12,LOW
+1087,finished_products.csv,820,build_date,date_format,12/09/2008,converted to 2008-09-12,LOW
+1088,finished_products.csv,822,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1089,finished_products.csv,824,build_date,date_format,13/09/2008,converted to 2008-09-13,LOW
+1090,finished_products.csv,825,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1091,finished_products.csv,826,build_date,date_format,13-Sep-2008,converted to 2008-09-13,LOW
+1092,finished_products.csv,828,build_date,date_format,13-Sep-2008,converted to 2008-09-13,LOW
+1093,finished_products.csv,829,build_date,date_format,13-Sep-2008,converted to 2008-09-13,LOW
+1094,finished_products.csv,830,build_date,date_format,13-Sep-2008,converted to 2008-09-13,LOW
+1095,finished_products.csv,834,serial_no,serial_format,sn800833,standardised to SN-800833,LOW
+1096,finished_products.csv,834,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1097,finished_products.csv,835,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1098,finished_products.csv,838,build_date,date_format,14-Sep-2008,converted to 2008-09-14,LOW
+1099,finished_products.csv,842,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1100,finished_products.csv,843,build_date,date_format,14/09/2008,converted to 2008-09-14,LOW
+1101,finished_products.csv,844,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1102,finished_products.csv,847,build_date,date_format,14/09/2008,converted to 2008-09-14,LOW
+1103,finished_products.csv,848,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1104,finished_products.csv,849,build_date,date_format,15/09/2008,converted to 2008-09-15,LOW
+1105,finished_products.csv,850,build_date,date_format,15/09/2008,converted to 2008-09-15,LOW
+1106,finished_products.csv,851,build_date,date_format,15-Sep-2008,converted to 2008-09-15,LOW
+1107,finished_products.csv,852,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1108,finished_products.csv,852,build_date,date_format,15/09/2008,converted to 2008-09-15,LOW
+1109,finished_products.csv,853,build_date,date_format,15-Sep-2008,converted to 2008-09-15,LOW
+1110,finished_products.csv,855,build_date,date_format,15-Sep-2008,converted to 2008-09-15,LOW
+1111,finished_products.csv,868,build_date,date_format,16/09/2008,converted to 2008-09-16,LOW
+1112,finished_products.csv,869,build_date,date_format,16/09/2008,converted to 2008-09-16,LOW
+1113,finished_products.csv,872,build_date,date_format,17-Sep-2008,converted to 2008-09-17,LOW
+1114,finished_products.csv,875,build_date,date_format,17/09/2008,converted to 2008-09-17,LOW
+1115,finished_products.csv,876,build_date,date_format,17-Sep-2008,converted to 2008-09-17,LOW
+1116,finished_products.csv,880,serial_no,serial_format,sn800879,standardised to SN-800879,LOW
+1117,finished_products.csv,880,build_date,date_format,18-Sep-2008,converted to 2008-09-18,LOW
+1118,finished_products.csv,882,build_date,date_format,18-Sep-2008,converted to 2008-09-18,LOW
+1119,finished_products.csv,887,build_date,date_format,18-Sep-2008,converted to 2008-09-18,LOW
+1120,finished_products.csv,890,build_date,date_format,18-Sep-2008,converted to 2008-09-18,LOW
+1121,finished_products.csv,891,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1122,finished_products.csv,894,serial_no,serial_format,sn800893,standardised to SN-800893,LOW
+1123,finished_products.csv,896,build_date,date_format,19-Sep-2008,converted to 2008-09-19,LOW
+1124,finished_products.csv,901,build_date,date_format,19/09/2008,converted to 2008-09-19,LOW
+1125,finished_products.csv,902,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1126,finished_products.csv,902,build_date,date_format,19/09/2008,converted to 2008-09-19,LOW
+1127,finished_products.csv,905,build_date,date_format,19/09/2008,converted to 2008-09-19,LOW
+1128,finished_products.csv,907,build_date,date_format,19-Sep-2008,converted to 2008-09-19,LOW
+1129,finished_products.csv,911,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1130,finished_products.csv,914,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1131,finished_products.csv,915,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1132,finished_products.csv,917,build_date,date_format,19-Sep-2008,converted to 2008-09-19,LOW
+1133,finished_products.csv,918,build_date,date_format,19-Sep-2008,converted to 2008-09-19,LOW
+1134,finished_products.csv,921,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1135,finished_products.csv,921,build_date,date_format,19-Sep-2008,converted to 2008-09-19,LOW
+1136,finished_products.csv,922,serial_no,serial_format,sn800921,standardised to SN-800921,LOW
+1137,finished_products.csv,922,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1138,finished_products.csv,922,build_date,date_format,19/09/2008,converted to 2008-09-19,LOW
+1139,finished_products.csv,924,build_date,date_format,19/09/2008,converted to 2008-09-19,LOW
+1140,finished_products.csv,927,build_date,date_format,19-Sep-2008,converted to 2008-09-19,LOW
+1141,finished_products.csv,929,serial_no,serial_format,sn800928,standardised to SN-800928,LOW
+1142,finished_products.csv,937,serial_no,serial_format,sn800936,standardised to SN-800936,LOW
+1143,finished_products.csv,940,build_date,date_format,20-Sep-2008,converted to 2008-09-20,LOW
+1144,finished_products.csv,941,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1145,finished_products.csv,941,build_date,date_format,20-Sep-2008,converted to 2008-09-20,LOW
+1146,finished_products.csv,945,build_date,date_format,20-Sep-2008,converted to 2008-09-20,LOW
+1147,finished_products.csv,947,serial_no,serial_format,sn800946,standardised to SN-800946,LOW
+1148,finished_products.csv,948,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1149,finished_products.csv,949,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1150,finished_products.csv,950,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1151,finished_products.csv,950,build_date,date_format,20-Sep-2008,converted to 2008-09-20,LOW
+1152,finished_products.csv,952,build_date,date_format,20-Sep-2008,converted to 2008-09-20,LOW
+1153,finished_products.csv,955,serial_no,serial_format,sn800954,standardised to SN-800954,LOW
+1154,finished_products.csv,958,build_date,date_format,20-Sep-2008,converted to 2008-09-20,LOW
+1155,finished_products.csv,960,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1156,finished_products.csv,960,build_date,date_format,20/09/2008,converted to 2008-09-20,LOW
+1157,finished_products.csv,962,build_date,date_format,20-Sep-2008,converted to 2008-09-20,LOW
+1158,finished_products.csv,963,serial_no,serial_format,sn800962,standardised to SN-800962,LOW
+1159,finished_products.csv,964,build_date,date_format,20-Sep-2008,converted to 2008-09-20,LOW
+1160,finished_products.csv,965,build_date,date_format,20-Sep-2008,converted to 2008-09-20,LOW
+1161,finished_products.csv,968,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1162,finished_products.csv,971,build_date,date_format,21/09/2008,converted to 2008-09-21,LOW
+1163,finished_products.csv,973,build_date,date_format,21-Sep-2008,converted to 2008-09-21,LOW
+1164,finished_products.csv,975,build_date,date_format,21-Sep-2008,converted to 2008-09-21,LOW
+1165,finished_products.csv,978,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1166,finished_products.csv,978,build_date,date_format,21-Sep-2008,converted to 2008-09-21,LOW
+1167,finished_products.csv,980,serial_no,serial_format,sn800979,standardised to SN-800979,LOW
+1168,finished_products.csv,982,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1169,finished_products.csv,982,build_date,date_format,21-Sep-2008,converted to 2008-09-21,LOW
+1170,finished_products.csv,983,build_date,date_format,21/09/2008,converted to 2008-09-21,LOW
+1171,finished_products.csv,985,serial_no,serial_format,sn800984,standardised to SN-800984,LOW
+1172,finished_products.csv,991,serial_no,serial_format,sn800990,standardised to SN-800990,LOW
+1173,finished_products.csv,991,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1174,finished_products.csv,992,build_date,date_format,21/09/2008,converted to 2008-09-21,LOW
+1175,finished_products.csv,994,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1176,finished_products.csv,994,build_date,date_format,21-Sep-2008,converted to 2008-09-21,LOW
+1177,finished_products.csv,996,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1178,finished_products.csv,996,build_date,date_format,21/09/2008,converted to 2008-09-21,LOW
+1179,finished_products.csv,998,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1180,finished_products.csv,1000,build_date,date_format,21/09/2008,converted to 2008-09-21,LOW
+1181,finished_products.csv,1003,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1182,finished_products.csv,1004,build_date,date_format,22-Sep-2008,converted to 2008-09-22,LOW
+1183,finished_products.csv,1005,build_date,date_format,22-Sep-2008,converted to 2008-09-22,LOW
+1184,finished_products.csv,1006,build_date,date_format,22-Sep-2008,converted to 2008-09-22,LOW
+1185,finished_products.csv,1007,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1186,finished_products.csv,1008,build_date,date_format,22-Sep-2008,converted to 2008-09-22,LOW
+1187,finished_products.csv,1011,build_date,date_format,22/09/2008,converted to 2008-09-22,LOW
+1188,finished_products.csv,1013,build_date,date_format,22/09/2008,converted to 2008-09-22,LOW
+1189,finished_products.csv,1014,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1190,finished_products.csv,1018,build_date,date_format,22-Sep-2008,converted to 2008-09-22,LOW
+1191,finished_products.csv,1029,build_date,date_format,23/09/2008,converted to 2008-09-23,LOW
+1192,finished_products.csv,1031,build_date,date_format,23/09/2008,converted to 2008-09-23,LOW
+1193,finished_products.csv,1033,build_date,date_format,23/09/2008,converted to 2008-09-23,LOW
+1194,finished_products.csv,1036,build_date,date_format,23-Sep-2008,converted to 2008-09-23,LOW
+1195,finished_products.csv,1037,build_date,date_format,23-Sep-2008,converted to 2008-09-23,LOW
+1196,finished_products.csv,1039,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1197,finished_products.csv,1039,build_date,date_format,23/09/2008,converted to 2008-09-23,LOW
+1198,finished_products.csv,1041,build_date,date_format,23/09/2008,converted to 2008-09-23,LOW
+1199,finished_products.csv,1042,build_date,date_format,23-Sep-2008,converted to 2008-09-23,LOW
+1200,finished_products.csv,1044,build_date,date_format,23-Sep-2008,converted to 2008-09-23,LOW
+1201,finished_products.csv,1048,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1202,finished_products.csv,1048,build_date,date_format,24/09/2008,converted to 2008-09-24,LOW
+1203,finished_products.csv,1054,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1204,finished_products.csv,1054,build_date,date_format,24-Sep-2008,converted to 2008-09-24,LOW
+1205,finished_products.csv,1055,build_date,date_format,24-Sep-2008,converted to 2008-09-24,LOW
+1206,finished_products.csv,1057,build_date,date_format,24-Sep-2008,converted to 2008-09-24,LOW
+1207,finished_products.csv,1063,build_date,date_format,24/09/2008,converted to 2008-09-24,LOW
+1208,finished_products.csv,1064,build_date,date_format,24/09/2008,converted to 2008-09-24,LOW
+1209,finished_products.csv,1069,build_date,date_format,24-Sep-2008,converted to 2008-09-24,LOW
+1210,finished_products.csv,1070,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1211,finished_products.csv,1071,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1212,finished_products.csv,1072,serial_no,serial_format,sn801071,standardised to SN-801071,LOW
+1213,finished_products.csv,1076,build_date,date_format,25-Sep-2008,converted to 2008-09-25,LOW
+1214,finished_products.csv,1078,build_date,date_format,25/09/2008,converted to 2008-09-25,LOW
+1215,finished_products.csv,1080,build_date,date_format,25/09/2008,converted to 2008-09-25,LOW
+1216,finished_products.csv,1082,build_date,date_format,25-Sep-2008,converted to 2008-09-25,LOW
+1217,finished_products.csv,1083,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1218,finished_products.csv,1083,build_date,date_format,25-Sep-2008,converted to 2008-09-25,LOW
+1219,finished_products.csv,1085,serial_no,serial_format,sn801084,standardised to SN-801084,LOW
+1220,finished_products.csv,1085,build_date,date_format,25-Sep-2008,converted to 2008-09-25,LOW
+1221,finished_products.csv,1087,build_date,date_format,25-Sep-2008,converted to 2008-09-25,LOW
+1222,finished_products.csv,1088,build_date,date_format,25-Sep-2008,converted to 2008-09-25,LOW
+1223,finished_products.csv,1089,build_date,date_format,25/09/2008,converted to 2008-09-25,LOW
+1224,finished_products.csv,1090,build_date,date_format,25/09/2008,converted to 2008-09-25,LOW
+1225,finished_products.csv,1091,build_date,date_format,25/09/2008,converted to 2008-09-25,LOW
+1226,finished_products.csv,1092,build_date,date_format,25/09/2008,converted to 2008-09-25,LOW
+1227,finished_products.csv,1094,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1228,finished_products.csv,1094,build_date,date_format,25/09/2008,converted to 2008-09-25,LOW
+1229,finished_products.csv,1105,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1230,finished_products.csv,1105,build_date,date_format,26/09/2008,converted to 2008-09-26,LOW
+1231,finished_products.csv,1106,build_date,date_format,26/09/2008,converted to 2008-09-26,LOW
+1232,finished_products.csv,1110,build_date,date_format,26-Sep-2008,converted to 2008-09-26,LOW
+1233,finished_products.csv,1111,build_date,date_format,26-Sep-2008,converted to 2008-09-26,LOW
+1234,finished_products.csv,1115,build_date,date_format,26/09/2008,converted to 2008-09-26,LOW
+1235,finished_products.csv,1116,serial_no,serial_format,sn801115,standardised to SN-801115,LOW
+1236,finished_products.csv,1116,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1237,finished_products.csv,1119,build_date,date_format,27-Sep-2008,converted to 2008-09-27,LOW
+1238,finished_products.csv,1120,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1239,finished_products.csv,1123,build_date,date_format,27-Sep-2008,converted to 2008-09-27,LOW
+1240,finished_products.csv,1124,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1241,finished_products.csv,1126,build_date,date_format,27-Sep-2008,converted to 2008-09-27,LOW
+1242,finished_products.csv,1128,build_date,date_format,27/09/2008,converted to 2008-09-27,LOW
+1243,finished_products.csv,1131,build_date,date_format,27-Sep-2008,converted to 2008-09-27,LOW
+1244,finished_products.csv,1132,build_date,date_format,27-Sep-2008,converted to 2008-09-27,LOW
+1245,finished_products.csv,1133,serial_no,serial_format,sn801132,standardised to SN-801132,LOW
+1246,finished_products.csv,1133,build_date,date_format,27-Sep-2008,converted to 2008-09-27,LOW
+1247,finished_products.csv,1134,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1248,finished_products.csv,1135,build_date,date_format,27-Sep-2008,converted to 2008-09-27,LOW
+1249,finished_products.csv,1138,build_date,date_format,27/09/2008,converted to 2008-09-27,LOW
+1250,finished_products.csv,1140,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1251,finished_products.csv,1140,build_date,date_format,27-Sep-2008,converted to 2008-09-27,LOW
+1252,finished_products.csv,1141,serial_no,serial_format,sn801140,standardised to SN-801140,LOW
+1253,finished_products.csv,1141,build_date,date_format,27-Sep-2008,converted to 2008-09-27,LOW
+1254,finished_products.csv,1142,build_date,date_format,27/09/2008,converted to 2008-09-27,LOW
+1255,finished_products.csv,1143,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1256,finished_products.csv,1144,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1257,finished_products.csv,1146,build_date,date_format,28/09/2008,converted to 2008-09-28,LOW
+1258,finished_products.csv,1147,build_date,date_format,28-Sep-2008,converted to 2008-09-28,LOW
+1259,finished_products.csv,1148,build_date,date_format,28-Sep-2008,converted to 2008-09-28,LOW
+1260,finished_products.csv,1149,serial_no,serial_format,sn801148,standardised to SN-801148,LOW
+1261,finished_products.csv,1155,build_date,date_format,28/09/2008,converted to 2008-09-28,LOW
+1262,finished_products.csv,1159,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1263,finished_products.csv,1165,build_date,date_format,28-Sep-2008,converted to 2008-09-28,LOW
+1264,finished_products.csv,1168,build_date,date_format,29/09/2008,converted to 2008-09-29,LOW
+1265,finished_products.csv,1170,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1266,finished_products.csv,1171,serial_no,serial_format,sn801170,standardised to SN-801170,LOW
+1267,finished_products.csv,1172,build_date,date_format,29/09/2008,converted to 2008-09-29,LOW
+1268,finished_products.csv,1173,build_date,date_format,29-Sep-2008,converted to 2008-09-29,LOW
+1269,finished_products.csv,1174,build_date,date_format,29/09/2008,converted to 2008-09-29,LOW
+1270,finished_products.csv,1175,build_date,date_format,29/09/2008,converted to 2008-09-29,LOW
+1271,finished_products.csv,1176,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1272,finished_products.csv,1178,build_date,date_format,29/09/2008,converted to 2008-09-29,LOW
+1273,finished_products.csv,1181,build_date,date_format,29/09/2008,converted to 2008-09-29,LOW
+1274,finished_products.csv,1182,build_date,date_format,29/09/2008,converted to 2008-09-29,LOW
+1275,finished_products.csv,1185,build_date,date_format,29/09/2008,converted to 2008-09-29,LOW
+1276,finished_products.csv,1187,build_date,date_format,29-Sep-2008,converted to 2008-09-29,LOW
+1277,finished_products.csv,1188,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1278,finished_products.csv,1189,build_date,date_format,30/09/2008,converted to 2008-09-30,LOW
+1279,finished_products.csv,1200,build_date,date_format,30-Sep-2008,converted to 2008-09-30,LOW
+1280,finished_products.csv,1202,serial_no,serial_format,sn801201,standardised to SN-801201,LOW
+1281,finished_products.csv,1206,build_date,date_format,30/09/2008,converted to 2008-09-30,LOW
+1282,finished_products.csv,1208,build_date,date_format,30-Sep-2008,converted to 2008-09-30,LOW
+1283,finished_products.csv,1209,build_date,date_format,30-Sep-2008,converted to 2008-09-30,LOW
+1284,finished_products.csv,1210,build_date,date_format,01/10/2008,converted to 2008-10-01,LOW
+1285,finished_products.csv,1214,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1286,finished_products.csv,1217,build_date,date_format,01/10/2008,converted to 2008-10-01,LOW
+1287,finished_products.csv,1218,build_date,date_format,01/10/2008,converted to 2008-10-01,LOW
+1288,finished_products.csv,1221,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1289,finished_products.csv,1224,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1290,finished_products.csv,1225,build_date,date_format,01/10/2008,converted to 2008-10-01,LOW
+1291,finished_products.csv,1228,serial_no,serial_format,sn801227,standardised to SN-801227,LOW
+1292,finished_products.csv,1230,build_date,date_format,02/10/2008,converted to 2008-10-02,LOW
+1293,finished_products.csv,1234,build_date,date_format,02-Oct-2008,converted to 2008-10-02,LOW
+1294,finished_products.csv,1236,serial_no,serial_format,sn801235,standardised to SN-801235,LOW
+1295,finished_products.csv,1240,build_date,date_format,02-Oct-2008,converted to 2008-10-02,LOW
+1296,finished_products.csv,1241,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1297,finished_products.csv,1241,build_date,date_format,02/10/2008,converted to 2008-10-02,LOW
+1298,finished_products.csv,1242,build_date,date_format,02-Oct-2008,converted to 2008-10-02,LOW
+1299,finished_products.csv,1244,build_date,date_format,02-Oct-2008,converted to 2008-10-02,LOW
+1300,finished_products.csv,1246,build_date,date_format,02/10/2008,converted to 2008-10-02,LOW
+1301,finished_products.csv,1249,build_date,date_format,02-Oct-2008,converted to 2008-10-02,LOW
+1302,finished_products.csv,1250,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1303,finished_products.csv,1252,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1304,finished_products.csv,1252,build_date,date_format,02/10/2008,converted to 2008-10-02,LOW
+1305,finished_products.csv,1255,build_date,date_format,02/10/2008,converted to 2008-10-02,LOW
+1306,finished_products.csv,1257,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1307,finished_products.csv,1257,build_date,date_format,02-Oct-2008,converted to 2008-10-02,LOW
+1308,finished_products.csv,1258,serial_no,serial_format,sn801257,standardised to SN-801257,LOW
+1309,finished_products.csv,1261,serial_no,serial_format,sn801260,standardised to SN-801260,LOW
+1310,finished_products.csv,1263,build_date,date_format,03-Oct-2008,converted to 2008-10-03,LOW
+1311,finished_products.csv,1265,build_date,date_format,03-Oct-2008,converted to 2008-10-03,LOW
+1312,finished_products.csv,1266,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1313,finished_products.csv,1267,build_date,date_format,03-Oct-2008,converted to 2008-10-03,LOW
+1314,finished_products.csv,1269,build_date,date_format,03/10/2008,converted to 2008-10-03,LOW
+1315,finished_products.csv,1270,build_date,date_format,03/10/2008,converted to 2008-10-03,LOW
+1316,finished_products.csv,1274,build_date,date_format,03/10/2008,converted to 2008-10-03,LOW
+1317,finished_products.csv,1275,build_date,date_format,03-Oct-2008,converted to 2008-10-03,LOW
+1318,finished_products.csv,1276,build_date,date_format,03-Oct-2008,converted to 2008-10-03,LOW
+1319,finished_products.csv,1279,build_date,date_format,03/10/2008,converted to 2008-10-03,LOW
+1320,finished_products.csv,1283,build_date,date_format,03-Oct-2008,converted to 2008-10-03,LOW
+1321,finished_products.csv,1285,serial_no,serial_format,sn801284,standardised to SN-801284,LOW
+1322,finished_products.csv,1286,build_date,date_format,03-Oct-2008,converted to 2008-10-03,LOW
+1323,finished_products.csv,1294,build_date,date_format,04/10/2008,converted to 2008-10-04,LOW
+1324,finished_products.csv,1295,build_date,date_format,04-Oct-2008,converted to 2008-10-04,LOW
+1325,finished_products.csv,1302,serial_no,serial_format,sn801301,standardised to SN-801301,LOW
+1326,finished_products.csv,1302,build_date,date_format,04/10/2008,converted to 2008-10-04,LOW
+1327,finished_products.csv,1303,build_date,date_format,04-Oct-2008,converted to 2008-10-04,LOW
+1328,finished_products.csv,1304,build_date,date_format,04/10/2008,converted to 2008-10-04,LOW
+1329,finished_products.csv,1307,serial_no,serial_format,sn801306,standardised to SN-801306,LOW
+1330,finished_products.csv,1307,build_date,date_format,05-Oct-2008,converted to 2008-10-05,LOW
+1331,finished_products.csv,1309,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1332,finished_products.csv,1310,serial_no,serial_format,sn801309,standardised to SN-801309,LOW
+1333,finished_products.csv,1312,build_date,date_format,05/10/2008,converted to 2008-10-05,LOW
+1334,finished_products.csv,1313,build_date,date_format,05/10/2008,converted to 2008-10-05,LOW
+1335,finished_products.csv,1314,build_date,date_format,05-Oct-2008,converted to 2008-10-05,LOW
+1336,finished_products.csv,1315,build_date,date_format,05-Oct-2008,converted to 2008-10-05,LOW
+1337,finished_products.csv,1316,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1338,finished_products.csv,1317,build_date,date_format,05/10/2008,converted to 2008-10-05,LOW
+1339,finished_products.csv,1320,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1340,finished_products.csv,1323,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1341,finished_products.csv,1323,build_date,date_format,05-Oct-2008,converted to 2008-10-05,LOW
+1342,finished_products.csv,1327,build_date,date_format,05-Oct-2008,converted to 2008-10-05,LOW
+1343,finished_products.csv,1329,build_date,date_format,05-Oct-2008,converted to 2008-10-05,LOW
+1344,finished_products.csv,1330,build_date,date_format,05-Oct-2008,converted to 2008-10-05,LOW
+1345,finished_products.csv,1335,build_date,date_format,05/10/2008,converted to 2008-10-05,LOW
+1346,finished_products.csv,1337,build_date,date_format,06-Oct-2008,converted to 2008-10-06,LOW
+1347,finished_products.csv,1338,build_date,date_format,06/10/2008,converted to 2008-10-06,LOW
+1348,finished_products.csv,1342,build_date,date_format,06/10/2008,converted to 2008-10-06,LOW
+1349,finished_products.csv,1350,serial_no,serial_format,sn801349,standardised to SN-801349,LOW
+1350,finished_products.csv,1350,build_date,date_format,06/10/2008,converted to 2008-10-06,LOW
+1351,finished_products.csv,1352,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1352,finished_products.csv,1355,build_date,date_format,06-Oct-2008,converted to 2008-10-06,LOW
+1353,finished_products.csv,1356,build_date,date_format,06-Oct-2008,converted to 2008-10-06,LOW
+1354,finished_products.csv,1360,build_date,date_format,06/10/2008,converted to 2008-10-06,LOW
+1355,finished_products.csv,1364,build_date,date_format,06/10/2008,converted to 2008-10-06,LOW
+1356,finished_products.csv,1365,build_date,date_format,06-Oct-2008,converted to 2008-10-06,LOW
+1357,finished_products.csv,1366,build_date,date_format,06-Oct-2008,converted to 2008-10-06,LOW
+1358,finished_products.csv,1367,build_date,date_format,06/10/2008,converted to 2008-10-06,LOW
+1359,finished_products.csv,1370,serial_no,serial_format,sn801369,standardised to SN-801369,LOW
+1360,finished_products.csv,1373,build_date,date_format,06/10/2008,converted to 2008-10-06,LOW
+1361,finished_products.csv,1377,build_date,date_format,06-Oct-2008,converted to 2008-10-06,LOW
+1362,finished_products.csv,1379,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1363,finished_products.csv,1380,build_date,date_format,06-Oct-2008,converted to 2008-10-06,LOW
+1364,finished_products.csv,1381,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1365,finished_products.csv,1382,build_date,date_format,06/10/2008,converted to 2008-10-06,LOW
+1366,finished_products.csv,1384,build_date,date_format,06/10/2008,converted to 2008-10-06,LOW
+1367,finished_products.csv,1386,build_date,date_format,07-Oct-2008,converted to 2008-10-07,LOW
+1368,finished_products.csv,1388,serial_no,serial_format,sn801387,standardised to SN-801387,LOW
+1369,finished_products.csv,1388,build_date,date_format,07-Oct-2008,converted to 2008-10-07,LOW
+1370,finished_products.csv,1389,serial_no,serial_format,sn801388,standardised to SN-801388,LOW
+1371,finished_products.csv,1391,build_date,date_format,07-Oct-2008,converted to 2008-10-07,LOW
+1372,finished_products.csv,1393,serial_no,serial_format,sn801392,standardised to SN-801392,LOW
+1373,finished_products.csv,1394,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1374,finished_products.csv,1395,build_date,date_format,07/10/2008,converted to 2008-10-07,LOW
+1375,finished_products.csv,1398,build_date,date_format,07-Oct-2008,converted to 2008-10-07,LOW
+1376,finished_products.csv,1403,build_date,date_format,07-Oct-2008,converted to 2008-10-07,LOW
+1377,finished_products.csv,1406,build_date,date_format,07/10/2008,converted to 2008-10-07,LOW
+1378,finished_products.csv,1408,build_date,date_format,07/10/2008,converted to 2008-10-07,LOW
+1379,finished_products.csv,1409,build_date,date_format,07-Oct-2008,converted to 2008-10-07,LOW
+1380,finished_products.csv,1412,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1381,finished_products.csv,1412,build_date,date_format,07-Oct-2008,converted to 2008-10-07,LOW
+1382,finished_products.csv,1413,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1383,finished_products.csv,1417,build_date,date_format,08-Oct-2008,converted to 2008-10-08,LOW
+1384,finished_products.csv,1418,build_date,date_format,08/10/2008,converted to 2008-10-08,LOW
+1385,finished_products.csv,1419,build_date,date_format,08/10/2008,converted to 2008-10-08,LOW
+1386,finished_products.csv,1421,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1387,finished_products.csv,1422,build_date,date_format,08-Oct-2008,converted to 2008-10-08,LOW
+1388,finished_products.csv,1423,build_date,date_format,08/10/2008,converted to 2008-10-08,LOW
+1389,finished_products.csv,1424,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1390,finished_products.csv,1424,build_date,date_format,08-Oct-2008,converted to 2008-10-08,LOW
+1391,finished_products.csv,1427,build_date,date_format,08-Oct-2008,converted to 2008-10-08,LOW
+1392,finished_products.csv,1433,build_date,date_format,08/10/2008,converted to 2008-10-08,LOW
+1393,finished_products.csv,1434,build_date,date_format,08/10/2008,converted to 2008-10-08,LOW
+1394,finished_products.csv,1435,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1395,finished_products.csv,1437,build_date,date_format,08-Oct-2008,converted to 2008-10-08,LOW
+1396,finished_products.csv,1438,build_date,date_format,08/10/2008,converted to 2008-10-08,LOW
+1397,finished_products.csv,1443,serial_no,serial_format,sn801442,standardised to SN-801442,LOW
+1398,finished_products.csv,1444,build_date,date_format,09/10/2008,converted to 2008-10-09,LOW
+1399,finished_products.csv,1445,build_date,date_format,09-Oct-2008,converted to 2008-10-09,LOW
+1400,finished_products.csv,1446,build_date,date_format,09-Oct-2008,converted to 2008-10-09,LOW
+1401,finished_products.csv,1449,build_date,date_format,10/10/2008,converted to 2008-10-10,LOW
+1402,finished_products.csv,1450,build_date,date_format,10/10/2008,converted to 2008-10-10,LOW
+1403,finished_products.csv,1451,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1404,finished_products.csv,1452,build_date,date_format,10-Oct-2008,converted to 2008-10-10,LOW
+1405,finished_products.csv,1454,build_date,date_format,10/10/2008,converted to 2008-10-10,LOW
+1406,finished_products.csv,1456,build_date,date_format,10/10/2008,converted to 2008-10-10,LOW
+1407,finished_products.csv,1457,build_date,date_format,11/10/2008,converted to 2008-10-11,LOW
+1408,finished_products.csv,1459,build_date,date_format,11-Oct-2008,converted to 2008-10-11,LOW
+1409,finished_products.csv,1464,build_date,date_format,11-Oct-2008,converted to 2008-10-11,LOW
+1410,finished_products.csv,1465,build_date,date_format,11/10/2008,converted to 2008-10-11,LOW
+1411,finished_products.csv,1466,build_date,date_format,11/10/2008,converted to 2008-10-11,LOW
+1412,finished_products.csv,1467,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1413,finished_products.csv,1468,build_date,date_format,12-Oct-2008,converted to 2008-10-12,LOW
+1414,finished_products.csv,1471,build_date,date_format,12/10/2008,converted to 2008-10-12,LOW
+1415,finished_products.csv,1472,build_date,date_format,12/10/2008,converted to 2008-10-12,LOW
+1416,finished_products.csv,1476,build_date,date_format,13-Oct-2008,converted to 2008-10-13,LOW
+1417,finished_products.csv,1477,build_date,date_format,13/10/2008,converted to 2008-10-13,LOW
+1418,finished_products.csv,1479,build_date,date_format,13/10/2008,converted to 2008-10-13,LOW
+1419,finished_products.csv,1480,build_date,date_format,13/10/2008,converted to 2008-10-13,LOW
+1420,finished_products.csv,1485,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1421,finished_products.csv,1486,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1422,finished_products.csv,1487,build_date,date_format,13/10/2008,converted to 2008-10-13,LOW
+1423,finished_products.csv,1489,build_date,date_format,13-Oct-2008,converted to 2008-10-13,LOW
+1424,finished_products.csv,1500,build_date,date_format,14-Oct-2008,converted to 2008-10-14,LOW
+1425,finished_products.csv,1503,build_date,date_format,14-Oct-2008,converted to 2008-10-14,LOW
+1426,finished_products.csv,1504,build_date,date_format,14/10/2008,converted to 2008-10-14,LOW
+1427,finished_products.csv,1505,build_date,date_format,14-Oct-2008,converted to 2008-10-14,LOW
+1428,finished_products.csv,1506,build_date,date_format,14-Oct-2008,converted to 2008-10-14,LOW
+1429,finished_products.csv,1507,serial_no,serial_format,sn801506,standardised to SN-801506,LOW
+1430,finished_products.csv,1509,build_date,date_format,14/10/2008,converted to 2008-10-14,LOW
+1431,finished_products.csv,1514,build_date,date_format,15/10/2008,converted to 2008-10-15,LOW
+1432,finished_products.csv,1515,build_date,date_format,15-Oct-2008,converted to 2008-10-15,LOW
+1433,finished_products.csv,1516,build_date,date_format,15/10/2008,converted to 2008-10-15,LOW
+1434,finished_products.csv,1517,build_date,date_format,15/10/2008,converted to 2008-10-15,LOW
+1435,finished_products.csv,1520,serial_no,serial_format,sn801519,standardised to SN-801519,LOW
+1436,finished_products.csv,1521,build_date,date_format,15/10/2008,converted to 2008-10-15,LOW
+1437,finished_products.csv,1525,build_date,date_format,15/10/2008,converted to 2008-10-15,LOW
+1438,finished_products.csv,1526,build_date,date_format,15-Oct-2008,converted to 2008-10-15,LOW
+1439,finished_products.csv,1527,build_date,date_format,15-Oct-2008,converted to 2008-10-15,LOW
+1440,finished_products.csv,1528,build_date,date_format,15-Oct-2008,converted to 2008-10-15,LOW
+1441,finished_products.csv,1532,build_date,date_format,15/10/2008,converted to 2008-10-15,LOW
+1442,finished_products.csv,1535,build_date,date_format,15/10/2008,converted to 2008-10-15,LOW
+1443,finished_products.csv,1539,build_date,date_format,15-Oct-2008,converted to 2008-10-15,LOW
+1444,finished_products.csv,1543,build_date,date_format,15/10/2008,converted to 2008-10-15,LOW
+1445,finished_products.csv,1552,serial_no,serial_format,sn801551,standardised to SN-801551,LOW
+1446,finished_products.csv,1552,build_date,date_format,16-Oct-2008,converted to 2008-10-16,LOW
+1447,finished_products.csv,1553,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1448,finished_products.csv,1557,ship_status,category_label,SHIPPED,mapped to Shipped,LOW
+1449,finished_products.csv,1560,build_date,date_format,16/10/2008,converted to 2008-10-16,LOW
+1450,finished_products.csv,1561,build_date,date_format,16-Oct-2008,converted to 2008-10-16,LOW
+1451,finished_products.csv,1565,build_date,date_format,16/10/2008,converted to 2008-10-16,LOW
+1452,finished_products.csv,1568,build_date,date_format,17/10/2008,converted to 2008-10-17,LOW
+1453,customer_returns.csv,58,*,duplicate_row,RMA-0003,dropped duplicate return,MEDIUM
+1454,customer_returns.csv,3,return_date,date_format,11/10/2008,converted to 2008-10-11,LOW
+1455,customer_returns.csv,4,return_date,date_format,28/09/2008,converted to 2008-09-28,LOW
+1456,customer_returns.csv,5,serial_no,serial_format,SN 800225,standardised to SN-800225,LOW
+1457,customer_returns.csv,7,reason,text_case,LEAK AT HOUSING,standardised to Leak at housing,LOW
+1458,customer_returns.csv,12,reason,text_case,LEAK AT HOUSING,standardised to Leak at housing,LOW
+1459,customer_returns.csv,12,return_date,date_format,29/09/2008,converted to 2008-09-29,LOW
+1460,customer_returns.csv,15,serial_no,serial_format,SN 800304,standardised to SN-800304,LOW
+1461,customer_returns.csv,15,reason,text_case,NO POWER / PCB FAULT,standardised to No power / PCB fault,LOW
+1462,customer_returns.csv,17,serial_no,serial_format,SN 800320,standardised to SN-800320,LOW
+1463,customer_returns.csv,17,return_date,date_format,28-Dec-2008,converted to 2008-12-28,LOW
+1464,customer_returns.csv,19,serial_no,serial_format,sn800339,standardised to SN-800339,LOW
+1465,customer_returns.csv,22,reason,text_case,LEAK AT SEAL,standardised to Leak at seal,LOW
+1466,customer_returns.csv,23,reason,text_case,LEAK AT SEAL,standardised to Leak at seal,LOW
+1467,customer_returns.csv,24,serial_no,serial_format,sn800491,standardised to SN-800491,LOW
+1468,customer_returns.csv,24,return_date,date_format,03-Oct-2008,converted to 2008-10-03,LOW
+1469,customer_returns.csv,25,serial_no,serial_format,SN 800520,standardised to SN-800520,LOW
+1470,customer_returns.csv,26,reason,text_case,LEAK AT SEAL,standardised to Leak at seal,LOW
+1471,customer_returns.csv,26,return_date,date_format,15/01/2009,converted to 2009-01-15,LOW
+1472,customer_returns.csv,27,serial_no,serial_format,SN 800566,standardised to SN-800566,LOW
+1473,customer_returns.csv,27,return_date,date_format,03-Jan-2009,converted to 2009-01-03,LOW
+1474,customer_returns.csv,28,return_date,date_format,28-Oct-2008,converted to 2008-10-28,LOW
+1475,customer_returns.csv,31,serial_no,serial_format,sn800663,standardised to SN-800663,LOW
+1476,customer_returns.csv,33,return_date,date_format,19/10/2008,converted to 2008-10-19,LOW
+1477,customer_returns.csv,34,return_date,date_format,22-Sep-2008,converted to 2008-09-22,LOW
+1478,customer_returns.csv,35,serial_no,serial_format,SN 800728,standardised to SN-800728,LOW
+1479,customer_returns.csv,37,serial_no,serial_format,SN 800752,standardised to SN-800752,LOW
+1480,customer_returns.csv,37,reason,text_case,LEAK AT SEAL,standardised to Leak at seal,LOW
+1481,customer_returns.csv,40,serial_no,serial_format,sn800838,standardised to SN-800838,LOW
+1482,customer_returns.csv,40,reason,text_case,LEAK AT HOUSING,standardised to Leak at housing,LOW
+1483,customer_returns.csv,41,return_date,date_format,24-Jan-2009,converted to 2009-01-24,LOW
+1484,customer_returns.csv,42,return_date,date_format,24-Dec-2008,converted to 2008-12-24,LOW
+1485,customer_returns.csv,46,serial_no,serial_format,SN 800959,standardised to SN-800959,LOW
+1486,customer_returns.csv,47,reason,text_case,NO POWER / PCB FAULT,standardised to No power / PCB fault,LOW
+1487,customer_returns.csv,48,reason,text_case,COSMETIC DAMAGE,standardised to Cosmetic damage,LOW
+1488,customer_returns.csv,51,serial_no,serial_format,sn801385,standardised to SN-801385,LOW
+1489,customer_returns.csv,51,reason,text_case,NO POWER / PCB FAULT,standardised to No power / PCB fault,LOW
+1490,customer_returns.csv,52,reason,text_case,NO FAULT FOUND,standardised to No fault found,LOW
+1491,customer_returns.csv,52,return_date,date_format,17/12/2008,converted to 2008-12-17,LOW
+1492,customer_returns.csv,54,serial_no,unknown_serial,SN-899999,serial not in production records,HIGH
+1493,customer_returns.csv,54,return_date,date_format,24/12/2008,converted to 2008-12-24,LOW
+1494,customer_returns.csv,55,serial_no,unknown_serial,SN-900455,serial not in production records,HIGH
+1495,customer_returns.csv,55,return_date,date_format,25/12/2008,converted to 2008-12-25,LOW
+1496,customer_returns.csv,56,serial_no,missing_serial,,linked to batch FB-1012 only,MEDIUM
+1497,customer_returns.csv,57,serial_no,missing_serial,,linked to batch FB-1031 only,MEDIUM
